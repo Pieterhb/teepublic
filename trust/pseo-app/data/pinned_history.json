@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-28T09:27:22.229Z",
-  "lastAdvanceDate": "2026-11-28",
-  "dayCounter": 100,
-  "totalPinned": 1100,
+  "lastUpdated": "2026-11-29T09:26:58.714Z",
+  "lastAdvanceDate": "2026-11-29",
+  "dayCounter": 101,
+  "totalPinned": 1111,
   "pinnedIds": [
     "93523632",
     "8330152",
@@ -1103,10 +1103,35 @@
     "63247392",
     "15467451",
     "60491491",
-    "63314005"
+    "63314005",
+    "61577310",
+    "63247054",
+    "11547083",
+    "11389164",
+    "11348557",
+    "12698250",
+    "15467452",
+    "63247383",
+    "15545432",
+    "12673056",
+    "63247807"
   ],
   "boardFeeds": {
     "astronomy-shirts": [
+      {
+        "design_id": "61577310",
+        "slug": "hologram-man-and-a-volcano-15",
+        "title": "Hologram Man and a Volcano #15 T-Shirt",
+        "seo_title": "Hologram Man and Volcano T-Shirt | Sci-Fi Art",
+        "description": "Explore the fusion of future tech and primal nature with our Hologram Man and Volcano T-Shirt. Striking AI-generated sci-fi art for everyday wear.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61577310_0/1718454849/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Hologram Man and a Volcano #15 T-Shirt Design",
+        "niche": "Astronomy",
+        "secondary_niche": "Physics",
+        "primary_keyword": "Hologram T-Shirt",
+        "tags": "ai art, ai generated, artificial intelligence, digital art, digital artwork",
+        "pubDate": "Sun, 29 Nov 2026 09:16:58 GMT"
+      },
       {
         "design_id": "61577088",
         "slug": "hologram-man-and-a-volcano-9",
@@ -1512,23 +1537,23 @@
         "primary_keyword": "Dead Star T-Shirt",
         "tags": "free, galaxy, moon, nasa, online, planet, solar, space, star, sun, unique",
         "pubDate": "Sat, 31 Oct 2026 00:39:04 GMT"
-      },
-      {
-        "design_id": "9681617",
-        "slug": "hubble-sees-a-star-inflating-a-giant-bubble",
-        "title": "Hubble Sees a Star \"Inflating\" a Giant Bubble by theblackpanther",
-        "seo_title": "Hubble Space Bubble NASA Image T-Shirt",
-        "description": "Shop the Hubble Sees a Star Inflating a Giant Bubble NASA space image t-shirt and merchandise. Explore the cosmos with unique astronomy apparel.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9681617_0/1588333950/i_p:c_191919,bnr_1,wmk,s_630,q_90.jpg",
-        "image_alt": "Hubble Sees a Star Inflating a Giant Bubble NASA Space Image T-Shirt",
-        "niche": "Astronomy",
-        "secondary_niche": "Physics",
-        "primary_keyword": "Hubble space image t-shirt",
-        "tags": "free, galaxy, moon, nasa, online, planet, solar, space, star, sun, unique",
-        "pubDate": "Fri, 30 Oct 2026 00:53:54 GMT"
       }
     ],
     "hobbies-shirts": [
+      {
+        "design_id": "63247054",
+        "slug": "world-rugby-champions-3",
+        "title": "World Rugby Champions #3 T-Shirt",
+        "seo_title": "World Rugby Champions South Africa T-Shirt",
+        "description": "Embrace South African rugby pride with our World Rugby Champions T-Shirt. Crafted for ultimate comfort and durability for true fans.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/63247054_0/1721557838/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "World Rugby Champions South Africa Fan T-Shirt",
+        "niche": "hobbies",
+        "secondary_niche": "sports",
+        "primary_keyword": "South Africa rugby t-shirt",
+        "tags": "rugby, champions, champs, rugby player, rugby world cup, south africa, sport, sports, springboks",
+        "pubDate": "Sun, 29 Nov 2026 09:17:58 GMT"
+      },
       {
         "design_id": "61869368",
         "slug": "saudi-arabia-monster-truck-98",
@@ -1934,23 +1959,23 @@
         "primary_keyword": "bald eagle t-shirt",
         "tags": "motorcycle, adventure, bike, biker, camping, eagle, freedom, highway, journey, nature, patriot, ride, road, travel",
         "pubDate": "Sat, 31 Oct 2026 00:40:04 GMT"
-      },
-      {
-        "design_id": "63938854",
-        "slug": "ride-with-the-bald-eagle-on-a-motorcyle-16",
-        "title": "Ride with the Bald Eagle on a Motorcyle #16 T-Shirt",
-        "seo_title": "Bald Eagle Motorcycle T-Shirt | Patriotic Biker Tee",
-        "description": "Embrace freedom with our bald eagle motorcycle t-shirt. Featuring a majestic eagle on a bike, this patriotic design is perfect for riders and patriots.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/63938854_0/1722696429/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Bald eagle soaring next to a powerful motorcycle t-shirt design",
-        "niche": "Bird",
-        "secondary_niche": "hobbies",
-        "primary_keyword": "bald eagle motorcycle t-shirt",
-        "tags": "motorcycle, adventure, bike, biker, camping, eagle, freedom, highway, journey, nature, patriot, ride, road, travel",
-        "pubDate": "Fri, 30 Oct 2026 00:54:54 GMT"
       }
     ],
     "animals-shirts": [
+      {
+        "design_id": "11547083",
+        "slug": "western-era-cowboy-calling-for-lunch",
+        "title": "Western Era - Cowboy Calling for Lunch T-Shirt",
+        "seo_title": "Western Era Cowboy T-Shirt | Old West Retro Tee",
+        "description": "Celebrate the Old West with our Western Era Cowboy T-Shirt. Featuring a classic vintage design, perfect for fans of cowboys, history, and the frontier.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/11547083_0/1592761196/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_13_0_x626,s_630,q_90.jpg",
+        "image_alt": "Western Era Cowboy Calling for Lunch T-Shirt Design",
+        "niche": "hobbies",
+        "secondary_niche": "animals",
+        "primary_keyword": "Cowboy T-Shirt",
+        "tags": "cowboy, era, gunslinger, old west, revolver, rifle, spurs, usa, western",
+        "pubDate": "Sun, 29 Nov 2026 09:18:58 GMT"
+      },
       {
         "design_id": "11562530",
         "slug": "western-era-cowboy-on-horseback-9",
@@ -2356,23 +2381,23 @@
         "primary_keyword": "Indonesia Monster Truck T-Shirt",
         "tags": "monster truck, ai art, ai generated, artificial intelligence, digital art, digital artwork, indonesia, monster trucks, monsters, truck",
         "pubDate": "Sat, 31 Oct 2026 00:41:04 GMT"
-      },
-      {
-        "design_id": "61869360",
-        "slug": "south-korea-monster-truck-96",
-        "title": "South Korea Monster Truck #96 T-Shirt",
-        "seo_title": "South Korea Monster Truck #96 T-Shirt",
-        "description": "Unleash your inner beast with the South Korea Monster Truck #96 T-Shirt. High-octane design perfect for monster truck fans and automotive enthusiasts.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/61869360_0/1719145287/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "South Korea Monster Truck #96 T-Shirt Design",
-        "niche": "hobbies",
-        "secondary_niche": "animals",
-        "primary_keyword": "monster truck t-shirt",
-        "tags": "monster truck, ai art, ai generated, artificial intelligence, digital art, digital artwork, monster trucks, monsters, south korea, truck",
-        "pubDate": "Fri, 30 Oct 2026 00:55:54 GMT"
       }
     ],
     "minimalist-engineer-shirts": [
+      {
+        "design_id": "11389164",
+        "slug": "i-love-ice-hockey-blue",
+        "title": "I Love Ice Hockey - Blue T-Shirt",
+        "seo_title": "I Love Ice Hockey Blue T-Shirt | Sport Apparel",
+        "description": "Show your passion for the rink with this I Love Ice Hockey blue t-shirt. Comfortable apparel for fast-paced sport fans and players. Order yours today!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/11389164_0/1592326213/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "I Love Ice Hockey Blue T-Shirt front view",
+        "niche": "hobbies",
+        "secondary_niche": "Gaming",
+        "primary_keyword": "ice hockey t-shirt",
+        "tags": "ice hockey, children, clothing, hockey, home decor, ice, sport",
+        "pubDate": "Sun, 29 Nov 2026 09:19:58 GMT"
+      },
       {
         "design_id": "11348559",
         "slug": "zentangle-art-ten",
@@ -2778,23 +2803,23 @@
         "primary_keyword": "Life Yellow T-Shirt",
         "tags": "blue, cool, green, life, new, orange, pink, slogan, yellow",
         "pubDate": "Sat, 31 Oct 2026 00:42:04 GMT"
-      },
-      {
-        "design_id": "9075741",
-        "slug": "love-blue",
-        "title": "Love Blue T-Shirt",
-        "seo_title": "Love Blue T-Shirt | Minimalist Typography Tee",
-        "description": "Discover the power of a single word with our Love Blue T-Shirt. Minimalist typography design that brings style and attention to your everyday look.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9075741_0/1586770145/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Love Blue T-Shirt with minimalist typography slogan design",
-        "niche": "Everyday",
-        "secondary_niche": "Love",
-        "primary_keyword": "Love Blue T-Shirt",
-        "tags": "blue, cool, green, love, new, orange, pink, slogan, yellow",
-        "pubDate": "Fri, 30 Oct 2026 00:56:54 GMT"
       }
     ],
     "minimalist-shirts": [
+      {
+        "design_id": "11348557",
+        "slug": "zentangle-art-nine",
+        "title": "Zentangle Art - Nine T-Shirt",
+        "seo_title": "Zentangle Art T-Shirt | Colorful Patterns Tee",
+        "description": "Discover our colorful Zentangle Art t-shirt featuring relaxing structured patterns and elemental strokes. Perfect for art lovers. Shop now!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/11348557_0/1592221749/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_14_0_x626,s_630,q_90.jpg",
+        "image_alt": "Colorful Zentangle Art pattern design on a t-shirt",
+        "niche": "hobbies",
+        "secondary_niche": "art",
+        "primary_keyword": "Zentangle Art T-Shirt",
+        "tags": "artist, calligrapher, designer, dots, lines, patterns, zentangle",
+        "pubDate": "Sun, 29 Nov 2026 09:20:58 GMT"
+      },
       {
         "design_id": "11348553",
         "slug": "zentangle-art-seven",
@@ -3200,23 +3225,23 @@
         "primary_keyword": "Lover Green T-Shirt",
         "tags": "lover word, blue, cool, green, lover, new, orange, pink, slogan, yellow",
         "pubDate": "Sat, 31 Oct 2026 00:43:04 GMT"
-      },
-      {
-        "design_id": "9028352",
-        "slug": "life-purple",
-        "title": "Life Purple T-Shirt",
-        "seo_title": "Life Purple T-Shirt | Typography Slogan Tee",
-        "description": "Grab attention with the Life Purple T-Shirt. Featuring a powerful single word slogan, this minimalist typography tee is uplifting and stylish.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9028352_0/1586604301/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Life Purple T-Shirt with typography slogan design",
-        "niche": "Everyday",
-        "secondary_niche": "Minimalist",
-        "primary_keyword": "Life Purple T-Shirt",
-        "tags": "blue, cool, green, life, new, orange, pink, slogan, yellow",
-        "pubDate": "Fri, 30 Oct 2026 00:57:54 GMT"
       }
     ],
     "math-shirts": [
+      {
+        "design_id": "12698250",
+        "slug": "chess-piece-the-queen-1",
+        "title": "Chess Piece - The Queen 1 T-Shirt",
+        "seo_title": "Chess Piece Queen T-Shirt | Strategy Board Game Tee",
+        "description": "Showcase your love for strategy with this colorful Queen chess piece t-shirt. Perfect for chess players and board game enthusiasts. Order yours today!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/12698250_0/1596280492/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_80_7_x607,s_630,q_90.jpg",
+        "image_alt": "Colorful chess piece queen t-shirt design on black apparel",
+        "niche": "Gaming",
+        "secondary_niche": "Math",
+        "primary_keyword": "chess piece t-shirt",
+        "tags": "chess piece, black, champion, chess, chessboard, king, strategy, tactical, white, world",
+        "pubDate": "Sun, 29 Nov 2026 09:21:58 GMT"
+      },
       {
         "design_id": "12698782",
         "slug": "chess-piece-the-bishop-2",
@@ -3622,23 +3647,23 @@
         "primary_keyword": "Sacred Geometry T-Shirt",
         "tags": "geometry, ai art, digital art, digital artwork, geometry shapes, meditation, sacred geometry",
         "pubDate": "Sat, 31 Oct 2026 00:44:04 GMT"
-      },
-      {
-        "design_id": "61466897",
-        "slug": "sacred-geometry-art-10",
-        "title": "Sacred Geometry Art #10 T-Shirt",
-        "seo_title": "Sacred Geometry Art T-Shirt | Mystic Universe Tee",
-        "description": "Unveil mystic patterns with our Sacred Geometry Art T-Shirt. Embrace harmony, balance, and spiritual enlightenment with this unique digital art tee.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/61466897_0/1718197539/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Sacred Geometry Art #10 T-Shirt featuring intricate mystic universe patterns",
-        "niche": "Math",
-        "secondary_niche": "Physics",
-        "primary_keyword": "Sacred Geometry T-Shirt",
-        "tags": "geometry, ai art, digital art, digital artwork, geometry shapes, meditation, sacred geometry",
-        "pubDate": "Fri, 30 Oct 2026 00:58:54 GMT"
       }
     ],
     "engineer-shirts": [
+      {
+        "design_id": "15467452",
+        "slug": "petroleum-engineer-in-yellow-color-text",
+        "title": "Petroleum Engineer in Yellow Color Text T-Shirt",
+        "seo_title": "Petroleum Engineer Yellow Text T-Shirt | Engineer Shirt",
+        "description": "Showcase your profession with this Petroleum Engineer in Yellow Color Text T-Shirt. Perfect gift for petroleum engineers and industry professionals.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/15467452_0/1603789462/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg",
+        "image_alt": "Petroleum Engineer in Yellow Color Text T-Shirt product view",
+        "niche": "Engineer",
+        "secondary_niche": "Physics",
+        "primary_keyword": "Petroleum Engineer T-Shirt",
+        "tags": "aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
+        "pubDate": "Sun, 29 Nov 2026 09:22:58 GMT"
+      },
       {
         "design_id": "15467432",
         "slug": "petroleum-engineer-in-pink-color-text",
@@ -4044,23 +4069,23 @@
         "primary_keyword": "Civil Engineer T-Shirt",
         "tags": "civil engineering, aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
         "pubDate": "Sat, 31 Oct 2026 00:45:04 GMT"
-      },
-      {
-        "design_id": "15406998",
-        "slug": "electrical-engineer-in-pink-color-text",
-        "title": "Electrical Engineer in Pink Color Text T-Shirt",
-        "seo_title": "Electrical Engineer T-Shirt | Pink Text Tee",
-        "description": "Shop the Electrical Engineer in Pink Color Text T-Shirt. Perfect gift for electrical engineers featuring a bold typography design. Order yours today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/15406998_0/1603637913/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg",
-        "image_alt": "Electrical Engineer in Pink Color Text T-Shirt displayed on product mockup",
-        "niche": "Engineer",
-        "secondary_niche": "",
-        "primary_keyword": "Electrical Engineer T-Shirt",
-        "tags": "electrical engineering, aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
-        "pubDate": "Fri, 30 Oct 2026 00:59:54 GMT"
       }
     ],
     "everyday-shirts": [
+      {
+        "design_id": "63247383",
+        "slug": "world-rugby-champions-13",
+        "title": "World Rugby Champions #13 T-Shirt",
+        "seo_title": "World Rugby Champions #13 T-Shirt | South Africa Fan Gear",
+        "description": "Embrace South African rugby pride with our World Rugby Champions #13 t-shirt. Crafted for comfort and durability. Shop exclusive fan gear today!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/63247383_0/1721558278/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "World Rugby Champions #13 T-Shirt for South Africa rugby fans",
+        "niche": "Sports",
+        "secondary_niche": "Rugby",
+        "primary_keyword": "World Rugby Champions T-Shirt",
+        "tags": "rugby, champions, champs, rugby player, rugby world cup, south africa, sport, sports, springboks",
+        "pubDate": "Sun, 29 Nov 2026 09:23:58 GMT"
+      },
       {
         "design_id": "63247392",
         "slug": "world-rugby-champions-14",
@@ -4466,23 +4491,23 @@
         "primary_keyword": "Life blue t-shirt",
         "tags": "blue, cool, green, life, new, orange, pink, slogan, yellow",
         "pubDate": "Sat, 31 Oct 2026 00:46:04 GMT"
-      },
-      {
-        "design_id": "9027514",
-        "slug": "cool-orange",
-        "title": "Cool Orange T-Shirt",
-        "seo_title": "Cool Orange T-Shirt with Powerful Single Word Slogan",
-        "description": "Grab attention with this cool orange t-shirt featuring a powerful, funny, and uplifting single-word slogan. Shop unique typography apparel today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9027514_0/1586601041/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Cool Orange T-Shirt featuring a bold typographic single-word slogan",
-        "niche": "Everyday",
-        "secondary_niche": "Funny Text",
-        "primary_keyword": "Cool Orange T-Shirt",
-        "tags": "blue, cool, green, new, orange, pink, slogan, yellow",
-        "pubDate": "Fri, 30 Oct 2026 01:00:54 GMT"
       }
     ],
     "professions-shirts": [
+      {
+        "design_id": "15545432",
+        "slug": "never-underestimate-a-vegan-with-a-nursing-degree",
+        "title": "Never Underestimate a Vegan with a Nursing Degree T-Shirt",
+        "seo_title": "Vegan Nurse T-Shirt | Nursing Degree Shirt",
+        "description": "Showcase your passion with our Never Underestimate a Vegan with a Nursing Degree T-Shirt. Perfect funny gift for vegan nurses. Shop now!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/15545432_0/1603979338/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_50_0_x626,s_630,q_90.jpg",
+        "image_alt": "Never Underestimate a Vegan with a Nursing Degree T-Shirt mockup",
+        "niche": "Nurse",
+        "secondary_niche": "Vegan",
+        "primary_keyword": "vegan nurse t-shirt",
+        "tags": "vegan, america, funny, garden, humor, nursing, slogan, vegan design, vegan diet, vegan power, vegetable",
+        "pubDate": "Sun, 29 Nov 2026 09:24:58 GMT"
+      },
       {
         "design_id": "15467451",
         "slug": "petroleum-engineer-in-red-color-text",
@@ -4888,23 +4913,23 @@
         "primary_keyword": "Computer Engineer T-Shirt",
         "tags": "computer engineering, aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
         "pubDate": "Sat, 31 Oct 2026 00:47:04 GMT"
-      },
-      {
-        "design_id": "15407768",
-        "slug": "environmental-engineer-in-green-color-text",
-        "title": "Environmental Engineer in Green Color Text T-Shirt",
-        "seo_title": "Environmental Engineer Green Text T-Shirt",
-        "description": "Showcase your profession with this Environmental Engineer in Green Color Text T-Shirt. Perfect gift for environmental engineers. Order yours today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/15407768_0/1603639488/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg",
-        "image_alt": "Environmental Engineer in Green Color Text T-Shirt",
-        "niche": "Engineer",
-        "secondary_niche": "",
-        "primary_keyword": "Environmental Engineer T-Shirt",
-        "tags": "environmental engineering, aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
-        "pubDate": "Fri, 30 Oct 2026 01:01:54 GMT"
       }
     ],
     "science-shirts": [
+      {
+        "design_id": "12673056",
+        "slug": "alien-newbies-red-and-white",
+        "title": "Alien Newbies - Red and White T-Shirt",
+        "seo_title": "Alien Newbies Red and White T-Shirt | Sci-Fi Tee",
+        "description": "Explore the cosmos with our Alien Newbies Red and White T-Shirt. Featuring funny extraterrestrial art, this sci-fi tee is perfect for UFO fans.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/12673056_0/1596194439/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Alien Newbies Red and White T-Shirt with funny extraterrestrial art",
+        "niche": "Astronomy",
+        "secondary_niche": "Science",
+        "primary_keyword": "alien t-shirt",
+        "tags": "aliens, abduction, alien abduction, astronomy, cryptid, extraterrestrial, i want to believe, paranormal, science, science fiction, ufo",
+        "pubDate": "Sun, 29 Nov 2026 09:25:58 GMT"
+      },
       {
         "design_id": "60491491",
         "slug": "little-green-men-alien-20",
@@ -5310,23 +5335,23 @@
         "primary_keyword": "blue and purple gemstone t-shirt",
         "tags": "crystal, gem, gems, gemstone, gemstones, mens clothing, stone, teen, womens clothing",
         "pubDate": "Sat, 31 Oct 2026 00:48:04 GMT"
-      },
-      {
-        "design_id": "12471537",
-        "slug": "birthday-vintage-year-eight-years-old",
-        "title": "Birthday Vintage Year - Eight Years Old T-Shirt",
-        "seo_title": "Vintage 8th Birthday T-Shirt | Eight Years Old",
-        "description": "Celebrate turning eight with our Vintage Year 8th Birthday T-Shirt. Perfect gift for kids turning 8 years old. Shop retro birthday apparel today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/12471537_0/1595584026/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Vintage Year Eight Years Old Birthday T-Shirt Design",
-        "niche": "science",
-        "secondary_niche": "",
-        "primary_keyword": "8th birthday t-shirt",
-        "tags": "birthday, christmas, cool, cute, fun, funny, music, party, science",
-        "pubDate": "Fri, 30 Oct 2026 01:02:54 GMT"
       }
     ],
     "social": [
+      {
+        "design_id": "63247807",
+        "slug": "world-rugby-champions-28",
+        "title": "World Rugby Champions #28 T-Shirt",
+        "seo_title": "World Rugby Champions South Africa T-Shirt",
+        "description": "Celebrate South African rugby with our exclusive World Rugby Champions t-shirt. Crafted for comfort and durability. Show your pride today!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/63247807_0/1721558730/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "World Rugby Champions South Africa fan t-shirt",
+        "niche": "Sports",
+        "secondary_niche": "Rugby",
+        "primary_keyword": "South Africa rugby t-shirt",
+        "tags": "rugby, champions, champs, rugby player, rugby world cup, south africa, sport, sports, springboks",
+        "pubDate": "Sun, 29 Nov 2026 09:26:58 GMT"
+      },
       {
         "design_id": "63314005",
         "slug": "green-and-gold-rugby-player-12",
@@ -5732,20 +5757,6 @@
         "primary_keyword": "Hero Orange T-Shirt",
         "tags": "blue, cool, green, hero, new, orange, pink, slogan, yellow",
         "pubDate": "Sat, 31 Oct 2026 00:49:04 GMT"
-      },
-      {
-        "design_id": "9027714",
-        "slug": "hero-light-blue",
-        "title": "Hero Light Blue T-Shirt",
-        "seo_title": "Hero Light Blue T-Shirt | Typography Slogan Tee",
-        "description": "Shop the Hero Light Blue T-Shirt featuring a powerful single-word slogan. Funny, uplifting, and eye-catching design perfect for everyday casual wear.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9027714_0/1586602386/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Hero Light Blue T-Shirt with powerful slogan typography",
-        "niche": "Everyday",
-        "secondary_niche": "Typography",
-        "primary_keyword": "Hero Light Blue T-Shirt",
-        "tags": "blue, cool, green, hero, new, orange, pink, slogan, yellow",
-        "pubDate": "Fri, 30 Oct 2026 01:03:54 GMT"
       }
     ]
   }

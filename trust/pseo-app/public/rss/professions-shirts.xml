@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Professions Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:25:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:24:58 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/professions-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Professions Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-professions-shirts-15545432</guid>
+      <title><![CDATA[Vegan Nurse T-Shirt | Nursing Degree Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/never-underestimate-a-vegan-with-a-nursing-degree</link>
+      <description><![CDATA[Showcase your passion with our Never Underestimate a Vegan with a Nursing Degree T-Shirt. Perfect funny gift for vegan nurses. Shop now! #teepublic #apparel #merch #nurse]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15545432_0/1603979338/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_50_0_x626,s_630,q_90.jpg" alt="Never Underestimate a Vegan with a Nursing Degree T-Shirt mockup" /><p>Showcase your passion with our Never Underestimate a Vegan with a Nursing Degree T-Shirt. Perfect funny gift for vegan nurses. Shop now! #teepublic #apparel #merch #nurse</p>]]></content:encoded>
+      <pubDate>Sun, 29 Nov 2026 09:24:58 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/15545432_0/1603979338/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_50_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15545432_0/1603979338/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_50_0_x626,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/15545432_0/1603979338/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_50_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-professions-shirts-15467451</guid>
       <title><![CDATA[Petroleum Engineer Red Text T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/15406439_0/1603636692/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15406439_0/1603636692/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/15406439_0/1603636692/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-professions-shirts-15407768</guid>
-      <title><![CDATA[Environmental Engineer Green Text T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/environmental-engineer-in-green-color-text</link>
-      <description><![CDATA[Showcase your profession with this Environmental Engineer in Green Color Text T-Shirt. Perfect gift for environmental engineers. Order yours today! #teepublic #apparel #merch #engineer]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15407768_0/1603639488/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" alt="Environmental Engineer in Green Color Text T-Shirt" /><p>Showcase your profession with this Environmental Engineer in Green Color Text T-Shirt. Perfect gift for environmental engineers. Order yours today! #teepublic #apparel #merch #engineer</p>]]></content:encoded>
-      <pubDate>Fri, 30 Oct 2026 01:01:54 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/15407768_0/1603639488/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15407768_0/1603639488/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/15407768_0/1603639488/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
