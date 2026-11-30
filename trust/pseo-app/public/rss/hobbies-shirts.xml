@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Hobbies Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:17:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:27:07 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/hobbies-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Hobbies Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-hobbies-shirts-61869415</guid>
+      <title><![CDATA[South Africa Monster Truck #104 T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/south-africa-monster-truck-104</link>
+      <description><![CDATA[Unleash your inner beast with the South Africa Monster Truck #104 T-Shirt. High-octane digital art design perfect for truck fans and adrenaline junkies. #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61869415_0/1719145376/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="South Africa Monster Truck #104 T-Shirt design featuring high-octane truck artwork" /><p>Unleash your inner beast with the South Africa Monster Truck #104 T-Shirt. High-octane digital art design perfect for truck fans and adrenaline junkies. #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 10:27:07 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61869415_0/1719145376/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61869415_0/1719145376/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61869415_0/1719145376/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-hobbies-shirts-63247054</guid>
       <title><![CDATA[World Rugby Champions South Africa T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63938818_0/1722696361/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63938818_0/1722696361/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63938818_0/1722696361/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-hobbies-shirts-63938492</guid>
-      <title><![CDATA[Bald Eagle Motorcycle T-Shirt | Freedom Biker Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/ride-with-the-bald-eagle-on-a-motorcyle-4</link>
-      <description><![CDATA[Experience freedom with our bald eagle motorcycle t-shirt. Perfect patriotic biker gift featuring a majestic bird and open road adventure. Shop now! #teepublic #apparel #merch #bird]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63938492_0/1722695796/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Bald eagle soaring next to a powerful motorcycle on a patriotic t-shirt design" /><p>Experience freedom with our bald eagle motorcycle t-shirt. Perfect patriotic biker gift featuring a majestic bird and open road adventure. Shop now! #teepublic #apparel #merch #bird</p>]]></content:encoded>
-      <pubDate>Sat, 31 Oct 2026 00:40:04 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63938492_0/1722695796/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63938492_0/1722695796/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63938492_0/1722695796/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

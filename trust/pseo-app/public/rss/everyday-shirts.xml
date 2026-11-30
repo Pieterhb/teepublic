@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Everyday Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:23:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:33:07 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/everyday-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Everyday Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-everyday-shirts-63247737</guid>
+      <title><![CDATA[World Rugby Champions #24 T-Shirt | South Africa Fan Gear]]></title>
+      <link>https://blackpantherstore.co.za/design/world-rugby-champions-24</link>
+      <description><![CDATA[Celebrate South African rugby with our World Rugby Champions #24 T-Shirt. Comfortable, durable apparel designed for ultimate fans. Shop now! #teepublic #apparel #merch #sports]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63247737_0/1721558680/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" alt="World Rugby Champions #24 T-Shirt for South Africa Fans" /><p>Celebrate South African rugby with our World Rugby Champions #24 T-Shirt. Comfortable, durable apparel designed for ultimate fans. Shop now! #teepublic #apparel #merch #sports</p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 10:33:07 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/63247737_0/1721558680/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63247737_0/1721558680/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/63247737_0/1721558680/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-everyday-shirts-63247383</guid>
       <title><![CDATA[World Rugby Champions #13 T-Shirt | South Africa Fan Gear]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9027337_0/1586601035/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9027337_0/1586601035/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9027337_0/1586601035/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-everyday-shirts-9028122</guid>
-      <title><![CDATA[Life Blue T-Shirt | Minimalist Slogan Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/life-blue</link>
-      <description><![CDATA[Discover the Life Blue T-Shirt featuring a powerful single-word design. Uplifting slogan tee crafted for everyday inspiration and style. Shop now! #teepublic #apparel #merch #everyday]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9028122_0/1586603619/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Life Blue T-Shirt with minimalist typography and slogan" /><p>Discover the Life Blue T-Shirt featuring a powerful single-word design. Uplifting slogan tee crafted for everyday inspiration and style. Shop now! #teepublic #apparel #merch #everyday</p>]]></content:encoded>
-      <pubDate>Sat, 31 Oct 2026 00:46:04 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9028122_0/1586603619/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9028122_0/1586603619/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9028122_0/1586603619/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

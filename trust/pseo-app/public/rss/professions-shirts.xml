@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Professions Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:24:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:34:07 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/professions-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Professions Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-professions-shirts-15467430</guid>
+      <title><![CDATA[Petroleum Engineer T-Shirt | Orange Text Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/petroleum-engineer-in-orange-color-text</link>
+      <description><![CDATA[Showcase your profession with this Petroleum Engineer T-Shirt featuring bold orange text. Perfect gift for petroleum engineers and oil industry pros. #teepublic #apparel #merch #engineer]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15467430_0/1603789432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" alt="Petroleum Engineer in Orange Color Text T-Shirt displayed on a mockup" /><p>Showcase your profession with this Petroleum Engineer T-Shirt featuring bold orange text. Perfect gift for petroleum engineers and oil industry pros. #teepublic #apparel #merch #engineer</p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 10:34:07 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/15467430_0/1603789432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15467430_0/1603789432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/15467430_0/1603789432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-professions-shirts-15545432</guid>
       <title><![CDATA[Vegan Nurse T-Shirt | Nursing Degree Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/15383881_0/1603563205/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_11_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15383881_0/1603563205/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_11_451x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/15383881_0/1603563205/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_11_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-professions-shirts-15406439</guid>
-      <title><![CDATA[Computer Engineer T-Shirt | Yellow Text Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/computer-engineer-in-yellow-color-text</link>
-      <description><![CDATA[Showcase your passion for hardware and software with this Computer Engineer in Yellow Color Text T-Shirt. Perfect gift for computer engineers. #teepublic #apparel #merch #engineer]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15406439_0/1603636692/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" alt="Computer Engineer in Yellow Color Text T-Shirt flat lay" /><p>Showcase your passion for hardware and software with this Computer Engineer in Yellow Color Text T-Shirt. Perfect gift for computer engineers. #teepublic #apparel #merch #engineer</p>]]></content:encoded>
-      <pubDate>Sat, 31 Oct 2026 00:47:04 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/15406439_0/1603636692/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15406439_0/1603636692/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/15406439_0/1603636692/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
