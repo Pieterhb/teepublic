@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Astronomy Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:26:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:04:12 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/astronomy-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Astronomy Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-astronomy-shirts-61576669</guid>
+      <title><![CDATA[Hologram Woman and Volcano T-Shirt | Sci-Fi Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/hologram-woman-and-a-volcano-2</link>
+      <description><![CDATA[Discover the futuristic blend of technology and nature with our Hologram Woman and Volcano T-Shirt. Perfect for sci-fi and art lovers. Shop now! #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61576669_0/1718452707/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Hologram Woman and a Volcano #2 T-Shirt graphic design featuring futuristic and natural elements" /><p>Discover the futuristic blend of technology and nature with our Hologram Woman and Volcano T-Shirt. Perfect for sci-fi and art lovers. Shop now! #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Tue, 01 Dec 2026 04:04:12 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61576669_0/1718452707/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61576669_0/1718452707/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61576669_0/1718452707/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-astronomy-shirts-61577067</guid>
       <title><![CDATA[Hologram Woman & Volcano T-Shirt | Futuristic POD Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9682962_0/1588337045/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9682962_0/1588337045/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9682962_0/1588337045/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-astronomy-shirts-9682988</guid>
-      <title><![CDATA[Planck Sees Perseus T-Shirt | NASA Space Galaxy Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/planck-sees-perseus</link>
-      <description><![CDATA[Explore the cosmos with our Planck Sees Perseus T-Shirt. Featuring an authentic NASA space image of our galaxy, this unique science tee is perfect for astronomy fans. #teepublic #apparel #merch #astronomy]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9682988_0/1588337247/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Planck Sees Perseus T-Shirt featuring NASA galaxy image" /><p>Explore the cosmos with our Planck Sees Perseus T-Shirt. Featuring an authentic NASA space image of our galaxy, this unique science tee is perfect for astronomy fans. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
-      <pubDate>Sun, 01 Nov 2026 00:00:13 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9682988_0/1588337247/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9682988_0/1588337247/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9682988_0/1588337247/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

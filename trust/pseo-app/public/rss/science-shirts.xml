@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:35:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:13:12 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-12674549</guid>
+      <title><![CDATA[Alien Newbies In Darkness T-Shirt | Sci-Fi Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/alien-newbies-in-darkness</link>
+      <description><![CDATA[Explore the cosmos with the Alien Newbies In Darkness T-Shirt. A funny spin on alien abduction for science fiction and astronomy fans. Shop now! #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12674549_1/1596201216/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Alien Newbies In Darkness T-Shirt showing funny extraterrestrial abduction art" /><p>Explore the cosmos with the Alien Newbies In Darkness T-Shirt. A funny spin on alien abduction for science fiction and astronomy fans. Shop now! #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Tue, 01 Dec 2026 04:13:12 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/12674549_1/1596201216/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12674549_1/1596201216/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/12674549_1/1596201216/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-12673062</guid>
       <title><![CDATA[Alien Newbies Funny Abduction T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12355702_0/1595242442/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12355702_0/1595242442/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12355702_0/1595242442/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-12353870</guid>
-      <title><![CDATA[Green Oval Shape Gemstone T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/green-oval-shape-gemstone</link>
-      <description><![CDATA[Shop the Green Oval Shape Gemstone T-Shirt featuring a unique computer-generated gem design. Perfect for crystal and mineral lovers everywhere. #teepublic #apparel #merch #science]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12353870_0/1595237363/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_1_0_x626,s_630,q_90.jpg" alt="Green Oval Shape Gemstone T-Shirt Design" /><p>Shop the Green Oval Shape Gemstone T-Shirt featuring a unique computer-generated gem design. Perfect for crystal and mineral lovers everywhere. #teepublic #apparel #merch #science</p>]]></content:encoded>
-      <pubDate>Sun, 01 Nov 2026 00:09:13 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12353870_0/1595237363/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_1_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12353870_0/1595237363/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_1_0_x626,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12353870_0/1595237363/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_1_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

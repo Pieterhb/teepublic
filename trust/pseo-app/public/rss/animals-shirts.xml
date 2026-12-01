@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Animals Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:28:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:06:12 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/animals-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Animals Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-animals-shirts-11547088</guid>
+      <title><![CDATA[Western Era Cowboy Hat 3 T-Shirt | Vintage Old West]]></title>
+      <link>https://blackpantherstore.co.za/design/western-era-cowboy-hat-3</link>
+      <description><![CDATA[Celebrate the Old West with our Western Era Cowboy Hat 3 T-Shirt. Perfect for fans of vintage cowboy history and western movies. Shop now! #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/11547088_0/1592761197/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Western Era Cowboy Hat 3 T-Shirt featuring Old West design" /><p>Celebrate the Old West with our Western Era Cowboy Hat 3 T-Shirt. Perfect for fans of vintage cowboy history and western movies. Shop now! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Tue, 01 Dec 2026 04:06:12 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/11547088_0/1592761197/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11547088_0/1592761197/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/11547088_0/1592761197/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-animals-shirts-11562535</guid>
       <title><![CDATA[Western Era Cowboy on Horseback T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/61833586_0/1719054634/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61833586_0/1719054634/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/61833586_0/1719054634/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-animals-shirts-61832884</guid>
-      <title><![CDATA[Britain Monster Truck #71 T-Shirt | High-Octane Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/britain-monster-truck-71</link>
-      <description><![CDATA[Unleash the beast with our Britain Monster Truck #71 T-Shirt. High-octane design perfect for monster truck fans. Shop print-on-demand today! #teepublic #apparel #merch #hobbies]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61832884_0/1719053159/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Britain Monster Truck #71 T-Shirt Graphic Design" /><p>Unleash the beast with our Britain Monster Truck #71 T-Shirt. High-octane design perfect for monster truck fans. Shop print-on-demand today! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
-      <pubDate>Sun, 01 Nov 2026 00:02:13 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/61832884_0/1719053159/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61832884_0/1719053159/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/61832884_0/1719053159/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
