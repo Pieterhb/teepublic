@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Professions Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:12:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:19:23 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/professions-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Professions Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-professions-shirts-15467455</guid>
+      <title><![CDATA[Petroleum Engineer T-Shirt | Blue Text Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/petroleum-engineer-in-blue-color-text</link>
+      <description><![CDATA[Showcase your profession with our Petroleum Engineer in Blue Color Text T-Shirt. Perfect gift for petroleum engineers and oil industry professionals. #teepublic #apparel #merch #engineer]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15467455_0/1603789465/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" alt="Petroleum Engineer in Blue Color Text T-Shirt mockup" /><p>Showcase your profession with our Petroleum Engineer in Blue Color Text T-Shirt. Perfect gift for petroleum engineers and oil industry professionals. #teepublic #apparel #merch #engineer</p>]]></content:encoded>
+      <pubDate>Wed, 02 Dec 2026 00:19:23 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/15467455_0/1603789465/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15467455_0/1603789465/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/15467455_0/1603789465/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-professions-shirts-15467428</guid>
       <title><![CDATA[Petroleum Engineer Green Text T-Shirt | Engineer Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/15433044_0/1603708763/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15433044_0/1603708763/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/15433044_0/1603708763/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-professions-shirts-15383877</guid>
-      <title><![CDATA[Civil Engineer Pink Text T-Shirt | Engineer Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/civil-engineer-in-pink-color-text</link>
-      <description><![CDATA[Showcase your profession with this Civil Engineer in Pink Color Text T-Shirt. Perfect apparel for civil engineers and construction professionals. #teepublic #apparel #merch #engineer]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15383877_0/1603563194/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" alt="Civil Engineer in Pink Color Text T-Shirt displayed on a model" /><p>Showcase your profession with this Civil Engineer in Pink Color Text T-Shirt. Perfect apparel for civil engineers and construction professionals. #teepublic #apparel #merch #engineer</p>]]></content:encoded>
-      <pubDate>Mon, 02 Nov 2026 00:45:25 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/15383877_0/1603563194/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15383877_0/1603563194/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/15383877_0/1603563194/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

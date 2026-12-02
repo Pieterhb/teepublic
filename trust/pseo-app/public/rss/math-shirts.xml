@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Math Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:09:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:16:23 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/math-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Math Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-math-shirts-13364973</guid>
+      <title><![CDATA[Orange USA Twenty Dollars Coin T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/orange-usa-twenty-dollars-coin-surrounded-by-other</link>
+      <description><![CDATA[Shop the Orange USA Twenty Dollars Coin T-Shirt. Featuring a unique coin design, this comfortable tee is perfect for coin collectors and history buffs. #teepublic #apparel #merch #math]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/13364973_0/1598282887/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Orange USA Twenty Dollars Coin T-Shirt featuring various coins" /><p>Shop the Orange USA Twenty Dollars Coin T-Shirt. Featuring a unique coin design, this comfortable tee is perfect for coin collectors and history buffs. #teepublic #apparel #merch #math</p>]]></content:encoded>
+      <pubDate>Wed, 02 Dec 2026 00:16:23 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/13364973_0/1598282887/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/13364973_0/1598282887/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/13364973_0/1598282887/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-math-shirts-12817328</guid>
       <title><![CDATA[Chess Shield Colorful Pawn T-Shirt | Gaming Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/61467039_0/1718197953/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61467039_0/1718197953/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/61467039_0/1718197953/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-math-shirts-61465344</guid>
-      <title><![CDATA[Sacred Geometry Art T-Shirt | Mystic Universe Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/sacred-geometry-art-1</link>
-      <description><![CDATA[Unveil mystic universe patterns with our Sacred Geometry Art T-Shirt. Embrace harmony, balance, and spiritual enlightenment today. #teepublic #apparel #merch #math]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61465344_0/1718194175/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Sacred Geometry Art #1 T-Shirt featuring intricate mystic patterns" /><p>Unveil mystic universe patterns with our Sacred Geometry Art T-Shirt. Embrace harmony, balance, and spiritual enlightenment today. #teepublic #apparel #merch #math</p>]]></content:encoded>
-      <pubDate>Mon, 02 Nov 2026 00:42:25 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/61465344_0/1718194175/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61465344_0/1718194175/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/61465344_0/1718194175/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

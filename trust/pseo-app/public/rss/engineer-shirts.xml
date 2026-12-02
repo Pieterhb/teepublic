@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:10:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:17:23 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-engineer-shirts-15467444</guid>
+      <title><![CDATA[Petroleum Engineer T-Shirt | Turquoise Black Text]]></title>
+      <link>https://blackpantherstore.co.za/design/petroleum-engineer-in-turquoise-black-color-text</link>
+      <description><![CDATA[Showcase your profession with this Petroleum Engineer T-Shirt featuring bold turquoise and black typography. Perfect gift for petroleum engineers. #teepublic #apparel #merch #engineer]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15467444_0/1603789451/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_5_451x,s_630,q_90.jpg" alt="Petroleum Engineer in Turquoise Black Color Text T-Shirt" /><p>Showcase your profession with this Petroleum Engineer T-Shirt featuring bold turquoise and black typography. Perfect gift for petroleum engineers. #teepublic #apparel #merch #engineer</p>]]></content:encoded>
+      <pubDate>Wed, 02 Dec 2026 00:17:23 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/15467444_0/1603789451/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15467444_0/1603789451/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_5_451x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/15467444_0/1603789451/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-engineer-shirts-15467437</guid>
       <title><![CDATA[Petroleum Engineer T-Shirt | Typography Science Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/15384373_0/1603564891/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15384373_0/1603564891/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/15384373_0/1603564891/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-engineer-shirts-15407004</guid>
-      <title><![CDATA[Electrical Engineer Purple Text T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/electrical-engineer-in-purple-color-text</link>
-      <description><![CDATA[Shop the Electrical Engineer in Purple Color Text T-Shirt. Perfect gift for electrical engineers, science lovers, and professionals. Order yours today! #teepublic #apparel #merch #engineer]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15407004_0/1603637923/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" alt="Electrical Engineer in Purple Color Text T-Shirt mockup" /><p>Shop the Electrical Engineer in Purple Color Text T-Shirt. Perfect gift for electrical engineers, science lovers, and professionals. Order yours today! #teepublic #apparel #merch #engineer</p>]]></content:encoded>
-      <pubDate>Mon, 02 Nov 2026 00:43:25 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/15407004_0/1603637923/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15407004_0/1603637923/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/15407004_0/1603637923/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
