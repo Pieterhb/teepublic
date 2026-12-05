@@ -14,6 +14,43 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
+// Precompute duplicate seo_title / meta_description values at build time so every product page
+// has a unique <title> and <meta name="description"> without altering visible page content.
+const duplicateSeoTitles = (() => {
+  const counts = new Map<string, number>();
+  for (const p of products) {
+    if (p.seo_title) counts.set(p.seo_title, (counts.get(p.seo_title) ?? 0) + 1);
+  }
+  return new Set(Array.from(counts.entries()).filter(([, c]) => c > 1).map(([k]) => k));
+})();
+
+const duplicateMetaDescriptions = (() => {
+  const counts = new Map<string, number>();
+  for (const p of products) {
+    if (p.meta_description) counts.set(p.meta_description, (counts.get(p.meta_description) ?? 0) + 1);
+  }
+  return new Set(Array.from(counts.entries()).filter(([, c]) => c > 1).map(([k]) => k));
+})();
+
+function getUniqueSeoMeta(product: NonNullable<ReturnType<typeof getProductBySlug>>) {
+  const title =
+    product.seo_title && !duplicateSeoTitles.has(product.seo_title)
+      ? product.seo_title
+      : product.title;
+
+  const baseDesc =
+    product.meta_description ||
+    product.description ||
+    `Shop ${product.title} design by ${product.artist || 'independent artists'} on TeePublic.`;
+
+  const description =
+    product.meta_description && duplicateMetaDescriptions.has(product.meta_description)
+      ? `${product.title} — ${baseDesc}`
+      : baseDesc;
+
+  return { title, description };
+}
+
 export async function generateStaticParams() {
   // All 3,756 products (~7,991 total files) — well under Cloudflare's 20,000-file limit
   return products.map((product) => ({
@@ -28,8 +65,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!product) return {};
 
   const imageUrl = product.image_url || 'https://blackpantherstore.co.za/logo.png';
-  const title = product.seo_title || product.title;
-  const description = product.meta_description || product.description || `Shop ${product.title} design by ${product.artist || 'independent artists'} on TeePublic.`;
+  const { title, description } = getUniqueSeoMeta(product);
 
   return {
     title,

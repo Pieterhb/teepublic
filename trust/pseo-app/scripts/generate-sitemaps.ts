@@ -20,8 +20,19 @@ function main() {
   const categories = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'categories.json'), 'utf-8'));
   const today = new Date().toISOString().split('T')[0];
 
-  // 1. Generate Static Pages Sitemap
-  const totalDesignPages = Math.ceil(products.length / 60);
+  // Build design_id -> lastmod date map from scrape_timestamp so unchanged URLs keep truthful dates
+  const productDateMap = new Map<number, string>();
+  let latestProductDate = '';
+  for (const p of products) {
+    const d = typeof p.scrape_timestamp === 'string' && p.scrape_timestamp.includes('T')
+      ? p.scrape_timestamp.split('T')[0]
+      : today;
+    productDateMap.set(p.design_id, d);
+    if (d > latestProductDate) latestProductDate = d;
+  }
+  if (!latestProductDate) latestProductDate = today;
+
+  // 1. Generate Static Pages Sitemap (core pages only; pagination is discovered via HTML links)
   const staticPages = [
     { url: `${DOMAIN}/`, changefreq: 'daily', priority: '1.0' },
     { url: `${DOMAIN}/designs`, changefreq: 'daily', priority: '0.9' },
@@ -29,13 +40,9 @@ function main() {
     { url: `${DOMAIN}/privacy-policy`, changefreq: 'monthly', priority: '0.3' },
   ];
 
-  for (let i = 2; i <= totalDesignPages; i++) {
-    staticPages.push({ url: `${DOMAIN}/designs/page/${i}`, changefreq: 'weekly', priority: '0.8' });
-  }
-
   let pagesXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
   staticPages.forEach((p) => {
-    pagesXml += `  <url>\n    <loc>${p.url}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n  </url>\n`;
+    pagesXml += `  <url>\n    <loc>${p.url}</loc>\n    <lastmod>${latestProductDate}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n  </url>\n`;
   });
   pagesXml += `</urlset>`;
   fs.writeFileSync(path.join(PUBLIC_DIR, 'sitemap-pages.xml'), pagesXml);
@@ -44,7 +51,12 @@ function main() {
   const activeCategories = categories.filter((c: any) => c.productIds && c.productIds.length > 0);
   let catXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
   activeCategories.forEach((c: any) => {
-    catXml += generateSitemapItem(`${DOMAIN}/${c.slug}`, today, 'weekly', '0.8') + '\n';
+    let catLastmod = '';
+    for (const id of c.productIds) {
+      const d = productDateMap.get(id) || '';
+      if (d > catLastmod) catLastmod = d;
+    }
+    catXml += generateSitemapItem(`${DOMAIN}/${c.slug}`, catLastmod || latestProductDate, 'weekly', '0.8') + '\n';
   });
   catXml += `</urlset>`;
   fs.writeFileSync(path.join(PUBLIC_DIR, 'sitemap-categories.xml'), catXml);
@@ -57,7 +69,8 @@ function main() {
     const chunk = products.slice(i, i + chunkSize);
     let pXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
     chunk.forEach((p: any) => {
-      pXml += generateSitemapItem(`${DOMAIN}/design/${p.slug}`, today, 'weekly', '0.7') + '\n';
+      const lastmod = productDateMap.get(p.design_id) || latestProductDate;
+      pXml += generateSitemapItem(`${DOMAIN}/design/${p.slug}`, lastmod, 'weekly', '0.7') + '\n';
     });
     pXml += `</urlset>`;
     const name = `sitemap-products-${Math.floor(i / chunkSize) + 1}.xml`;
@@ -70,7 +83,7 @@ function main() {
   
   const allSitemaps = ['sitemap-pages.xml', 'sitemap-categories.xml', ...productSitemaps];
   allSitemaps.forEach(sm => {
-    indexXml += `  <sitemap>\n    <loc>${DOMAIN}/${sm}</loc>\n    <lastmod>${today}</lastmod>\n  </sitemap>\n`;
+    indexXml += `  <sitemap>\n    <loc>${DOMAIN}/${sm}</loc>\n    <lastmod>${latestProductDate}</lastmod>\n  </sitemap>\n`;
   });
   
   indexXml += `</sitemapindex>`;
