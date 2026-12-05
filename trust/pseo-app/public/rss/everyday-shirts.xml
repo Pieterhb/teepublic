@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Everyday Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:30:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:08:26 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/everyday-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Everyday Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-everyday-shirts-63247448</guid>
+      <title><![CDATA[World Rugby Champions #19 T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/world-rugby-champions-19</link>
+      <description><![CDATA[Embrace South African rugby pride with the World Rugby Champions #19 T-Shirt. Comfortable, durable apparel crafted for die-hard rugby fans. #teepublic #apparel #merch #rugby]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63247448_0/1721558355/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" alt="World Rugby Champions #19 T-Shirt for South Africa fans" /><p>Embrace South African rugby pride with the World Rugby Champions #19 T-Shirt. Comfortable, durable apparel crafted for die-hard rugby fans. #teepublic #apparel #merch #rugby</p>]]></content:encoded>
+      <pubDate>Sat, 05 Dec 2026 00:08:26 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/63247448_0/1721558355/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63247448_0/1721558355/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/63247448_0/1721558355/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-everyday-shirts-63313266</guid>
       <title><![CDATA[Green and Gold Rugby Player #11 T-Shirt | Fan Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63418972_0/1721814870/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63418972_0/1721814870/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63418972_0/1721814870/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-everyday-shirts-63937964</guid>
-      <title><![CDATA[Bald Eagle Motorcycle T-Shirt | Freedom Biker Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/ride-with-the-bald-eagle-on-a-motorcyle-1</link>
-      <description><![CDATA[Experience freedom with our Bald Eagle Motorcycle T-Shirt. Perfect for bikers and patriots who love the open road. Order your adventure tee today! #teepublic #apparel #merch #bird]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63937964_0/1722694833/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Bald eagle riding a powerful motorcycle patriotic t-shirt design" /><p>Experience freedom with our Bald Eagle Motorcycle T-Shirt. Perfect for bikers and patriots who love the open road. Order your adventure tee today! #teepublic #apparel #merch #bird</p>]]></content:encoded>
-      <pubDate>Thu, 05 Nov 2026 10:57:08 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63937964_0/1722694833/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63937964_0/1722694833/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63937964_0/1722694833/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

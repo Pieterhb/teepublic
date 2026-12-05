@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-04T02:33:04.554Z",
-  "lastAdvanceDate": "2026-12-04",
-  "dayCounter": 106,
-  "totalPinned": 1166,
+  "lastUpdated": "2026-12-05T00:11:26.540Z",
+  "lastAdvanceDate": "2026-12-05",
+  "dayCounter": 107,
+  "totalPinned": 1177,
   "pinnedIds": [
     "93523632",
     "8330152",
@@ -1169,10 +1169,35 @@
     "63313266",
     "23760090",
     "12735525",
-    "63247804"
+    "63247804",
+    "61390024",
+    "61869856",
+    "11659595",
+    "61389856",
+    "61389849",
+    "13364976",
+    "23780730",
+    "63247448",
+    "23780779",
+    "12763080",
+    "63313226"
   ],
   "boardFeeds": {
     "astronomy-shirts": [
+      {
+        "design_id": "61390024",
+        "slug": "spiritual-connection-art-27",
+        "title": "Spiritual Connection Art #27 T-Shirt",
+        "seo_title": "Spiritual Connection Art T-Shirt | Meditation Tee",
+        "description": "Unlock the power of the universe with our Spiritual Connection Art T-Shirt. Crafted to inspire peace, harmony, and enlightenment. Shop now!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61390024_0/1718036057/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Spiritual Connection Art T-Shirt featuring meditation and universe design",
+        "niche": "Astronomy",
+        "secondary_niche": "",
+        "primary_keyword": "Spiritual Connection Art T-Shirt",
+        "tags": "spiritual, ai art, digital art, digital artwork, meditation, spiritual awakening, spirituality, yoga",
+        "pubDate": "Sat, 05 Dec 2026 00:01:26 GMT"
+      },
       {
         "design_id": "61577291",
         "slug": "hologram-woman-and-a-volcano-12",
@@ -1578,23 +1603,23 @@
         "primary_keyword": "Cassiopeia T-Shirt",
         "tags": "free, galaxy, moon, nasa, online, planet, solar, space, star, sun, unique",
         "pubDate": "Fri, 06 Nov 2026 10:47:58 GMT"
-      },
-      {
-        "design_id": "9684362",
-        "slug": "towering-infernos",
-        "title": "Towering Infernos T-Shirt",
-        "seo_title": "Towering Infernos NASA Galaxy T-Shirt",
-        "description": "Explore the cosmos with our Towering Infernos NASA Galaxy T-Shirt. Featuring stunning public domain space imagery for astronomy lovers.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9684362_0/1588340295/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Towering Infernos NASA Galaxy T-Shirt featuring stunning space imagery",
-        "niche": "Astronomy",
-        "secondary_niche": "Physics",
-        "primary_keyword": "NASA galaxy t-shirt",
-        "tags": "free, galaxy, moon, nasa, online, planet, solar, space, star, sun, unique",
-        "pubDate": "Thu, 05 Nov 2026 10:50:08 GMT"
       }
     ],
     "hobbies-shirts": [
+      {
+        "design_id": "61869856",
+        "slug": "american-monster-truck-116",
+        "title": "American Monster Truck #116 T-Shirt",
+        "seo_title": "American Monster Truck #116 T-Shirt",
+        "description": "Unleash the beast with our American Monster Truck #116 T-Shirt. High-octane digital art for hardcore truck fans. Order your print-on-demand tee today!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61869856_0/1719146139/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "American Monster Truck #116 T-Shirt Design",
+        "niche": "hobbies",
+        "secondary_niche": "",
+        "primary_keyword": "monster truck t-shirt",
+        "tags": "monster truck, ai art, ai generated, american, american truck, artificial intelligence, digital art, digital artwork, monster trucks, monsters, truck",
+        "pubDate": "Sat, 05 Dec 2026 00:02:26 GMT"
+      },
       {
         "design_id": "61869295",
         "slug": "portugal-monster-truck-95",
@@ -2000,23 +2025,23 @@
         "primary_keyword": "South Africa rugby t-shirt",
         "tags": "rugby player, africa, rugby, rugby world cup, south africa, sport, sports, springbok, springboks",
         "pubDate": "Fri, 06 Nov 2026 10:48:58 GMT"
-      },
-      {
-        "design_id": "63418425",
-        "slug": "green-and-gold-rugby-player-52",
-        "title": "Green and Gold Rugby Player #52 T-Shirt",
-        "seo_title": "Green and Gold Rugby Player T-Shirt | South Africa Fan",
-        "description": "Embrace the spirit of South African rugby with our green and gold rugby player t-shirt. Perfect for die-hard fans cheering from the stands.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/63418425_0/1721814179/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Green and Gold Rugby Player #52 T-Shirt for South Africa Fans",
-        "niche": "hobbies",
-        "secondary_niche": "sports",
-        "primary_keyword": "South Africa rugby t-shirt",
-        "tags": "rugby player, africa, rugby, rugby world cup, south africa, sport, sports, springbok, springboks",
-        "pubDate": "Thu, 05 Nov 2026 10:51:08 GMT"
       }
     ],
     "animals-shirts": [
+      {
+        "design_id": "11659595",
+        "slug": "western-era-cowboy-on-horseback-13",
+        "title": "Western Era - Cowboy on Horseback 13 T-Shirt",
+        "seo_title": "Western Era Cowboy on Horseback T-Shirt",
+        "description": "Celebrate the Old West with our Western Era Cowboy on Horseback T-Shirt. Perfect vintage design for fans of classic cowboy history and westerns.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/11659595_0/1593079778/i_m:bi_production_blanks_z4jtymp7j16d6pgpvkl4_1462829016,c_56_0_x626,s_630,q_90.jpg",
+        "image_alt": "Vintage Western Era Cowboy on Horseback T-Shirt Design",
+        "niche": "hobbies",
+        "secondary_niche": "animals",
+        "primary_keyword": "cowboy on horseback t-shirt",
+        "tags": "cowboy on horseback, cowboy, era, gunslinger, old west, revolver, rifle, usa, western",
+        "pubDate": "Sat, 05 Dec 2026 00:03:26 GMT"
+      },
       {
         "design_id": "11564035",
         "slug": "western-era-cowboy-and-cowgirl-on-horseback",
@@ -2422,23 +2447,23 @@
         "primary_keyword": "Thailand monster truck t-shirt",
         "tags": "monster truck, ai art, ai generated, artificial intelligence, digital art, digital artwork, monster trucks, monsters, thailand, truck",
         "pubDate": "Fri, 06 Nov 2026 10:49:58 GMT"
-      },
-      {
-        "design_id": "61832913",
-        "slug": "sweden-monster-truck-77",
-        "title": "Sweden Monster Truck #77 T-Shirt",
-        "seo_title": "Sweden Monster Truck T-Shirt | High-Octane Apparel",
-        "description": "Unleash your inner beast with the Sweden Monster Truck #77 T-Shirt. High-octane digital art for hardcore truck fans and adrenaline seekers.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/61832913_0/1719053222/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Sweden Monster Truck #77 T-Shirt graphic design",
-        "niche": "hobbies",
-        "secondary_niche": "animals",
-        "primary_keyword": "Sweden Monster Truck T-Shirt",
-        "tags": "monster truck, ai art, ai generated, artificial intelligence, digital art, digital artwork, monster trucks, monsters, sweden, truck",
-        "pubDate": "Thu, 05 Nov 2026 10:52:08 GMT"
       }
     ],
     "minimalist-engineer-shirts": [
+      {
+        "design_id": "61389856",
+        "slug": "spiritual-connection-art-19",
+        "title": "Spiritual Connection Art #19 T-Shirt",
+        "seo_title": "Spiritual Connection Art T-Shirt | Meditation Apparel",
+        "description": "Unlock the power of the universe with our Spiritual Connection Art T-Shirt. Crafted to inspire peace, harmony, and enlightenment in your daily life.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61389856_0/1718035722/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Spiritual Connection Art #19 T-Shirt with meditation theme design",
+        "niche": "Everyday",
+        "secondary_niche": "Meditation",
+        "primary_keyword": "spiritual connection art t-shirt",
+        "tags": "spiritual, ai art, digital art, digital artwork, meditation, spiritual awakening, spirituality, yoga",
+        "pubDate": "Sat, 05 Dec 2026 00:04:26 GMT"
+      },
       {
         "design_id": "61577064",
         "slug": "hologram-woman-and-a-volcano-6",
@@ -2844,23 +2869,23 @@
         "primary_keyword": "Lover Pink T-Shirt",
         "tags": "lover word, blue, cool, green, lover, new, orange, pink, slogan, yellow",
         "pubDate": "Fri, 06 Nov 2026 10:50:58 GMT"
-      },
-      {
-        "design_id": "9077022",
-        "slug": "lover-red",
-        "title": "Lover Red T-Shirt",
-        "seo_title": "Lover Red T-Shirt | Minimalist Word Tee",
-        "description": "Make a statement with our Lover Red T-Shirt. Featuring a powerful minimalist word design, this comfortable tee brings bold style to your everyday wardrobe.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9077022_0/1586773590/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Lover Red T-Shirt with minimalist typography",
-        "niche": "Everyday",
-        "secondary_niche": "Typography",
-        "primary_keyword": "Lover Red T-Shirt",
-        "tags": "lover word, blue, cool, green, lover, new, orange, pink, slogan, yellow",
-        "pubDate": "Thu, 05 Nov 2026 10:53:08 GMT"
       }
     ],
     "minimalist-shirts": [
+      {
+        "design_id": "61389849",
+        "slug": "spiritual-connection-art-16",
+        "title": "Spiritual Connection Art #16 T-Shirt",
+        "seo_title": "Spiritual Connection Art T-Shirt | Meditation Apparel",
+        "description": "Unlock the power of the universe with our Spiritual Connection Art T-Shirt. Crafted to inspire peace, harmony, and enlightenment in your daily life.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61389849_0/1718035694/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Spiritual Connection Art #16 T-Shirt featuring digital meditation artwork",
+        "niche": "Yoga",
+        "secondary_niche": "Meditation",
+        "primary_keyword": "spiritual t-shirt",
+        "tags": "spiritual, ai art, digital art, digital artwork, meditation, spiritual awakening, spirituality, yoga",
+        "pubDate": "Sat, 05 Dec 2026 00:05:26 GMT"
+      },
       {
         "design_id": "61577058",
         "slug": "hologram-woman-and-a-volcano-4",
@@ -3266,23 +3291,23 @@
         "primary_keyword": "Love Yellow T-Shirt",
         "tags": "blue, cool, green, love, new, orange, pink, slogan, yellow",
         "pubDate": "Fri, 06 Nov 2026 10:51:58 GMT"
-      },
-      {
-        "design_id": "9076014",
-        "slug": "love-red",
-        "title": "Love Red T-Shirt",
-        "seo_title": "Love Red T-Shirt | Minimalist Typography Tee",
-        "description": "Make a bold statement with our Love Red T-Shirt. Featuring powerful minimalist typography, this comfortable slogan tee is perfect for everyday wear.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9076014_0/1586770964/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Love Red T-Shirt minimalist typography slogan tee",
-        "niche": "Everyday",
-        "secondary_niche": "Love",
-        "primary_keyword": "Love Red T-Shirt",
-        "tags": "blue, cool, green, love, new, orange, pink, slogan, yellow",
-        "pubDate": "Thu, 05 Nov 2026 10:54:08 GMT"
       }
     ],
     "math-shirts": [
+      {
+        "design_id": "13364976",
+        "slug": "pink-usa-twenty-dollars-coin-surrounded-by-other-c",
+        "title": "Pink USA Twenty Dollars Coin - Surrounded by other Coins T-Shirt",
+        "seo_title": "Pink USA Twenty Dollars Coin T-Shirt",
+        "description": "Shop the Pink USA Twenty Dollars Coin T-Shirt featuring a unique coin design. Made for coin collectors and history lovers. Order yours today!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/13364976_0/1598282876/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Pink USA Twenty Dollars Coin Surrounded by other Coins T-Shirt",
+        "niche": "Math",
+        "secondary_niche": "Physics",
+        "primary_keyword": "USA coin t-shirt",
+        "tags": "coin, medal, metal, mint, money, plastic",
+        "pubDate": "Sat, 05 Dec 2026 00:06:26 GMT"
+      },
       {
         "design_id": "13364993",
         "slug": "red-usa-twenty-dollars-coin-surrounded-by-other-co",
@@ -3688,23 +3713,23 @@
         "primary_keyword": "Sacred Geometry T-Shirt",
         "tags": "geometry, ai art, digital art, digital artwork, geometry shapes, meditation, sacred geometry",
         "pubDate": "Fri, 06 Nov 2026 10:52:58 GMT"
-      },
-      {
-        "design_id": "61466828",
-        "slug": "sacred-geometry-art-9",
-        "title": "Sacred Geometry Art #9 T-Shirt",
-        "seo_title": "Sacred Geometry Art T-Shirt | Spiritual Harmony Tee",
-        "description": "Unveil mystic universal patterns with our Sacred Geometry Art T-Shirt. Designed for meditation, harmony, and spiritual enlightenment. Shop now!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/61466828_0/1718197528/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Sacred Geometry Art #9 T-Shirt featuring intricate digital geometry shapes",
-        "niche": "Math",
-        "secondary_niche": "Physics",
-        "primary_keyword": "sacred geometry art",
-        "tags": "geometry, ai art, digital art, digital artwork, geometry shapes, meditation, sacred geometry",
-        "pubDate": "Thu, 05 Nov 2026 10:55:08 GMT"
       }
     ],
     "engineer-shirts": [
+      {
+        "design_id": "23780730",
+        "slug": "black-panther-art-nasa-space-badge-167",
+        "title": "Black Panther Art - NASA Space Badge 167 T-Shirt",
+        "seo_title": "NASA Space Badge T-Shirt | Black Panther Art",
+        "description": "Shop the official-style Black Panther NASA Space Badge T-Shirt. Featuring vintage astronaut mission patch art, perfect for space and astronomy fans.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/23780730_0/1629367950/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Black Panther Art NASA Space Badge T-Shirt displayed flat",
+        "niche": "Astronomy",
+        "secondary_niche": "Engineer",
+        "primary_keyword": "NASA Space Badge T-Shirt",
+        "tags": "astronaut, badge, space",
+        "pubDate": "Sat, 05 Dec 2026 00:07:26 GMT"
+      },
       {
         "design_id": "23780736",
         "slug": "black-panther-art-nasa-space-badge-169",
@@ -4110,23 +4135,23 @@
         "primary_keyword": "Computer Engineer T-Shirt",
         "tags": "computer engineering, aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
         "pubDate": "Fri, 06 Nov 2026 10:53:58 GMT"
-      },
-      {
-        "design_id": "15407020",
-        "slug": "electrical-engineer-in-blue-color-text",
-        "title": "Electrical Engineer in Blue Color Text T-Shirt",
-        "seo_title": "Electrical Engineer T-Shirt | Blue Text Design",
-        "description": "Showcase your profession with our Electrical Engineer in Blue Color Text T-Shirt. Perfect gift for electrical engineers. Shop comfortable POD apparel today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/15407020_0/1603637944/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg",
-        "image_alt": "Electrical Engineer in Blue Color Text T-Shirt apparel mockup",
-        "niche": "Engineer",
-        "secondary_niche": "",
-        "primary_keyword": "Electrical Engineer T-Shirt",
-        "tags": "electrical engineering, aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
-        "pubDate": "Thu, 05 Nov 2026 10:56:08 GMT"
       }
     ],
     "everyday-shirts": [
+      {
+        "design_id": "63247448",
+        "slug": "world-rugby-champions-19",
+        "title": "World Rugby Champions #19 T-Shirt",
+        "seo_title": "World Rugby Champions #19 T-Shirt",
+        "description": "Embrace South African rugby pride with the World Rugby Champions #19 T-Shirt. Comfortable, durable apparel crafted for die-hard rugby fans.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/63247448_0/1721558355/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "World Rugby Champions #19 T-Shirt for South Africa fans",
+        "niche": "Rugby",
+        "secondary_niche": "Sports",
+        "primary_keyword": "World Rugby Champions T-Shirt",
+        "tags": "rugby, champions, champs, rugby player, rugby world cup, south africa, sport, sports, springboks",
+        "pubDate": "Sat, 05 Dec 2026 00:08:26 GMT"
+      },
       {
         "design_id": "63313266",
         "slug": "green-and-gold-rugby-player-11",
@@ -4532,23 +4557,23 @@
         "primary_keyword": "Green and Gold Rugby T-Shirt",
         "tags": "rugby player, africa, rugby, rugby world cup, south africa, sport, sports, springbok, springboks",
         "pubDate": "Fri, 06 Nov 2026 10:54:58 GMT"
-      },
-      {
-        "design_id": "63937964",
-        "slug": "ride-with-the-bald-eagle-on-a-motorcyle-1",
-        "title": "Ride with the Bald Eagle on a Motorcyle #1 T-Shirt",
-        "seo_title": "Bald Eagle Motorcycle T-Shirt | Freedom Biker Tee",
-        "description": "Experience freedom with our Bald Eagle Motorcycle T-Shirt. Perfect for bikers and patriots who love the open road. Order your adventure tee today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/63937964_0/1722694833/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Bald eagle riding a powerful motorcycle patriotic t-shirt design",
-        "niche": "Bird",
-        "secondary_niche": "hobbies",
-        "primary_keyword": "Bald Eagle Motorcycle T-Shirt",
-        "tags": "motorcycle, adventure, bike, biker, camping, eagle, freedom, highway, journey, nature, patriot, ride, road, travel",
-        "pubDate": "Thu, 05 Nov 2026 10:57:08 GMT"
       }
     ],
     "professions-shirts": [
+      {
+        "design_id": "23780779",
+        "slug": "black-panther-art-nasa-space-badge-171",
+        "title": "Black Panther Art - NASA Space Badge 171 T-Shirt",
+        "seo_title": "Black Panther NASA Space Badge T-Shirt",
+        "description": "Shop the Black Panther NASA Space Badge T-Shirt. Featuring an authentic-style space mission patch design for astronomy fans and space enthusiasts.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/23780779_0/1629368003/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Black Panther Art NASA Space Badge T-Shirt design on apparel",
+        "niche": "Astronomy",
+        "secondary_niche": "Engineer",
+        "primary_keyword": "NASA space badge t-shirt",
+        "tags": "astronaut, badge, space",
+        "pubDate": "Sat, 05 Dec 2026 00:09:26 GMT"
+      },
       {
         "design_id": "23760090",
         "slug": "black-panther-art-nasa-space-badge-159",
@@ -4954,23 +4979,23 @@
         "primary_keyword": "Civil Engineer T-Shirt",
         "tags": "civil engineering, aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
         "pubDate": "Fri, 06 Nov 2026 10:55:58 GMT"
-      },
-      {
-        "design_id": "15406412",
-        "slug": "computer-engineer-in-orange-color-text",
-        "title": "Computer Engineer in Orange Color Text T-Shirt",
-        "seo_title": "Computer Engineer T-Shirt | Orange Text Design",
-        "description": "Shop the Computer Engineer in Orange Color Text T-Shirt. Perfect for computer engineering professionals and hardware-software integration enthusiasts.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/15406412_0/1603636662/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg",
-        "image_alt": "Computer Engineer in Orange Color Text T-Shirt mockup",
-        "niche": "Engineer",
-        "secondary_niche": "Developer",
-        "primary_keyword": "Computer Engineer T-Shirt",
-        "tags": "computer engineering, aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
-        "pubDate": "Thu, 05 Nov 2026 10:58:08 GMT"
       }
     ],
     "science-shirts": [
+      {
+        "design_id": "12763080",
+        "slug": "ufos-they-come-from-outer-space",
+        "title": "UFO's - They come from outer space... T-Shirt",
+        "seo_title": "UFO Outer Space T-Shirt | Alien Sci-Fi Tee",
+        "description": "Explore the cosmos with this UFO outer space t-shirt. Perfect for sci-fi fans and astronomy enthusiasts who believe in extraterrestrial life.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/12763080_0/1596469731/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "UFOs They come from outer space t-shirt design mockup",
+        "niche": "Astronomy",
+        "secondary_niche": "Science",
+        "primary_keyword": "UFO t-shirt",
+        "tags": "ufos, abduction, alien abduction, aliens, aliens exist, astronomy, cosmos, extraterrestrial, i want to believe, paranormal, science, science fiction, ufo",
+        "pubDate": "Sat, 05 Dec 2026 00:10:26 GMT"
+      },
       {
         "design_id": "12735525",
         "slug": "pink-alien-creature",
@@ -5376,23 +5401,23 @@
         "primary_keyword": "heart gemstone t-shirt",
         "tags": "crystal, cute, diamond, gem, gems, gemstone, gemstones, heart, pattern, rock, stone, stones",
         "pubDate": "Fri, 06 Nov 2026 10:56:58 GMT"
-      },
-      {
-        "design_id": "12355659",
-        "slug": "yellow-square-shape-gemstone",
-        "title": "Yellow Square Shape Gemstone T-Shirt",
-        "seo_title": "Yellow Square Shape Gemstone T-Shirt",
-        "description": "Discover the unique Yellow Square Shape Gemstone T-Shirt. Featuring a computer-generated crystal pattern, perfect for geology and gem lovers everywhere.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/12355659_0/1595242430/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Yellow Square Shape Gemstone T-Shirt featuring computer-generated crystal design",
-        "niche": "science",
-        "secondary_niche": "",
-        "primary_keyword": "Yellow Square Gemstone T-Shirt",
-        "tags": "crystal, cute, diamond, gem, gems, gemstone, gemstones, geology, pattern, rock, stone",
-        "pubDate": "Thu, 05 Nov 2026 10:59:08 GMT"
       }
     ],
     "social": [
+      {
+        "design_id": "63313226",
+        "slug": "green-and-gold-rugby-player-6",
+        "title": "Green and Gold Rugby Player #6 T-Shirt",
+        "seo_title": "Green and Gold Rugby Player #6 T-Shirt",
+        "description": "Embrace the spirit of South African rugby with our Green and Gold Rugby Player #6 T-Shirt. Perfect for die-hard fans cheering from the stands.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/63313226_0/1721657214/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Green and Gold Rugby Player #6 T-Shirt for South African rugby fans",
+        "niche": "Sports",
+        "secondary_niche": "Rugby",
+        "primary_keyword": "South Africa rugby t-shirt",
+        "tags": "rugby player, africa, rugby, rugby world cup, south africa, sport, sports, springbok, springboks",
+        "pubDate": "Sat, 05 Dec 2026 00:11:26 GMT"
+      },
       {
         "design_id": "63247804",
         "slug": "world-rugby-champions-27",
@@ -5798,20 +5823,6 @@
         "primary_keyword": "bald eagle motorcycle t-shirt",
         "tags": "motorcycle, adventure, bike, biker, camping, eagle, freedom, highway, journey, nature, patriot, ride, road, travel",
         "pubDate": "Fri, 06 Nov 2026 10:57:58 GMT"
-      },
-      {
-        "design_id": "63938849",
-        "slug": "ride-with-the-bald-eagle-on-a-motorcyle-15",
-        "title": "Ride with the Bald Eagle on a Motorcyle #15 T-Shirt",
-        "seo_title": "Bald Eagle Motorcycle T-Shirt | Freedom Biker Tee",
-        "description": "Experience freedom with our bald eagle and motorcycle t-shirt. Perfect patriotic gift for bikers and adventure lovers. Order your graphic tee today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/63938849_0/1722696412/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Bald eagle soaring next to a powerful motorcycle on a vintage style t-shirt design",
-        "niche": "Bird",
-        "secondary_niche": "hobbies",
-        "primary_keyword": "bald eagle t-shirt",
-        "tags": "motorcycle, adventure, bike, biker, camping, eagle, freedom, highway, journey, nature, patriot, ride, road, travel",
-        "pubDate": "Thu, 05 Nov 2026 11:00:08 GMT"
       }
     ]
   }

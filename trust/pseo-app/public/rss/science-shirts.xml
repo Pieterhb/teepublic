@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:10:26 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-12763080</guid>
+      <title><![CDATA[UFO Outer Space T-Shirt | Alien Sci-Fi Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/ufos-they-come-from-outer-space</link>
+      <description><![CDATA[Explore the cosmos with this UFO outer space t-shirt. Perfect for sci-fi fans and astronomy enthusiasts who believe in extraterrestrial life. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12763080_0/1596469731/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="UFOs They come from outer space t-shirt design mockup" /><p>Explore the cosmos with this UFO outer space t-shirt. Perfect for sci-fi fans and astronomy enthusiasts who believe in extraterrestrial life. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Sat, 05 Dec 2026 00:10:26 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/12763080_0/1596469731/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12763080_0/1596469731/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/12763080_0/1596469731/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-12735525</guid>
       <title><![CDATA[Pink Alien Creature T-Shirt | Cute Extraterrestrial Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12351665_0/1595231612/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12351665_0/1595231612/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12351665_0/1595231612/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-12355659</guid>
-      <title><![CDATA[Yellow Square Shape Gemstone T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/yellow-square-shape-gemstone</link>
-      <description><![CDATA[Discover the unique Yellow Square Shape Gemstone T-Shirt. Featuring a computer-generated crystal pattern, perfect for geology and gem lovers everywhere. #teepublic #apparel #merch #science]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12355659_0/1595242430/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Yellow Square Shape Gemstone T-Shirt featuring computer-generated crystal design" /><p>Discover the unique Yellow Square Shape Gemstone T-Shirt. Featuring a computer-generated crystal pattern, perfect for geology and gem lovers everywhere. #teepublic #apparel #merch #science</p>]]></content:encoded>
-      <pubDate>Thu, 05 Nov 2026 10:59:08 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12355659_0/1595242430/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12355659_0/1595242430/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12355659_0/1595242430/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
