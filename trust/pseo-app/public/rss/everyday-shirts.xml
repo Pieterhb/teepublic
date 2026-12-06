@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Everyday Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:08:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:25:36 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/everyday-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Everyday Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-everyday-shirts-9781520</guid>
+      <title><![CDATA[Its Groovy Man T-Shirt | Retro Funny Satire Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/its-groovy-man</link>
+      <description><![CDATA[Brighten your day with the Its Groovy Man T-Shirt. A cool, vintage satire tee designed for humor lovers. Shop unique funny shirts online now. #teepublic #apparel #merch #everyday]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9781520_0/1588595035/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" alt="Its Groovy Man retro humor satire typography t-shirt" /><p>Brighten your day with the Its Groovy Man T-Shirt. A cool, vintage satire tee designed for humor lovers. Shop unique funny shirts online now. #teepublic #apparel #merch #everyday</p>]]></content:encoded>
+      <pubDate>Sun, 06 Dec 2026 09:25:36 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/9781520_0/1588595035/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9781520_0/1588595035/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/9781520_0/1588595035/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-everyday-shirts-63247448</guid>
       <title><![CDATA[World Rugby Champions #19 T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63938480_0/1722695781/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63938480_0/1722695781/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63938480_0/1722695781/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-everyday-shirts-63418972</guid>
-      <title><![CDATA[Green and Gold Rugby Player #63 T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/green-and-gold-rugby-player-63</link>
-      <description><![CDATA[Show your passion with the Green and Gold Rugby Player #63 T-Shirt. Crafted for ultimate comfort and South African rugby fans. Shop now! #teepublic #apparel #merch #sports]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63418972_0/1721814870/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Green and Gold Rugby Player #63 T-Shirt for South Africa fans" /><p>Show your passion with the Green and Gold Rugby Player #63 T-Shirt. Crafted for ultimate comfort and South African rugby fans. Shop now! #teepublic #apparel #merch #sports</p>]]></content:encoded>
-      <pubDate>Fri, 06 Nov 2026 10:54:58 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63418972_0/1721814870/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63418972_0/1721814870/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63418972_0/1721814870/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
