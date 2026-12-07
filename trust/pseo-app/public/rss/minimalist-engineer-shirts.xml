@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:21:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:25:00 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61390016</guid>
+      <title><![CDATA[Spiritual Connection Art T-Shirt | Meditation Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/spiritual-connection-art-25</link>
+      <description><![CDATA[Unlock the power of the universe with our Spiritual Connection Art T-Shirt. Perfect for meditation, yoga, and finding daily peace and enlightenment. #teepublic #apparel #merch #yoga]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61390016_0/1718036010/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Spiritual Connection Art T-Shirt featuring meditation and spiritual awakening design" /><p>Unlock the power of the universe with our Spiritual Connection Art T-Shirt. Perfect for meditation, yoga, and finding daily peace and enlightenment. #teepublic #apparel #merch #yoga</p>]]></content:encoded>
+      <pubDate>Mon, 07 Dec 2026 10:25:00 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61390016_0/1718036010/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61390016_0/1718036010/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61390016_0/1718036010/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61390027</guid>
       <title><![CDATA[Spiritual Connection Art T-Shirt | Meditation Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9075282_0/1586768791/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9075282_0/1586768791/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9075282_0/1586768791/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-9075215</guid>
-      <title><![CDATA[Live Orange T-Shirt | Minimalist Slogan Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/live-orange</link>
-      <description><![CDATA[Shop the Live Orange T-Shirt featuring a powerful single word slogan. A minimalist, eye-catching tee designed to grab attention and inspire. #teepublic #apparel #merch #everyday]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9075215_0/1586768806/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Live Orange T-Shirt with minimalist typography and slogan" /><p>Shop the Live Orange T-Shirt featuring a powerful single word slogan. A minimalist, eye-catching tee designed to grab attention and inspire. #teepublic #apparel #merch #everyday</p>]]></content:encoded>
-      <pubDate>Sat, 07 Nov 2026 00:50:42 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9075215_0/1586768806/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9075215_0/1586768806/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9075215_0/1586768806/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

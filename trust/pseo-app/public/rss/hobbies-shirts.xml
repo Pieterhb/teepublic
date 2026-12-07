@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Hobbies Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:19:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:23:00 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/hobbies-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Hobbies Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-hobbies-shirts-61869803</guid>
+      <title><![CDATA[Russia Monster Truck #108 T-Shirt | High-Octane POD]]></title>
+      <link>https://blackpantherstore.co.za/design/russia-monster-truck-108</link>
+      <description><![CDATA[Unleash the beast with our Russia Monster Truck #108 T-Shirt. High-octane print-on-demand design perfect for truck fans and adrenaline junkies. #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61869803_0/1719146030/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Russia Monster Truck #108 T-Shirt graphic design" /><p>Unleash the beast with our Russia Monster Truck #108 T-Shirt. High-octane print-on-demand design perfect for truck fans and adrenaline junkies. #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Mon, 07 Dec 2026 10:23:00 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61869803_0/1719146030/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61869803_0/1719146030/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61869803_0/1719146030/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-hobbies-shirts-61869809</guid>
       <title><![CDATA[Russia Monster Truck T-Shirt | High-Octane Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63938487_0/1722695785/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63938487_0/1722695785/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63938487_0/1722695785/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-hobbies-shirts-63316175</guid>
-      <title><![CDATA[Green and Gold Rugby Player T-Shirt | SA Fan Gear]]></title>
-      <link>https://blackpantherstore.co.za/design/green-and-gold-rugby-player-49</link>
-      <description><![CDATA[Embrace South African rugby spirit with our green and gold rugby player t-shirt. Perfect comfort and durability for true fans. Shop now! #teepublic #apparel #merch #hobbies]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63316175_0/1721661606/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Green and Gold Rugby Player #49 T-Shirt for South Africa Fans" /><p>Embrace South African rugby spirit with our green and gold rugby player t-shirt. Perfect comfort and durability for true fans. Shop now! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
-      <pubDate>Sat, 07 Nov 2026 00:48:42 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63316175_0/1721661606/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63316175_0/1721661606/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63316175_0/1721661606/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Astronomy Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:18:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:22:00 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/astronomy-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Astronomy Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-astronomy-shirts-61389838</guid>
+      <title><![CDATA[Spiritual Connection Art T-Shirt | Meditation Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/spiritual-connection-art-12</link>
+      <description><![CDATA[Unlock the power of the universe with our Spiritual Connection Art T-Shirt. Crafted to inspire peace, harmony, and enlightenment in your daily life. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61389838_0/1718035663/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Spiritual Connection Art #12 T-Shirt with meditative design" /><p>Unlock the power of the universe with our Spiritual Connection Art T-Shirt. Crafted to inspire peace, harmony, and enlightenment in your daily life. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Mon, 07 Dec 2026 10:22:00 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61389838_0/1718035663/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61389838_0/1718035663/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61389838_0/1718035663/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-astronomy-shirts-61389680</guid>
       <title><![CDATA[Spiritual Connection Art T-Shirt | Meditation Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/61577457_0/1718455432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61577457_0/1718455432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/61577457_0/1718455432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-astronomy-shirts-61577436</guid>
-      <title><![CDATA[Hologram Man and Volcano T-Shirt | Futuristic Art]]></title>
-      <link>https://blackpantherstore.co.za/design/hologram-man-and-a-volcano-23</link>
-      <description><![CDATA[Discover the striking Hologram Man and Volcano T-Shirt. Blending futuristic tech with natural volcanic power. Shop unique sci-fi apparel today! #teepublic #apparel #merch #astronomy]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61577436_0/1718455364/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Hologram Man and a Volcano #23 T-Shirt Graphic" /><p>Discover the striking Hologram Man and Volcano T-Shirt. Blending futuristic tech with natural volcanic power. Shop unique sci-fi apparel today! #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
-      <pubDate>Sat, 07 Nov 2026 00:47:42 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/61577436_0/1718455364/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61577436_0/1718455364/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/61577436_0/1718455364/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for All Collections</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:28:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:32:00 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/social.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - All Collections</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-social-9781501</guid>
+      <title><![CDATA[Hang on to Your Hat Charlie T-Shirt | Funny Satire Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/hang-on-to-your-hat-charlie</link>
+      <description><![CDATA[Brighten your day with the Hang on to your Hat Charlie T-Shirt. A hilarious satire tee featuring a unique sarcastic saying. Shop the funny shirt now! #teepublic #apparel #merch #everyday]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9781501_0/1588595005/i_m:bi_production_blanks_beqtwr2j6utublaobvi0_1462829022,c_0_0_470x,s_630,q_90.jpg" alt="Hang on to your Hat Charlie T-Shirt funny satire typography design" /><p>Brighten your day with the Hang on to your Hat Charlie T-Shirt. A hilarious satire tee featuring a unique sarcastic saying. Shop the funny shirt now! #teepublic #apparel #merch #everyday</p>]]></content:encoded>
+      <pubDate>Mon, 07 Dec 2026 10:32:00 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/9781501_0/1588595005/i_m:bi_production_blanks_beqtwr2j6utublaobvi0_1462829022,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9781501_0/1588595005/i_m:bi_production_blanks_beqtwr2j6utublaobvi0_1462829022,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/9781501_0/1588595005/i_m:bi_production_blanks_beqtwr2j6utublaobvi0_1462829022,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-social-9781515</guid>
       <title><![CDATA[Hey Drufus T-Shirt | Funny Satire Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63938863_0/1722696451/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63938863_0/1722696451/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63938863_0/1722696451/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-social-63938844</guid>
-      <title><![CDATA[Eagle Motorcycle T-Shirt | Biker Freedom Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/ride-with-the-bald-eagle-on-a-motorcyle-14</link>
-      <description><![CDATA[Experience freedom with our bald eagle and motorcycle t-shirt. Perfect patriotic apparel for bikers and adventure lovers. Shop unique designs today! #teepublic #apparel #merch #bird]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63938844_0/1722696403/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Bald eagle riding a motorcycle graphic t-shirt design" /><p>Experience freedom with our bald eagle and motorcycle t-shirt. Perfect patriotic apparel for bikers and adventure lovers. Shop unique designs today! #teepublic #apparel #merch #bird</p>]]></content:encoded>
-      <pubDate>Sat, 07 Nov 2026 00:57:42 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63938844_0/1722696403/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63938844_0/1722696403/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63938844_0/1722696403/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
