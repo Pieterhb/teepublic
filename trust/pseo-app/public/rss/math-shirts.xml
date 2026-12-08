@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Math Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:27:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:06:04 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/math-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Math Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-math-shirts-13364975</guid>
+      <title><![CDATA[Green USA Twenty Dollars Coin T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/green-usa-twenty-dollars-coin-surrounded-by-other-</link>
+      <description><![CDATA[Shop the Green USA Twenty Dollars Coin T-Shirt. Featuring a unique design surrounded by other coins, perfect for numismatics and money enthusiasts. #teepublic #apparel #merch #math]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/13364975_0/1598282851/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Green USA Twenty Dollars Coin Surrounded by other Coins T-Shirt" /><p>Shop the Green USA Twenty Dollars Coin T-Shirt. Featuring a unique design surrounded by other coins, perfect for numismatics and money enthusiasts. #teepublic #apparel #merch #math</p>]]></content:encoded>
+      <pubDate>Tue, 08 Dec 2026 03:06:04 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/13364975_0/1598282851/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/13364975_0/1598282851/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/13364975_0/1598282851/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-math-shirts-13361431</guid>
       <title><![CDATA[USA Twenty Dollars Coin T-Shirt | Currency Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/61467032_0/1718197932/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61467032_0/1718197932/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/61467032_0/1718197932/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-math-shirts-61467001</guid>
-      <title><![CDATA[Sacred Geometry Art T-Shirt | Mystic Universe Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/sacred-geometry-art-12</link>
-      <description><![CDATA[Unveil mystic patterns with our Sacred Geometry Art #12 T-Shirt. Perfect for meditation and spiritual enlightenment. Shop unique geometric apparel! #teepublic #apparel #merch #math]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61467001_0/1718197899/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Sacred Geometry Art #12 T-Shirt featuring intricate universe patterns" /><p>Unveil mystic patterns with our Sacred Geometry Art #12 T-Shirt. Perfect for meditation and spiritual enlightenment. Shop unique geometric apparel! #teepublic #apparel #merch #math</p>]]></content:encoded>
-      <pubDate>Sun, 08 Nov 2026 00:35:53 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/61467001_0/1718197899/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61467001_0/1718197899/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/61467001_0/1718197899/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
