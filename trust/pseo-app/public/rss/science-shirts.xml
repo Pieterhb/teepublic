@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:10:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:54:32 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-12735535</guid>
+      <title><![CDATA[Blue Alien Creature T-Shirt | Extraterrestrial Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/blue-alien-creature</link>
+      <description><![CDATA[Explore the cosmos with this Blue Alien Creature T-Shirt. Perfect for fans of astronomy, UFOs, and extraterrestrial life. Shop your new favorite tee today! #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12735535_0/1596393413/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_75_8_320x,s_630,q_90.jpg" alt="Blue Alien Creature T-Shirt with extraterrestrial graphic design" /><p>Explore the cosmos with this Blue Alien Creature T-Shirt. Perfect for fans of astronomy, UFOs, and extraterrestrial life. Shop your new favorite tee today! #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Wed, 09 Dec 2026 02:54:32 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/12735535_0/1596393413/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_75_8_320x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12735535_0/1596393413/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_75_8_320x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/12735535_0/1596393413/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_75_8_320x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-12735520</guid>
       <title><![CDATA[Red Alien Creature T-Shirt | Extraterrestrial Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12353875_0/1595237359/i_m:bi_production_blanks_qe3008lhp5hquxmwp4a0_1462829017,c_1_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12353875_0/1595237359/i_m:bi_production_blanks_qe3008lhp5hquxmwp4a0_1462829017,c_1_0_x626,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12353875_0/1595237359/i_m:bi_production_blanks_qe3008lhp5hquxmwp4a0_1462829017,c_1_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-12471709</guid>
-      <title><![CDATA[Thirteen Years Old Vintage Birthday T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/birthday-vintage-year-thirteen-years-old</link>
-      <description><![CDATA[Celebrate turning 13 with this awesome vintage year birthday t-shirt. Perfect gift for teenagers born in the right year. Order yours today! #teepublic #apparel #merch #science]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12471709_0/1595584353/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" alt="Thirteen Years Old Vintage Year Birthday T-Shirt Design" /><p>Celebrate turning 13 with this awesome vintage year birthday t-shirt. Perfect gift for teenagers born in the right year. Order yours today! #teepublic #apparel #merch #science</p>]]></content:encoded>
-      <pubDate>Mon, 09 Nov 2026 00:55:48 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12471709_0/1595584353/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12471709_0/1595584353/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12471709_0/1595584353/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
