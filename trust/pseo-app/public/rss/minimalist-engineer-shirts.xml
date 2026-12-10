@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:48:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:52:04 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61389866</guid>
+      <title><![CDATA[Spiritual Connection Art T-Shirt | Meditation Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/spiritual-connection-art-21</link>
+      <description><![CDATA[Unlock the power of the universe with this spiritual connection art t-shirt. Perfect for meditation, yoga, and finding daily peace and enlightenment. #teepublic #apparel #merch #yoga]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61389866_0/1718035744/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Spiritual Connection Art #21 T-Shirt featuring digital meditation artwork" /><p>Unlock the power of the universe with this spiritual connection art t-shirt. Perfect for meditation, yoga, and finding daily peace and enlightenment. #teepublic #apparel #merch #yoga</p>]]></content:encoded>
+      <pubDate>Thu, 10 Dec 2026 15:52:04 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61389866_0/1718035744/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61389866_0/1718035744/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61389866_0/1718035744/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61389860</guid>
       <title><![CDATA[Spiritual Connection Art T-Shirt | Peaceful Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63314044_0/1721658536/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63314044_0/1721658536/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63314044_0/1721658536/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-63314102</guid>
-      <title><![CDATA[Green and Gold Rugby Player #21 T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/green-and-gold-rugby-player-21</link>
-      <description><![CDATA[Embrace South African rugby pride with our Green and Gold Rugby Player #21 T-Shirt. Perfect for matches, braais, and true fans. Shop now! #teepublic #apparel #merch #sports]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63314102_0/1721658601/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Green and Gold Rugby Player #21 T-Shirt for South African Rugby Fans" /><p>Embrace South African rugby pride with our Green and Gold Rugby Player #21 T-Shirt. Perfect for matches, braais, and true fans. Shop now! #teepublic #apparel #merch #sports</p>]]></content:encoded>
-      <pubDate>Tue, 10 Nov 2026 08:42:54 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63314102_0/1721658601/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63314102_0/1721658601/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63314102_0/1721658601/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
