@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Math Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:46:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:56:23 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/math-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Math Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-math-shirts-13366284</guid>
+      <title><![CDATA[USA Twenty Dollars Coin T-Shirt | Retro Numismatics Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/usa-twenty-dollars-coin-in-orange</link>
+      <description><![CDATA[Celebrate numismatics with this vibrant USA Twenty Dollars Coin orange t-shirt. Perfect gift for coin collectors and history buffs. Shop now! #teepublic #apparel #merch #math]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/13366284_0/1598284905/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="USA Twenty Dollars Coin graphic printed on a bright orange t-shirt" /><p>Celebrate numismatics with this vibrant USA Twenty Dollars Coin orange t-shirt. Perfect gift for coin collectors and history buffs. Shop now! #teepublic #apparel #merch #math</p>]]></content:encoded>
+      <pubDate>Sun, 13 Dec 2026 14:56:23 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/13366284_0/1598284905/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/13366284_0/1598284905/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/13366284_0/1598284905/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-math-shirts-13398182</guid>
       <title><![CDATA[USA George Washington Coin Red T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12471429_0/1595583715/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12471429_0/1595583715/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12471429_0/1595583715/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-math-shirts-12471522</guid>
-      <title><![CDATA[Four Years Old Vintage Birthday T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/birthday-vintage-year-four-years-old</link>
-      <description><![CDATA[Celebrate turning four with our Birthday Vintage Year Four Years Old T-Shirt. Perfect retro gift for a fun 4th birthday party. Shop now! #teepublic #apparel #merch #everyday]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12471522_0/1595584009/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" alt="Vintage Four Years Old Birthday T-Shirt Design" /><p>Celebrate turning four with our Birthday Vintage Year Four Years Old T-Shirt. Perfect retro gift for a fun 4th birthday party. Shop now! #teepublic #apparel #merch #everyday</p>]]></content:encoded>
-      <pubDate>Fri, 13 Nov 2026 08:40:29 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12471522_0/1595584009/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12471522_0/1595584009/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12471522_0/1595584009/i_m:bi_production_blanks_cau9y2yr6rnvk9qkrf1h_1462829013,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
