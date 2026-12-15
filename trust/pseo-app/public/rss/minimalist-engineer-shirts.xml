@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:04:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:56:55 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61389692</guid>
+      <title><![CDATA[Spiritual Connection Art T-Shirt | Meditation Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/spiritual-connection-art-10</link>
+      <description><![CDATA[Unlock the power of the universe with our Spiritual Connection Art T-Shirt. Crafted to inspire peace, harmony, and enlightenment. Shop now! #teepublic #apparel #merch #yoga]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61389692_0/1718035367/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Spiritual Connection Art T-Shirt with meditation theme" /><p>Unlock the power of the universe with our Spiritual Connection Art T-Shirt. Crafted to inspire peace, harmony, and enlightenment. Shop now! #teepublic #apparel #merch #yoga</p>]]></content:encoded>
+      <pubDate>Tue, 15 Dec 2026 06:56:55 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61389692_0/1718035367/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61389692_0/1718035367/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61389692_0/1718035367/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61285092</guid>
       <title><![CDATA[Pink Diamond T-Shirt | Precious Jewelry Stones Art]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9078155_0/1586776528/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9078155_0/1586776528/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9078155_0/1586776528/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-9128791</guid>
-      <title><![CDATA[Rubik Cube Triangle T-Shirt | Puzzle Game Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/three-rubik-cubes-in-a-triangle-green-light-blue-a</link>
-      <description><![CDATA[Get the artistic Three Rubik Cubes in a Triangle T-shirt. Celebrate the world's best-selling puzzle toy with this unique 3D design. Shop now! #teepublic #apparel #merch #gaming]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9128791_0/1586940802/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Three Rubik Cubes in a Triangle Green Light Blue and Orange T-Shirt" /><p>Get the artistic Three Rubik Cubes in a Triangle T-shirt. Celebrate the world's best-selling puzzle toy with this unique 3D design. Shop now! #teepublic #apparel #merch #gaming</p>]]></content:encoded>
-      <pubDate>Sun, 15 Nov 2026 08:20:32 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9128791_0/1586940802/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9128791_0/1586940802/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9128791_0/1586940802/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

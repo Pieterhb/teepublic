@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:10:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:02:55 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-59738468</guid>
+      <title><![CDATA[Butterfly Art T-Shirt | Nature Wildlife Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/animals-insects-and-birds-butterfly-15</link>
+      <description><![CDATA[Explore the intricate beauty of nature with our Butterfly #15 T-Shirt. Featuring captivating digital art, this wildlife tee is perfect for nature lovers. #teepublic #apparel #merch #animals]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/59738468_0/1714224613/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Intricate butterfly digital art t-shirt featuring nature and insect design" /><p>Explore the intricate beauty of nature with our Butterfly #15 T-Shirt. Featuring captivating digital art, this wildlife tee is perfect for nature lovers. #teepublic #apparel #merch #animals</p>]]></content:encoded>
+      <pubDate>Tue, 15 Dec 2026 07:02:55 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/59738468_0/1714224613/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/59738468_0/1714224613/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/59738468_0/1714224613/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-13366292</guid>
       <title><![CDATA[USA Twenty Dollars Coin Turquoise T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12355668_0/1595242422/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12355668_0/1595242422/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12355668_0/1595242422/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-12353879</guid>
-      <title><![CDATA[Blue and Purple Oval Shape Gemstone T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/blue-and-purple-oval-shape-gemstone</link>
-      <description><![CDATA[Shop the Blue and Purple Oval Shape Gemstone T-Shirt featuring a unique computer-generated mineral crystal design. Perfect for gem and crystal lovers. #teepublic #apparel #merch #science]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12353879_0/1595237303/i_m:bi_production_blanks_ekerz3afkzxin2pgqj8h_1462829018,c_1_0_x626,s_630,q_90.jpg" alt="Blue and Purple Oval Shape Gemstone T-Shirt graphic showing a computer-generated crystal design" /><p>Shop the Blue and Purple Oval Shape Gemstone T-Shirt featuring a unique computer-generated mineral crystal design. Perfect for gem and crystal lovers. #teepublic #apparel #merch #science</p>]]></content:encoded>
-      <pubDate>Sun, 15 Nov 2026 08:26:32 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12353879_0/1595237303/i_m:bi_production_blanks_ekerz3afkzxin2pgqj8h_1462829018,c_1_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12353879_0/1595237303/i_m:bi_production_blanks_ekerz3afkzxin2pgqj8h_1462829018,c_1_0_x626,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12353879_0/1595237303/i_m:bi_production_blanks_ekerz3afkzxin2pgqj8h_1462829018,c_1_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

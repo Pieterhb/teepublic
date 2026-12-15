@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Animals Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:03:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:55:55 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/animals-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Animals Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-animals-shirts-61314578</guid>
+      <title><![CDATA[Artistic Butterfly T-Shirt | Nature Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/artistic-butterfly-5</link>
+      <description><![CDATA[Discover the magic of transformation with our stunning Artistic Butterfly T-Shirt. Bring a touch of nature's elegance to your everyday wardrobe. #teepublic #apparel #merch #animals]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61314578_0/1717843036/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Artistic Butterfly #5 T-Shirt with vibrant colors" /><p>Discover the magic of transformation with our stunning Artistic Butterfly T-Shirt. Bring a touch of nature's elegance to your everyday wardrobe. #teepublic #apparel #merch #animals</p>]]></content:encoded>
+      <pubDate>Tue, 15 Dec 2026 06:55:55 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61314578_0/1717843036/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61314578_0/1717843036/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61314578_0/1717843036/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-animals-shirts-61315002</guid>
       <title><![CDATA[Artistic Butterfly T-Shirt | Nature Lover Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/61630736_0/1718615734/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61630736_0/1718615734/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/61630736_0/1718615734/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-animals-shirts-61630450</guid>
-      <title><![CDATA[Pink Monster Truck #16 T-Shirt | High-Octane POD Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/pink-monster-truck-16</link>
-      <description><![CDATA[Unleash your inner beast with our Pink Monster Truck #16 T-Shirt. High-octane print-on-demand design perfect for truck fans. Shop today! #teepublic #apparel #merch #hobbies]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61630450_0/1718615161/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Pink Monster Truck #16 T-Shirt graphic design preview" /><p>Unleash your inner beast with our Pink Monster Truck #16 T-Shirt. High-octane print-on-demand design perfect for truck fans. Shop today! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
-      <pubDate>Sun, 15 Nov 2026 08:19:32 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/61630450_0/1718615161/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61630450_0/1718615161/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/61630450_0/1718615161/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
