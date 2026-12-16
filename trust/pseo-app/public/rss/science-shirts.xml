@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:02:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:31:52 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-15683976</guid>
+      <title><![CDATA[Orange Solar Eclipse Pattern T-Shirt | Space Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/orange-solar-eclipse-pattern</link>
+      <description><![CDATA[Explore the cosmos with our Orange Solar Eclipse Pattern T-Shirt. Featuring a stunning galaxy design, stars, and planets for space enthusiasts. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15683976_0/1604337608/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" alt="Orange Solar Eclipse Pattern T-Shirt with galaxy and stars design" /><p>Explore the cosmos with our Orange Solar Eclipse Pattern T-Shirt. Featuring a stunning galaxy design, stars, and planets for space enthusiasts. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Wed, 16 Dec 2026 04:31:52 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/15683976_0/1604337608/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15683976_0/1604337608/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/15683976_0/1604337608/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-59738468</guid>
       <title><![CDATA[Butterfly Art T-Shirt | Nature Wildlife Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12351651_0/1595231549/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12351651_0/1595231549/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12351651_0/1595231549/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-12355668</guid>
-      <title><![CDATA[Pink Square Shape Gemstone T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/pink-square-shape-gemstone</link>
-      <description><![CDATA[Shop the Pink Square Shape Gemstone T-Shirt. Featuring a computer-generated crystal pattern, perfect for geology lovers and crystal fans. #teepublic #apparel #merch #science]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12355668_0/1595242422/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Pink Square Shape Gemstone T-Shirt Design" /><p>Shop the Pink Square Shape Gemstone T-Shirt. Featuring a computer-generated crystal pattern, perfect for geology lovers and crystal fans. #teepublic #apparel #merch #science</p>]]></content:encoded>
-      <pubDate>Mon, 16 Nov 2026 08:34:15 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12355668_0/1595242422/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12355668_0/1595242422/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12355668_0/1595242422/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

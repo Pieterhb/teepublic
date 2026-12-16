@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Math Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:58:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:27:52 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/math-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Math Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-math-shirts-13367032</guid>
+      <title><![CDATA[USA Liberty 1933 Coin Blue T-Shirt | Retro Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/usa-liberty-1933-coin-in-blue</link>
+      <description><![CDATA[Shop the USA Liberty 1933 Coin in Blue T-Shirt. A unique vintage numismatic design for history and coin collecting enthusiasts. Order yours today! #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/13367032_0/1598286295/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="USA Liberty 1933 Coin in Blue T-Shirt front view" /><p>Shop the USA Liberty 1933 Coin in Blue T-Shirt. A unique vintage numismatic design for history and coin collecting enthusiasts. Order yours today! #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Wed, 16 Dec 2026 04:27:52 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/13367032_0/1598286295/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/13367032_0/1598286295/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/13367032_0/1598286295/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-math-shirts-13366286</guid>
       <title><![CDATA[USA Twenty Dollars Coin Purple T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12472877_0/1595587165/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12472877_0/1595587165/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12472877_0/1595587165/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-math-shirts-12472888</guid>
-      <title><![CDATA[Vintage 48th Birthday T-Shirt | Forty Eight Years Old]]></title>
-      <link>https://blackpantherstore.co.za/design/birthday-vintage-year-forty-eight-years-old</link>
-      <description><![CDATA[Celebrate turning 48 with this vintage 1972 birthday t-shirt. Perfect gift for anyone celebrating their 48th year. Available in various styles and colors. #teepublic #apparel #merch #math]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12472888_0/1595587208/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" alt="Vintage 1972 Forty Eight Years Old Birthday T-Shirt Design" /><p>Celebrate turning 48 with this vintage 1972 birthday t-shirt. Perfect gift for anyone celebrating their 48th year. Available in various styles and colors. #teepublic #apparel #merch #math</p>]]></content:encoded>
-      <pubDate>Mon, 16 Nov 2026 08:30:15 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12472888_0/1595587208/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12472888_0/1595587208/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12472888_0/1595587208/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
