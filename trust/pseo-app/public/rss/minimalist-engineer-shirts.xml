@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:25:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:39:14 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61285088</guid>
+      <title><![CDATA[Pink Diamond T-Shirt | Precious Jewelry Stones Art]]></title>
+      <link>https://blackpantherstore.co.za/design/precious-jewelry-stones-pink-diamond-25</link>
+      <description><![CDATA[Discover our luxury pink diamond t-shirt featuring stunning gemstone art. Elevate your style with this elegant precious jewelry stones design today. #teepublic #apparel #merch #gemstones]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61285088_0/1717768023/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Pink Diamond Precious Jewelry Stones Art T-Shirt Design" /><p>Discover our luxury pink diamond t-shirt featuring stunning gemstone art. Elevate your style with this elegant precious jewelry stones design today. #teepublic #apparel #merch #gemstones</p>]]></content:encoded>
+      <pubDate>Thu, 17 Dec 2026 07:39:14 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61285088_0/1717768023/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61285088_0/1717768023/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61285088_0/1717768023/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61389840</guid>
       <title><![CDATA[Spiritual Connection Art T-Shirt | Meditation Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9128662_0/1586940434/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9128662_0/1586940434/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9128662_0/1586940434/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-9129578</guid>
-      <title><![CDATA[Wish Light Blue T-Shirt | Minimalist Slogan Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/wish-light-blue</link>
-      <description><![CDATA[Make a statement with our Wish Light Blue T-Shirt. Featuring powerful minimalist typography, this comfortable slogan tee is perfect for everyday wear. #teepublic #apparel #merch #everyday]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9129578_0/1586942480/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Wish Light Blue T-Shirt with Minimalist Typography Slogan" /><p>Make a statement with our Wish Light Blue T-Shirt. Featuring powerful minimalist typography, this comfortable slogan tee is perfect for everyday wear. #teepublic #apparel #merch #everyday</p>]]></content:encoded>
-      <pubDate>Tue, 17 Nov 2026 09:37:40 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9129578_0/1586942480/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9129578_0/1586942480/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9129578_0/1586942480/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

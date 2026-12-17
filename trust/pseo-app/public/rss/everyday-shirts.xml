@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Everyday Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:29:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:43:14 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/everyday-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Everyday Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-everyday-shirts-9782136</guid>
+      <title><![CDATA[So What's New Pussy Cat Funny T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/so-whats-new-pussy-cat</link>
+      <description><![CDATA[Brighten your day with our So What's New Pussy Cat T-Shirt. A humorous, satirical cat quote tee designed to bring laughter and fun to any outfit. #teepublic #apparel #merch #cat]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9782136_0/1588595933/i_m:bi_production_blanks_jaeeqnv4r8crsxalh03n_1571669489,c_0_0_470x,s_630,q_90.jpg" alt="So What's New Pussy Cat Funny Humor T-Shirt" /><p>Brighten your day with our So What's New Pussy Cat T-Shirt. A humorous, satirical cat quote tee designed to bring laughter and fun to any outfit. #teepublic #apparel #merch #cat</p>]]></content:encoded>
+      <pubDate>Thu, 17 Dec 2026 07:43:14 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/9782136_0/1588595933/i_m:bi_production_blanks_jaeeqnv4r8crsxalh03n_1571669489,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9782136_0/1588595933/i_m:bi_production_blanks_jaeeqnv4r8crsxalh03n_1571669489,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/9782136_0/1588595933/i_m:bi_production_blanks_jaeeqnv4r8crsxalh03n_1571669489,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-everyday-shirts-9782155</guid>
       <title><![CDATA[Summer is Fun Fun Fun T-Shirt | Funny Summer Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63314600_0/1721659499/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63314600_0/1721659499/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63314600_0/1721659499/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-everyday-shirts-63315629</guid>
-      <title><![CDATA[Green and Gold Rugby Player T-Shirt | Fan Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/green-and-gold-rugby-player-41</link>
-      <description><![CDATA[Embrace South African rugby spirit with our green and gold rugby player t-shirt. Crafted for comfort and durability. Shop fan apparel today! #teepublic #apparel #merch #rugby]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63315629_0/1721660858/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" alt="Green and Gold Rugby Player #41 T-Shirt for South African Rugby Fans" /><p>Embrace South African rugby spirit with our green and gold rugby player t-shirt. Crafted for comfort and durability. Shop fan apparel today! #teepublic #apparel #merch #rugby</p>]]></content:encoded>
-      <pubDate>Tue, 17 Nov 2026 09:41:40 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63315629_0/1721660858/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63315629_0/1721660858/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63315629_0/1721660858/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
