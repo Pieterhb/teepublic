@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Math Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:07:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:53:14 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/math-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Math Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-math-shirts-13626492</guid>
+      <title><![CDATA[Yin Yang Purple Ball Effect T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/yin-yang-design-purple-color-with-a-ball-effect</link>
+      <description><![CDATA[Discover our unique purple Yin Yang T-shirt featuring a 3D ball effect and Chinese zodiac symbolism. Perfect for lovers of balance and ancient philosophy. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/13626492_0/1599027105/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Purple Yin Yang Design with a Ball Effect T-Shirt Product View" /><p>Discover our unique purple Yin Yang T-shirt featuring a 3D ball effect and Chinese zodiac symbolism. Perfect for lovers of balance and ancient philosophy. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Sat, 19 Dec 2026 06:53:14 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/13626492_0/1599027105/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/13626492_0/1599027105/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/13626492_0/1599027105/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-math-shirts-13366290</guid>
       <title><![CDATA[USA Twenty Dollars Coin T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12472882_0/1595587177/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12472882_0/1595587177/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12472882_0/1595587177/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-math-shirts-12472119</guid>
-      <title><![CDATA[Vintage 23rd Birthday T-Shirt Twenty Three Years Old]]></title>
-      <link>https://blackpantherstore.co.za/design/birthday-vintage-year-twenty-three-years-old</link>
-      <description><![CDATA[Celebrate your special day with our Birthday Vintage Year Twenty Three Years Old T-Shirt. Perfect gift for turning 23. Order yours today! #teepublic #apparel #merch #science]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12472119_0/1595585363/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" alt="Vintage Twenty Three Years Old Birthday T-Shirt Design" /><p>Celebrate your special day with our Birthday Vintage Year Twenty Three Years Old T-Shirt. Perfect gift for turning 23. Order yours today! #teepublic #apparel #merch #science</p>]]></content:encoded>
-      <pubDate>Thu, 19 Nov 2026 09:25:29 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12472119_0/1595585363/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12472119_0/1595585363/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12472119_0/1595585363/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:11:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:57:14 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-15684370</guid>
+      <title><![CDATA[Supernova Purple-Pink Pattern T-Shirt | Space Astronomy Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/supernova-purple-pink-pattern</link>
+      <description><![CDATA[Explore the cosmos with our Supernova Purple-Pink Pattern T-Shirt. Featuring a stunning galaxy, stars, and space design for astronomy lovers. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15684370_0/1604339286/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" alt="Supernova Purple-Pink Pattern T-Shirt featuring a vibrant galaxy and space design" /><p>Explore the cosmos with our Supernova Purple-Pink Pattern T-Shirt. Featuring a stunning galaxy, stars, and space design for astronomy lovers. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Sat, 19 Dec 2026 06:57:14 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/15684370_0/1604339286/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15684370_0/1604339286/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/15684370_0/1604339286/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-15685170</guid>
       <title><![CDATA[Blue-Orange Solar Eclipse Galaxy T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12472303_0/1595585836/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12472303_0/1595585836/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12472303_0/1595585836/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-12472136</guid>
-      <title><![CDATA[Vintage 29th Birthday T-Shirt | Twenty Nine Years Old]]></title>
-      <link>https://blackpantherstore.co.za/design/birthday-vintage-year-twenty-nine-years-old</link>
-      <description><![CDATA[Celebrate turning 29 with this vintage year birthday t-shirt. Perfect gift for anyone celebrating their twenty-nine years old milestone in style. #teepublic #apparel #merch #science]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12472136_0/1595585391/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" alt="Vintage 29th Birthday T-Shirt Twenty Nine Years Old Design" /><p>Celebrate turning 29 with this vintage year birthday t-shirt. Perfect gift for anyone celebrating their twenty-nine years old milestone in style. #teepublic #apparel #merch #science</p>]]></content:encoded>
-      <pubDate>Thu, 19 Nov 2026 09:29:29 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12472136_0/1595585391/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12472136_0/1595585391/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12472136_0/1595585391/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

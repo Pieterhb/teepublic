@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Animals Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:04:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:50:14 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/animals-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Animals Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-animals-shirts-61314985</guid>
+      <title><![CDATA[Artistic Butterfly T-Shirt | Nature Lover Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/artistic-butterfly-14</link>
+      <description><![CDATA[Discover the magic of transformation with our stunning Artistic Butterfly T-Shirt. Bring a touch of nature's elegance to your everyday wardrobe today. #teepublic #apparel #merch #animals]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61314985_0/1717843860/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Artistic butterfly design printed on a premium t-shirt" /><p>Discover the magic of transformation with our stunning Artistic Butterfly T-Shirt. Bring a touch of nature's elegance to your everyday wardrobe today. #teepublic #apparel #merch #animals</p>]]></content:encoded>
+      <pubDate>Sat, 19 Dec 2026 06:50:14 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61314985_0/1717843860/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61314985_0/1717843860/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61314985_0/1717843860/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-animals-shirts-61314957</guid>
       <title><![CDATA[Artistic Butterfly #12 T-Shirt | Nature Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/11546253_0/1592758641/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11546253_0/1592758641/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/11546253_0/1592758641/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-animals-shirts-11563208</guid>
-      <title><![CDATA[Western Era Horse Head T-Shirt | Old West Cowboy Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/western-era-horse-head</link>
-      <description><![CDATA[Celebrate the Old West with this Western Era Horse Head T-Shirt. Perfect for cowboy and history fans. Grab your retro vintage apparel today! #teepublic #apparel #merch #animals]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/11563208_0/1592811865/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Western Era Horse Head T-Shirt featuring a vintage Old West cowboy design" /><p>Celebrate the Old West with this Western Era Horse Head T-Shirt. Perfect for cowboy and history fans. Grab your retro vintage apparel today! #teepublic #apparel #merch #animals</p>]]></content:encoded>
-      <pubDate>Thu, 19 Nov 2026 09:22:29 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/11563208_0/1592811865/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11563208_0/1592811865/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/11563208_0/1592811865/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
