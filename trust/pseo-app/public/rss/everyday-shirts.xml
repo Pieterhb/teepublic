@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Everyday Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:55:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:03:10 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/everyday-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Everyday Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-everyday-shirts-61832371</guid>
+      <title><![CDATA[Japan Monster Truck #69 T-Shirt | High-Octane POD Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/japan-monster-truck-69</link>
+      <description><![CDATA[Unleash the beast with our Japan Monster Truck #69 T-Shirt. High-octane digital art design perfect for monster truck fans and road kings. #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61832371_0/1719052055/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Japan Monster Truck #69 T-Shirt design featuring high-octane truck artwork" /><p>Unleash the beast with our Japan Monster Truck #69 T-Shirt. High-octane digital art design perfect for monster truck fans and road kings. #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Sun, 20 Dec 2026 07:03:10 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61832371_0/1719052055/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61832371_0/1719052055/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61832371_0/1719052055/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-everyday-shirts-9782537</guid>
       <title><![CDATA[Funny Yeah Christmas Is Also Coming T-Shirt | Sarcastic Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9129763_0/1586942836/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9129763_0/1586942836/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9129763_0/1586942836/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-everyday-shirts-63314588</guid>
-      <title><![CDATA[Green and Gold Rugby Player #22 T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/green-and-gold-rugby-player-22</link>
-      <description><![CDATA[Embrace South African rugby spirit with our Green and Gold Rugby Player #22 T-Shirt. Perfect for matches, braais, and true fans. Order yours today! #teepublic #apparel #merch #sports]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63314588_0/1721659492/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Green and Gold Rugby Player #22 T-Shirt for South African rugby fans" /><p>Embrace South African rugby spirit with our Green and Gold Rugby Player #22 T-Shirt. Perfect for matches, braais, and true fans. Order yours today! #teepublic #apparel #merch #sports</p>]]></content:encoded>
-      <pubDate>Fri, 20 Nov 2026 09:08:27 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63314588_0/1721659492/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63314588_0/1721659492/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63314588_0/1721659492/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

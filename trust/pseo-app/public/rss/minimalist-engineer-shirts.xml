@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:51:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:59:10 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61285090</guid>
+      <title><![CDATA[Pink Diamond T-Shirt | Precious Jewelry Stones Design]]></title>
+      <link>https://blackpantherstore.co.za/design/precious-jewelry-stones-pink-diamond-26</link>
+      <description><![CDATA[Shop the stunning Pink Diamond T-shirt featuring exclusive precious jewelry stones art. Add a touch of luxury and elegance to your wardrobe today. #teepublic #apparel #merch #gemstones]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61285090_0/1717768028/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Pink Diamond #26 T-Shirt with Precious Jewelry Stones Art Design" /><p>Shop the stunning Pink Diamond T-shirt featuring exclusive precious jewelry stones art. Add a touch of luxury and elegance to your wardrobe today. #teepublic #apparel #merch #gemstones</p>]]></content:encoded>
+      <pubDate>Sun, 20 Dec 2026 06:59:10 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61285090_0/1717768028/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61285090_0/1717768028/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61285090_0/1717768028/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61314949</guid>
       <title><![CDATA[Artistic Butterfly T-Shirt | Nature Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9724363_0/1588437403/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9724363_0/1588437403/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9724363_0/1588437403/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-63313196</guid>
-      <title><![CDATA[Green and Gold Rugby Player T-Shirt | SA Rugby Fan Gear]]></title>
-      <link>https://blackpantherstore.co.za/design/green-and-gold-rugby-player-3</link>
-      <description><![CDATA[Show your South African rugby pride with our green and gold rugby player t-shirt. Perfect for match day, braais, and die-hard fans. Shop now! #teepublic #apparel #merch #hobbies]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63313196_0/1721657187/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Green and Gold Rugby Player #3 T-Shirt for South African rugby fans" /><p>Show your South African rugby pride with our green and gold rugby player t-shirt. Perfect for match day, braais, and die-hard fans. Shop now! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
-      <pubDate>Fri, 20 Nov 2026 09:04:27 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63313196_0/1721657187/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63313196_0/1721657187/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63313196_0/1721657187/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
