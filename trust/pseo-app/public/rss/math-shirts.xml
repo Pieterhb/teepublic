@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Math Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:49:02 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/math-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Math Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-math-shirts-13626490</guid>
+      <title><![CDATA[Yin Yang Yellow Ball Effect T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/yin-yang-design-yellow-color-with-a-ball-effect</link>
+      <description><![CDATA[Discover the unique yellow Yin Yang design featuring a ball effect and 12 Chinese zodiac signs. Perfect balance and philosophy t-shirt for everyday wear. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/13626490_0/1599027197/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Yellow Yin Yang Design with Ball Effect T-Shirt" /><p>Discover the unique yellow Yin Yang design featuring a ball effect and 12 Chinese zodiac signs. Perfect balance and philosophy t-shirt for everyday wear. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 07:49:02 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/13626490_0/1599027197/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/13626490_0/1599027197/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/13626490_0/1599027197/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-math-shirts-13626724</guid>
       <title><![CDATA[Yin Yang Design Pink T-Shirt | Balance & Harmony]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12472293_0/1595585825/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12472293_0/1595585825/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12472293_0/1595585825/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-math-shirts-12472889</guid>
-      <title><![CDATA[Vintage 49th Birthday T-Shirt | Forty Nine Years Old]]></title>
-      <link>https://blackpantherstore.co.za/design/birthday-vintage-year-forty-nine-years-old</link>
-      <description><![CDATA[Celebrate turning 49 with this vintage birthday t-shirt. Perfect gift for anyone celebrating their 49th year. Available in various styles and products. #teepublic #apparel #merch #math]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12472889_0/1595587216/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" alt="Vintage 49th Birthday T-Shirt Design" /><p>Celebrate turning 49 with this vintage birthday t-shirt. Perfect gift for anyone celebrating their 49th year. Available in various styles and products. #teepublic #apparel #merch #math</p>]]></content:encoded>
-      <pubDate>Sat, 21 Nov 2026 06:28:58 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12472889_0/1595587216/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12472889_0/1595587216/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12472889_0/1595587216/i_m:bi_production_blanks_ao7fb4tfadj8v4fkmc1o_1468361755,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

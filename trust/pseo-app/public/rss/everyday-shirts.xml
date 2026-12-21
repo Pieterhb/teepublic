@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Everyday Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:03:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:51:02 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/everyday-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Everyday Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-everyday-shirts-61832366</guid>
+      <title><![CDATA[Norway Monster Truck #68 T-Shirt | High-Octane Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/norway-monster-truck-68</link>
+      <description><![CDATA[Unleash your inner beast with the Norway Monster Truck #68 T-Shirt. High-octane print-on-demand design perfect for hardcore truck fans and gearheads. #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61832366_0/1719052051/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Norway Monster Truck #68 graphic t-shirt design" /><p>Unleash your inner beast with the Norway Monster Truck #68 T-Shirt. High-octane print-on-demand design perfect for hardcore truck fans and gearheads. #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 07:51:02 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61832366_0/1719052051/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61832366_0/1719052051/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61832366_0/1719052051/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-everyday-shirts-61832371</guid>
       <title><![CDATA[Japan Monster Truck #69 T-Shirt | High-Octane POD Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9077392_0/1586776088/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9077392_0/1586776088/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9077392_0/1586776088/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-everyday-shirts-9129763</guid>
-      <title><![CDATA[Wish Yellow T-Shirt | Typography Slogan Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/wish-yellow</link>
-      <description><![CDATA[Discover the Wish Yellow T-Shirt featuring a powerful single-word typography design. Stand out with uplifting and funny slogan apparel today. #teepublic #apparel #merch #everyday]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9129763_0/1586942836/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Wish Yellow T-Shirt with typography slogan design" /><p>Discover the Wish Yellow T-Shirt featuring a powerful single-word typography design. Stand out with uplifting and funny slogan apparel today. #teepublic #apparel #merch #everyday</p>]]></content:encoded>
-      <pubDate>Sat, 21 Nov 2026 06:30:58 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9129763_0/1586942836/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9129763_0/1586942836/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9129763_0/1586942836/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
