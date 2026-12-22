@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:47:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:49:53 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61285084</guid>
+      <title><![CDATA[Tanzanite Precious Jewelry Stones T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/precious-jewelry-stones-tanzanite-23</link>
+      <description><![CDATA[Shop our exclusive Tanzanite gemstone t-shirt. Featuring stunning precious jewelry stone art for a touch of luxury and elegance. Order yours today! #teepublic #apparel #merch #gemstones]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61285084_0/1717768001/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Tanzanite gemstone precious jewelry stones art on a premium t-shirt" /><p>Shop our exclusive Tanzanite gemstone t-shirt. Featuring stunning precious jewelry stone art for a touch of luxury and elegance. Order yours today! #teepublic #apparel #merch #gemstones</p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 07:49:53 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61285084_0/1717768001/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61285084_0/1717768001/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61285084_0/1717768001/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61314591</guid>
       <title><![CDATA[Artistic Butterfly #7 T-Shirt | Nature Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9724747_0/1588438158/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9724747_0/1588438158/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9724747_0/1588438158/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-9724356</guid>
-      <title><![CDATA[Black and White Cross in Glass Ball T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/black-and-white-cross-in-glass-ball</link>
-      <description><![CDATA[Shop the unique Black and White Cross in Glass Ball T-Shirt. A minimalist Christian symbol design featuring a glass orb cross. Perfect for everyday wear. #teepublic #apparel #merch #religion]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9724356_0/1588437392/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Black and White Cross in Glass Ball T-Shirt displaying a unique glass orb Christian symbol" /><p>Shop the unique Black and White Cross in Glass Ball T-Shirt. A minimalist Christian symbol design featuring a glass orb cross. Perfect for everyday wear. #teepublic #apparel #merch #religion</p>]]></content:encoded>
-      <pubDate>Sun, 22 Nov 2026 08:42:47 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9724356_0/1588437392/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9724356_0/1588437392/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9724356_0/1588437392/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

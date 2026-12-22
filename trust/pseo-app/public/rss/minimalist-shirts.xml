@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:48:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:50:53 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-shirts-61284716</guid>
+      <title><![CDATA[Emerald #16 Precious Jewelry Stone T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/precious-jewelry-stones-emerald-16</link>
+      <description><![CDATA[Discover the elegance of our Emerald #16 Precious Jewelry Stones T-shirt. Stunning gemstone art capturing timeless beauty and luxury. #teepublic #apparel #merch #gemstones]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61284716_0/1717766824/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Emerald #16 Precious Jewelry Stones T-Shirt Design" /><p>Discover the elegance of our Emerald #16 Precious Jewelry Stones T-shirt. Stunning gemstone art capturing timeless beauty and luxury. #teepublic #apparel #merch #gemstones</p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 07:50:53 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61284716_0/1717766824/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61284716_0/1717766824/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61284716_0/1717766824/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-shirts-61284711</guid>
       <title><![CDATA[Emerald #14 T-Shirt | Precious Jewelry Stones]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9724340_0/1588437341/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9724340_0/1588437341/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9724340_0/1588437341/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-shirts-9723960</guid>
-      <title><![CDATA[Yellow Cross in Glass Ball T-Shirt | Faith Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/yellow-cross-in-glass-ball</link>
-      <description><![CDATA[Celebrate your faith with this unique Yellow Cross in Glass Ball T-Shirt. Featuring a stunning glass orb cross design. Shop Christian apparel today! #teepublic #apparel #merch #christianity]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9723960_0/1588436593/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Yellow Cross in Glass Ball Christian T-Shirt mockup" /><p>Celebrate your faith with this unique Yellow Cross in Glass Ball T-Shirt. Featuring a stunning glass orb cross design. Shop Christian apparel today! #teepublic #apparel #merch #christianity</p>]]></content:encoded>
-      <pubDate>Sun, 22 Nov 2026 08:43:47 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9723960_0/1588436593/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9723960_0/1588436593/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9723960_0/1588436593/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

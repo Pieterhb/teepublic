@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-21T07:54:02.100Z",
-  "lastAdvanceDate": "2026-12-21",
-  "dayCounter": 123,
-  "totalPinned": 1353,
+  "lastUpdated": "2026-12-22T07:56:53.826Z",
+  "lastAdvanceDate": "2026-12-22",
+  "dayCounter": 124,
+  "totalPinned": 1364,
   "pinnedIds": [
     "93523632",
     "8330152",
@@ -1356,10 +1356,35 @@
     "61832366",
     "23758302",
     "15683981",
-    "61832905"
+    "61832905",
+    "61129607",
+    "61833535",
+    "61243129",
+    "61285084",
+    "61284716",
+    "13581025",
+    "23755643",
+    "61832355",
+    "23758298",
+    "15684355",
+    "61832927"
   ],
   "boardFeeds": {
     "astronomy-shirts": [
+      {
+        "design_id": "61129607",
+        "slug": "country-flag-in-a-diamond-australia-6",
+        "title": "Country Flag in a Diamond - Australia #6 T-Shirt",
+        "seo_title": "Australia Flag Diamond T-Shirt | Patriotic Aussie Tee",
+        "description": "Celebrate your Aussie pride with this elegant Australia flag in a diamond t-shirt. Perfect digital art apparel for showing your love for the homeland.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61129607_0/1717420664/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Australia flag inside a diamond design printed on a t-shirt",
+        "niche": "Astronomy",
+        "secondary_niche": "Everyday",
+        "primary_keyword": "Australia flag t-shirt",
+        "tags": "ai art, artificial intelligence, australia, country flag, country flags, diamond, digital art, digital artwork, flag",
+        "pubDate": "Tue, 22 Dec 2026 07:46:53 GMT"
+      },
       {
         "design_id": "61126342",
         "slug": "sagittarius-zodiac-sign-with-precious-stones-69",
@@ -1765,23 +1790,23 @@
         "primary_keyword": "Hologram Man T-Shirt",
         "tags": "ai art, ai generated, artificial intelligence, digital art, digital artwork",
         "pubDate": "Mon, 23 Nov 2026 09:36:08 GMT"
-      },
-      {
-        "design_id": "61577284",
-        "slug": "hologram-man-and-a-volcano-11",
-        "title": "Hologram Man and a Volcano #11 T-Shirt",
-        "seo_title": "Hologram Man & Volcano T-Shirt | Futuristic Sci-Fi Tee",
-        "description": "Discover the Hologram Man and a Volcano T-Shirt. A striking blend of futuristic holograms and primal volcanic power. Shop unique sci-fi apparel today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/61577284_0/1718454762/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Hologram Man and a Volcano #11 T-Shirt futuristic digital art design",
-        "niche": "Astronomy",
-        "secondary_niche": "Physics",
-        "primary_keyword": "Hologram Man T-Shirt",
-        "tags": "ai art, ai generated, artificial intelligence, digital art, digital artwork",
-        "pubDate": "Sun, 22 Nov 2026 08:39:47 GMT"
       }
     ],
     "hobbies-shirts": [
+      {
+        "design_id": "61833535",
+        "slug": "ireland-monster-truck-82",
+        "title": "Ireland Monster Truck #82 T-Shirt",
+        "seo_title": "Ireland Monster Truck #82 T-Shirt | High-Octane Apparel",
+        "description": "Unleash the beast with our Ireland Monster Truck #82 t-shirt. High-octane print-on-demand design perfect for truck fans and adrenaline junkies.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61833535_0/1719054554/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Ireland Monster Truck #82 T-Shirt Design",
+        "niche": "hobbies",
+        "secondary_niche": "Gaming",
+        "primary_keyword": "Ireland monster truck t-shirt",
+        "tags": "monster truck, ai art, ai generated, artificial intelligence, digital art, digital artwork, ireland, monster trucks, monsters, truck",
+        "pubDate": "Tue, 22 Dec 2026 07:47:53 GMT"
+      },
       {
         "design_id": "61833588",
         "slug": "italy-monster-truck-61",
@@ -2187,23 +2212,23 @@
         "primary_keyword": "World Rugby Champions T-Shirt",
         "tags": "rugby, champions, champs, rugby player, rugby world cup, south africa, sport, sports, springboks",
         "pubDate": "Mon, 23 Nov 2026 09:37:08 GMT"
-      },
-      {
-        "design_id": "63248137",
-        "slug": "world-rugby-champions-33",
-        "title": "World Rugby Champions #33 T-Shirt",
-        "seo_title": "World Rugby Champions #33 T-Shirt | South Africa Fan Gear",
-        "description": "Embrace the spirit of South African rugby with our exclusive World Rugby Champions #33 T-Shirt. Ultimate comfort and durability for true fans.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/63248137_0/1721559193/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "World Rugby Champions #33 T-Shirt for South Africa fans",
-        "niche": "hobbies",
-        "secondary_niche": "sports",
-        "primary_keyword": "World Rugby Champions T-Shirt",
-        "tags": "rugby, champions, champs, rugby player, rugby world cup, south africa, sport, sports, springboks",
-        "pubDate": "Sun, 22 Nov 2026 08:40:47 GMT"
       }
     ],
     "animals-shirts": [
+      {
+        "design_id": "61243129",
+        "slug": "black-panther-riding-a-motorcycle-8",
+        "title": "Black Panther riding a Motorcycle #8 T-Shirt",
+        "seo_title": "Black Panther Motorcycle T-Shirt | Wild Adventure Tee",
+        "description": "Get the coolest Black Panther riding a motorcycle T-shirt! Perfect for wild adventure lovers and cat fans. Grab your gear and order yours today.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61243129_0/1717672190/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Black Panther riding a motorcycle t-shirt design with cool cat art",
+        "niche": "Animals",
+        "secondary_niche": "Cat",
+        "primary_keyword": "Black Panther T-Shirt",
+        "tags": "ai art, artificial intelligence, digital art, digital artwork, motorbike, motorcycle, motorcycles",
+        "pubDate": "Tue, 22 Dec 2026 07:48:53 GMT"
+      },
       {
         "design_id": "61314961",
         "slug": "artistic-butterfly-13",
@@ -2609,23 +2634,23 @@
         "primary_keyword": "Cowboy on Horseback T-Shirt",
         "tags": "cowboy on horseback, cowboy, era, gunslinger, old west, revolver, rifle, usa, western",
         "pubDate": "Mon, 23 Nov 2026 09:38:08 GMT"
-      },
-      {
-        "design_id": "11546260",
-        "slug": "western-era-cactus-1",
-        "title": "Western Era - Cactus 1 T-Shirt",
-        "seo_title": "Western Era Cactus T-Shirt | Old West Tee",
-        "description": "Embrace the Old West with our Western Era Cactus T-Shirt. Vintage cowboy design featuring classic frontier aesthetics. Shop retro tees today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/11546260_0/1592758721/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_95_0_x626,s_630,q_90.jpg",
-        "image_alt": "Western Era Cactus T-Shirt featuring vintage Old West design with cactus and cowboy theme",
-        "niche": "Animals",
-        "secondary_niche": "",
-        "primary_keyword": "Western T-Shirt",
-        "tags": "cactus, cowboy, era, gunslinger, old west, revolver, rifle, spurs, usa, western",
-        "pubDate": "Sun, 22 Nov 2026 08:41:47 GMT"
       }
     ],
     "minimalist-engineer-shirts": [
+      {
+        "design_id": "61285084",
+        "slug": "precious-jewelry-stones-tanzanite-23",
+        "title": "Precious Jewelry Stones - Tanzanite #23 T-Shirt",
+        "seo_title": "Tanzanite Precious Jewelry Stones T-Shirt",
+        "description": "Shop our exclusive Tanzanite gemstone t-shirt. Featuring stunning precious jewelry stone art for a touch of luxury and elegance. Order yours today!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61285084_0/1717768001/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Tanzanite gemstone precious jewelry stones art on a premium t-shirt",
+        "niche": "Gemstones",
+        "secondary_niche": "Jewelry",
+        "primary_keyword": "Tanzanite T-Shirt",
+        "tags": "ai art, digital art, digital artwork, gemstones, jewelry, ruby, sapphire",
+        "pubDate": "Tue, 22 Dec 2026 07:49:53 GMT"
+      },
       {
         "design_id": "61314591",
         "slug": "artistic-butterfly-7",
@@ -3031,23 +3056,23 @@
         "primary_keyword": "Rainbow Cross T-Shirt",
         "tags": "cross, ball, christianity, colors, glass, online, unique, yellow",
         "pubDate": "Mon, 23 Nov 2026 09:39:08 GMT"
-      },
-      {
-        "design_id": "9724356",
-        "slug": "black-and-white-cross-in-glass-ball",
-        "title": "Black and White Cross in Glass Ball T-Shirt",
-        "seo_title": "Black and White Cross in Glass Ball T-Shirt",
-        "description": "Shop the unique Black and White Cross in Glass Ball T-Shirt. A minimalist Christian symbol design featuring a glass orb cross. Perfect for everyday wear.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9724356_0/1588437392/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Black and White Cross in Glass Ball T-Shirt displaying a unique glass orb Christian symbol",
-        "niche": "Religion",
-        "secondary_niche": "Christianity",
-        "primary_keyword": "Christian cross t-shirt",
-        "tags": "cross, ball, christianity, colors, glass, online, unique, yellow",
-        "pubDate": "Sun, 22 Nov 2026 08:42:47 GMT"
       }
     ],
     "minimalist-shirts": [
+      {
+        "design_id": "61284716",
+        "slug": "precious-jewelry-stones-emerald-16",
+        "title": "Precious Jewelry Stones - Emerald #16 T-Shirt",
+        "seo_title": "Emerald #16 Precious Jewelry Stone T-Shirt",
+        "description": "Discover the elegance of our Emerald #16 Precious Jewelry Stones T-shirt. Stunning gemstone art capturing timeless beauty and luxury.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61284716_0/1717766824/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Emerald #16 Precious Jewelry Stones T-Shirt Design",
+        "niche": "Gemstones",
+        "secondary_niche": "Jewelry",
+        "primary_keyword": "Emerald T-Shirt",
+        "tags": "ai art, digital art, digital artwork, gemstones, jewelry, ruby, sapphire",
+        "pubDate": "Tue, 22 Dec 2026 07:50:53 GMT"
+      },
       {
         "design_id": "61284711",
         "slug": "precious-jewelry-stones-emerald-14",
@@ -3453,23 +3478,23 @@
         "primary_keyword": "Christian cross t-shirt",
         "tags": "cross, ball, christianity, colors, glass, online, unique, yellow",
         "pubDate": "Mon, 23 Nov 2026 09:40:08 GMT"
-      },
-      {
-        "design_id": "9723960",
-        "slug": "yellow-cross-in-glass-ball",
-        "title": "Yellow Cross in Glass Ball T-Shirt",
-        "seo_title": "Yellow Cross in Glass Ball T-Shirt | Faith Apparel",
-        "description": "Celebrate your faith with this unique Yellow Cross in Glass Ball T-Shirt. Featuring a stunning glass orb cross design. Shop Christian apparel today!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9723960_0/1588436593/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Yellow Cross in Glass Ball Christian T-Shirt mockup",
-        "niche": "Christianity",
-        "secondary_niche": "Religious Art",
-        "primary_keyword": "Yellow Cross T-Shirt",
-        "tags": "cross, ball, blue, christianity, colors, glass, green, unique, yellow",
-        "pubDate": "Sun, 22 Nov 2026 08:43:47 GMT"
       }
     ],
     "math-shirts": [
+      {
+        "design_id": "13581025",
+        "slug": "yin-yang-balls-in-a-rack",
+        "title": "Yin Yang Balls in a Rack T-Shirt",
+        "seo_title": "Yin Yang Chinese Zodiac T-Shirt",
+        "description": "Discover our Yin Yang Chinese Zodiac T-Shirt featuring ancient philosophy and 12 zodiac signs. Perfect minimalist philosophical shirt for everyday wear.",
+        "image_url": "https://images.teepublic.com/derived/production/designs/13581025_0/1598893773/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Yin Yang Balls in a Rack Chinese Zodiac T-Shirt Design",
+        "niche": "Astronomy",
+        "secondary_niche": "Math",
+        "primary_keyword": "Yin Yang T-Shirt",
+        "tags": "yin yang, ancient, bad, chinese, energy, good, negative, positive, symbol, yin, yin yang symbol",
+        "pubDate": "Tue, 22 Dec 2026 07:51:53 GMT"
+      },
       {
         "design_id": "13626490",
         "slug": "yin-yang-design-yellow-color-with-a-ball-effect",
@@ -3875,23 +3900,23 @@
         "primary_keyword": "78th birthday t-shirt",
         "tags": "birthday, christmas, cool, cute, fun, funny, music, party, science",
         "pubDate": "Mon, 23 Nov 2026 09:41:08 GMT"
-      },
-      {
-        "design_id": "12472293",
-        "slug": "birthday-vintage-year-thirty-five-years-old",
-        "title": "Birthday Vintage Year - Thirty Five Years Old T-Shirt",
-        "seo_title": "Thirty Five Years Old Vintage Birthday T-Shirt",
-        "description": "Celebrate the big 3-5 with this Birthday Vintage Year Thirty Five Years Old T-Shirt. Perfect gift for your husband on his special day.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/12472293_0/1595585825/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Birthday Vintage Year Thirty Five Years Old T-Shirt design",
-        "niche": "Everyday",
-        "secondary_niche": "Math",
-        "primary_keyword": "Thirty Five Years Old T-Shirt",
-        "tags": "birthday, christmas, cool, cute, fun, funny, music, party, science",
-        "pubDate": "Sun, 22 Nov 2026 08:44:47 GMT"
       }
     ],
     "engineer-shirts": [
+      {
+        "design_id": "23755643",
+        "slug": "black-panther-art-nasa-space-badge-124",
+        "title": "Black Panther Art - NASA Space Badge 124 T-Shirt",
+        "seo_title": "Black Panther NASA Space Badge T-Shirt",
+        "description": "Shop the Black Panther NASA Space Badge T-Shirt. Featuring a unique astronaut mission patch design inspired by space exploration history. Order yours today!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/23755643_0/1629272822/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Black Panther NASA Space Badge T-Shirt featuring vintage astronaut patch design",
+        "niche": "Astronomy",
+        "secondary_niche": "Engineer",
+        "primary_keyword": "NASA space badge t-shirt",
+        "tags": "astronaut, badge, space",
+        "pubDate": "Tue, 22 Dec 2026 07:52:53 GMT"
+      },
       {
         "design_id": "23755647",
         "slug": "black-panther-art-nasa-space-badge-125",
@@ -4297,23 +4322,23 @@
         "primary_keyword": "Marine Engineer T-Shirt",
         "tags": "aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
         "pubDate": "Mon, 23 Nov 2026 09:42:08 GMT"
-      },
-      {
-        "design_id": "15466987",
-        "slug": "mechanical-engineer-in-turquoise-color-text",
-        "title": "Mechanical Engineer in Turquoise Color Text T-Shirt",
-        "seo_title": "Mechanical Engineer Turquoise Text T-Shirt | Engineer Shirt",
-        "description": "Showcase your profession with this Mechanical Engineer in Turquoise Color Text T-Shirt. Perfect gift for mechanical engineers and STEM professionals.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/15466987_0/1603788589/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_5_451x,s_630,q_90.jpg",
-        "image_alt": "Mechanical Engineer in Turquoise Color Text T-Shirt displayed on a mockup",
-        "niche": "Engineer",
-        "secondary_niche": "Physics",
-        "primary_keyword": "Mechanical Engineer T-Shirt",
-        "tags": "mechanical engineering, aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
-        "pubDate": "Sun, 22 Nov 2026 08:45:47 GMT"
       }
     ],
     "everyday-shirts": [
+      {
+        "design_id": "61832355",
+        "slug": "canada-monster-truck-65",
+        "title": "Canada Monster Truck #65 T-Shirt",
+        "seo_title": "Canada Monster Truck #65 T-Shirt | High-Octane POD Apparel",
+        "description": "Unleash the beast with our Canada Monster Truck #65 T-Shirt. High-octane digital art design perfect for truck fans and everyday wear. Shop now!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61832355_0/1719052036/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Canada Monster Truck #65 graphic t-shirt design featuring high-octane truck art",
+        "niche": "Gaming",
+        "secondary_niche": "",
+        "primary_keyword": "Canada Monster Truck T-Shirt",
+        "tags": "monster truck, ai art, ai generated, artificial intelligence, canada, digital art, digital artwork, monster trucks, monsters, truck",
+        "pubDate": "Tue, 22 Dec 2026 07:53:53 GMT"
+      },
       {
         "design_id": "61832366",
         "slug": "norway-monster-truck-68",
@@ -4719,23 +4744,23 @@
         "primary_keyword": "World Rugby Champions T-Shirt",
         "tags": "rugby, champions, champs, rugby player, rugby world cup, south africa, sport, sports, springboks",
         "pubDate": "Mon, 23 Nov 2026 09:43:08 GMT"
-      },
-      {
-        "design_id": "9077392",
-        "slug": "sexy-red",
-        "title": "Sexy Red T-Shirt",
-        "seo_title": "Sexy Red T-Shirt | Funny Slogan Tee",
-        "description": "Grab attention with this Sexy Red T-Shirt featuring a powerful single word slogan. Funny, uplifting, and stylish text apparel for everyday wear.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9077392_0/1586776088/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Sexy Red T-Shirt with Funny Slogan Typography",
-        "niche": "Everyday",
-        "secondary_niche": "Typography",
-        "primary_keyword": "Sexy Red T-Shirt",
-        "tags": "blue, cool, green, new, orange, pink, slogan, yellow",
-        "pubDate": "Sun, 22 Nov 2026 08:46:47 GMT"
       }
     ],
     "professions-shirts": [
+      {
+        "design_id": "23758298",
+        "slug": "black-panther-art-nasa-space-badge-142",
+        "title": "Black Panther Art - NASA Space Badge 142 T-Shirt",
+        "seo_title": "Black Panther NASA Space Badge T-Shirt",
+        "description": "Discover the Black Panther NASA Space Badge T-Shirt. A retro vintage space mission patch design inspired by authentic astronaut gear. Shop now!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/23758298_0/1629278289/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Black Panther NASA Space Badge T-Shirt featuring retro astronaut mission patch design",
+        "niche": "Astronomy",
+        "secondary_niche": "Engineer",
+        "primary_keyword": "NASA space badge t-shirt",
+        "tags": "astronaut, badge, space",
+        "pubDate": "Tue, 22 Dec 2026 07:54:53 GMT"
+      },
       {
         "design_id": "23758302",
         "slug": "black-panther-art-nasa-space-badge-144",
@@ -5141,23 +5166,23 @@
         "primary_keyword": "Industrial Engineer T-Shirt",
         "tags": "aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
         "pubDate": "Mon, 23 Nov 2026 09:44:08 GMT"
-      },
-      {
-        "design_id": "15433437",
-        "slug": "industrial-engineer-in-yellow-color-text",
-        "title": "Industrial Engineer in Yellow Color Text T-Shirt",
-        "seo_title": "Industrial Engineer T-Shirt | Typography Shirt",
-        "description": "Showcase your profession with this Industrial Engineer in Yellow Color Text T-Shirt. Perfect gift for industrial engineers and system optimizers.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/15433437_0/1603709634/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg",
-        "image_alt": "Industrial Engineer in Yellow Color Text T-Shirt",
-        "niche": "Engineer",
-        "secondary_niche": "",
-        "primary_keyword": "Industrial Engineer T-Shirt",
-        "tags": "aerospace, chemical, computer, construction, electrical, engineer, environmental, industrial, marine, mechanical, petroleum",
-        "pubDate": "Sun, 22 Nov 2026 08:47:47 GMT"
       }
     ],
     "science-shirts": [
+      {
+        "design_id": "15684355",
+        "slug": "supernova-green-white-pattern",
+        "title": "Supernova - Green-White Pattern T-Shirt",
+        "seo_title": "Supernova Green-White Pattern T-Shirt",
+        "description": "Explore the cosmos with our Supernova Green-White Pattern T-Shirt. Featuring a stunning galaxy, stars, and dark matter design. Order yours today!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/15684355_0/1604338693/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg",
+        "image_alt": "Supernova Green-White Pattern T-Shirt featuring galaxy and stars design",
+        "niche": "Astronomy",
+        "secondary_niche": "Science",
+        "primary_keyword": "Supernova T-Shirt",
+        "tags": "supernova, dark matter, free, galaxy, gas, moon, nasa, planet, solar eclipse, space, star, sun",
+        "pubDate": "Tue, 22 Dec 2026 07:55:53 GMT"
+      },
       {
         "design_id": "15683981",
         "slug": "purple-solar-eclipse-pattern",
@@ -5563,23 +5588,23 @@
         "primary_keyword": "green alien t-shirt",
         "tags": "green alien, alien, aliens, close encounters, extraterrestrial, roswell, ufo, ufo alien, ufology",
         "pubDate": "Mon, 23 Nov 2026 09:45:08 GMT"
-      },
-      {
-        "design_id": "12473631",
-        "slug": "birthday-vintage-year-seventy-three-years-old",
-        "title": "Birthday Vintage Year - Seventy Three Years Old T-Shirt",
-        "seo_title": "Vintage 1947 73rd Birthday T-Shirt",
-        "description": "Celebrate turning 73 with this vintage 1947 birthday t-shirt. Perfect gift for anyone turning seventy three years old in style.",
-        "image_url": "https://images.teepublic.com/derived/production/designs/12473631_0/1595589128/i_m:bi_production_blanks_beqtwr2j6utublaobvi0_1462829022,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Vintage 1947 seventy three years old birthday t-shirt design",
-        "niche": "Science",
-        "secondary_niche": "",
-        "primary_keyword": "73rd birthday shirt",
-        "tags": "birthday, christmas, cool, cute, fun, funny, music, party, science",
-        "pubDate": "Sun, 22 Nov 2026 08:48:47 GMT"
       }
     ],
     "social": [
+      {
+        "design_id": "61832927",
+        "slug": "mexico-monster-truck-80",
+        "title": "Mexico Monster Truck #80 T-Shirt",
+        "seo_title": "Mexico Monster Truck #80 T-Shirt | High-Octane Apparel",
+        "description": "Unleash your inner beast with the Mexico Monster Truck #80 T-Shirt. Perfect high-octane apparel for hardcore fans and thrill-seekers. Shop now!",
+        "image_url": "https://images.teepublic.com/derived/production/designs/61832927_0/1719053255/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
+        "image_alt": "Mexico Monster Truck #80 T-Shirt featuring high-octane digital art design",
+        "niche": "hobbies",
+        "secondary_niche": "Gaming",
+        "primary_keyword": "Mexico monster truck t-shirt",
+        "tags": "monster truck, ai art, ai generated, artificial intelligence, digital art, digital artwork, mexico, monster trucks, monsters, truck",
+        "pubDate": "Tue, 22 Dec 2026 07:56:53 GMT"
+      },
       {
         "design_id": "61832905",
         "slug": "greece-monster-truck-75",
@@ -5985,20 +6010,6 @@
         "primary_keyword": "World Rugby Champions T-Shirt",
         "tags": "rugby, champions, champs, rugby player, rugby world cup, south africa, sport, sports, springboks",
         "pubDate": "Mon, 23 Nov 2026 09:46:08 GMT"
-      },
-      {
-        "design_id": "9077393",
-        "slug": "sexy-yellow",
-        "title": "Sexy Yellow T-Shirt",
-        "seo_title": "Sexy Yellow T-Shirt | Funny Word Slogan Tee",
-        "description": "Grab attention with this sexy yellow t-shirt featuring a powerful, funny slogan. Minimalist typography design that speaks volumes. Shop now!",
-        "image_url": "https://images.teepublic.com/derived/production/designs/9077393_0/1586776098/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg",
-        "image_alt": "Sexy Yellow T-Shirt with Typography Slogan",
-        "niche": "Everyday",
-        "secondary_niche": "Typography",
-        "primary_keyword": "yellow t-shirt",
-        "tags": "blue, cool, green, new, orange, pink, slogan, yellow",
-        "pubDate": "Sun, 22 Nov 2026 08:49:47 GMT"
       }
     ]
   }

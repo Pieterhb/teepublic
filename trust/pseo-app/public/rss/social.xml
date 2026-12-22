@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for All Collections</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:54:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:56:53 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/social.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - All Collections</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-social-61832927</guid>
+      <title><![CDATA[Mexico Monster Truck #80 T-Shirt | High-Octane Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/mexico-monster-truck-80</link>
+      <description><![CDATA[Unleash your inner beast with the Mexico Monster Truck #80 T-Shirt. Perfect high-octane apparel for hardcore fans and thrill-seekers. Shop now! #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61832927_0/1719053255/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Mexico Monster Truck #80 T-Shirt featuring high-octane digital art design" /><p>Unleash your inner beast with the Mexico Monster Truck #80 T-Shirt. Perfect high-octane apparel for hardcore fans and thrill-seekers. Shop now! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 07:56:53 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61832927_0/1719053255/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61832927_0/1719053255/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61832927_0/1719053255/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-social-61832905</guid>
       <title><![CDATA[Greece Monster Truck #75 T-Shirt | High-Octane POD Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63247397_0/1721558302/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63247397_0/1721558302/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63247397_0/1721558302/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-social-9077393</guid>
-      <title><![CDATA[Sexy Yellow T-Shirt | Funny Word Slogan Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/sexy-yellow</link>
-      <description><![CDATA[Grab attention with this sexy yellow t-shirt featuring a powerful, funny slogan. Minimalist typography design that speaks volumes. Shop now! #teepublic #apparel #merch #everyday]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9077393_0/1586776098/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Sexy Yellow T-Shirt with Typography Slogan" /><p>Grab attention with this sexy yellow t-shirt featuring a powerful, funny slogan. Minimalist typography design that speaks volumes. Shop now! #teepublic #apparel #merch #everyday</p>]]></content:encoded>
-      <pubDate>Sun, 22 Nov 2026 08:49:47 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9077393_0/1586776098/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9077393_0/1586776098/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9077393_0/1586776098/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

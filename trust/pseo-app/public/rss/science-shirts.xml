@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:53:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:55:53 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-15684355</guid>
+      <title><![CDATA[Supernova Green-White Pattern T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/supernova-green-white-pattern</link>
+      <description><![CDATA[Explore the cosmos with our Supernova Green-White Pattern T-Shirt. Featuring a stunning galaxy, stars, and dark matter design. Order yours today! #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15684355_0/1604338693/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" alt="Supernova Green-White Pattern T-Shirt featuring galaxy and stars design" /><p>Explore the cosmos with our Supernova Green-White Pattern T-Shirt. Featuring a stunning galaxy, stars, and dark matter design. Order yours today! #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 07:55:53 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/15684355_0/1604338693/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15684355_0/1604338693/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/15684355_0/1604338693/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-15683981</guid>
       <title><![CDATA[Purple Solar Eclipse Pattern T-Shirt | Space Galaxy Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/60491485_0/1715928538/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/60491485_0/1715928538/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/60491485_0/1715928538/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-12473631</guid>
-      <title><![CDATA[Vintage 1947 73rd Birthday T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/birthday-vintage-year-seventy-three-years-old</link>
-      <description><![CDATA[Celebrate turning 73 with this vintage 1947 birthday t-shirt. Perfect gift for anyone turning seventy three years old in style. #teepublic #apparel #merch #science]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12473631_0/1595589128/i_m:bi_production_blanks_beqtwr2j6utublaobvi0_1462829022,c_0_0_470x,s_630,q_90.jpg" alt="Vintage 1947 seventy three years old birthday t-shirt design" /><p>Celebrate turning 73 with this vintage 1947 birthday t-shirt. Perfect gift for anyone turning seventy three years old in style. #teepublic #apparel #merch #science</p>]]></content:encoded>
-      <pubDate>Sun, 22 Nov 2026 08:48:47 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12473631_0/1595589128/i_m:bi_production_blanks_beqtwr2j6utublaobvi0_1462829022,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12473631_0/1595589128/i_m:bi_production_blanks_beqtwr2j6utublaobvi0_1462829022,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12473631_0/1595589128/i_m:bi_production_blanks_beqtwr2j6utublaobvi0_1462829022,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
