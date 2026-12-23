@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:49:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:43:49 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61284713</guid>
+      <title><![CDATA[Emerald #15 Precious Jewelry Stone T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/precious-jewelry-stones-emerald-15</link>
+      <description><![CDATA[Discover the timeless elegance of our Emerald #15 T-Shirt. Featuring stunning precious jewelry stone artwork, perfect for gemstone and luxury lovers. #teepublic #apparel #merch #gemstones]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61284713_0/1717766816/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Emerald #15 Precious Jewelry Stone graphic t-shirt design" /><p>Discover the timeless elegance of our Emerald #15 T-Shirt. Featuring stunning precious jewelry stone artwork, perfect for gemstone and luxury lovers. #teepublic #apparel #merch #gemstones</p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 07:43:49 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61284713_0/1717766816/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61284713_0/1717766816/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61284713_0/1717766816/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61285084</guid>
       <title><![CDATA[Tanzanite Precious Jewelry Stones T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/9724691_0/1588438036/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9724691_0/1588438036/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/9724691_0/1588438036/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-9724747</guid>
-      <title><![CDATA[Rainbow Cross in Glass Ball T-Shirt | Faith Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/rainbow-cross-in-glass-ball</link>
-      <description><![CDATA[Shop the unique Rainbow Cross in Glass Ball T-Shirt. A beautiful Christian symbol featuring a glass orb design. Perfect everyday faith apparel. #teepublic #apparel #merch #christianity]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/9724747_0/1588438158/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Rainbow Cross in Glass Ball T-Shirt mockup showing religious glass orb design" /><p>Shop the unique Rainbow Cross in Glass Ball T-Shirt. A beautiful Christian symbol featuring a glass orb design. Perfect everyday faith apparel. #teepublic #apparel #merch #christianity</p>]]></content:encoded>
-      <pubDate>Mon, 23 Nov 2026 09:39:08 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/9724747_0/1588438158/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/9724747_0/1588438158/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/9724747_0/1588438158/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

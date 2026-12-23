@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for All Collections</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:56:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:50:49 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/social.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - All Collections</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-social-61833565</guid>
+      <title><![CDATA[France Monster Truck #85 T-Shirt | High-Octane Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/france-monster-truck-85</link>
+      <description><![CDATA[Unleash the beast with the France Monster Truck #85 T-Shirt. High-octane print-on-demand apparel for true monster truck and V8 engine fans. #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61833565_0/1719054591/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="France Monster Truck #85 T-Shirt graphic design featuring high-octane truck artwork" /><p>Unleash the beast with the France Monster Truck #85 T-Shirt. High-octane print-on-demand apparel for true monster truck and V8 engine fans. #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 07:50:49 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61833565_0/1719054591/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61833565_0/1719054591/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61833565_0/1719054591/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-social-61832927</guid>
       <title><![CDATA[Mexico Monster Truck #80 T-Shirt | High-Octane Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63313234_0/1721657235/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63313234_0/1721657235/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63313234_0/1721657235/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-social-63247397</guid>
-      <title><![CDATA[World Rugby Champions #15 T-Shirt | South Africa Fan Gear]]></title>
-      <link>https://blackpantherstore.co.za/design/world-rugby-champions-15</link>
-      <description><![CDATA[Celebrate South African rugby with our World Rugby Champions #15 T-Shirt. Durable, comfortable, and perfect for die-hard fans. Shop now! #teepublic #apparel #merch #sports]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63247397_0/1721558302/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" alt="World Rugby Champions #15 T-Shirt for South African rugby fans" /><p>Celebrate South African rugby with our World Rugby Champions #15 T-Shirt. Durable, comfortable, and perfect for die-hard fans. Shop now! #teepublic #apparel #merch #sports</p>]]></content:encoded>
-      <pubDate>Mon, 23 Nov 2026 09:46:08 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63247397_0/1721558302/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63247397_0/1721558302/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63247397_0/1721558302/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

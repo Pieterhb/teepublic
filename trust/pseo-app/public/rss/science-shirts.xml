@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:55:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:49:49 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-59634384</guid>
+      <title><![CDATA[Thermal Image Sport T-Shirt | Athletic Heat Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/thermal-image-sport-24</link>
+      <description><![CDATA[Capture the intensity of the game with our thermal image sport t-shirt. Featuring a dynamic heat signature design for athletes and fans. Shop now! #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/59634384_1/1713965637/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Dynamic thermal image sport design on a t-shirt" /><p>Capture the intensity of the game with our thermal image sport t-shirt. Featuring a dynamic heat signature design for athletes and fans. Shop now! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 07:49:49 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/59634384_1/1713965637/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/59634384_1/1713965637/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/59634384_1/1713965637/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-15684355</guid>
       <title><![CDATA[Supernova Green-White Pattern T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/60490856_0/1715927511/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/60490856_0/1715927511/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/60490856_0/1715927511/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-60491485</guid>
-      <title><![CDATA[Little Green Men Alien T-Shirt | Cute UFO Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/little-green-men-alien-19</link>
-      <description><![CDATA[Get ready to orbit in style with our cute green alien t-shirt. Featuring a fun little green men design, perfect for UFO and astronomy fans. #teepublic #apparel #merch #astronomy]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/60491485_0/1715928538/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Little Green Men Alien #19 T-Shirt featuring cute green alien design" /><p>Get ready to orbit in style with our cute green alien t-shirt. Featuring a fun little green men design, perfect for UFO and astronomy fans. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
-      <pubDate>Mon, 23 Nov 2026 09:45:08 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/60491485_0/1715928538/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/60491485_0/1715928538/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/60491485_0/1715928538/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

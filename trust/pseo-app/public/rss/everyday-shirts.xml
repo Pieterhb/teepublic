@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Everyday Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:53:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:47:49 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/everyday-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Everyday Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-everyday-shirts-61832757</guid>
+      <title><![CDATA[Japan Monster Truck #70 T-Shirt | High-Octane POD Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/japan-monster-truck-70</link>
+      <description><![CDATA[Unleash the beast with our Japan Monster Truck #70 T-Shirt. Perfect for high-octane truck fans and car crush enthusiasts. Shop premium POD apparel today! #teepublic #apparel #merch #monstertruck]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61832757_0/1719052909/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Japan Monster Truck #70 T-Shirt graphic design featuring high-octane truck art" /><p>Unleash the beast with our Japan Monster Truck #70 T-Shirt. Perfect for high-octane truck fans and car crush enthusiasts. Shop premium POD apparel today! #teepublic #apparel #merch #monstertruck</p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 07:47:49 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61832757_0/1719052909/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61832757_0/1719052909/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61832757_0/1719052909/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-everyday-shirts-61832355</guid>
       <title><![CDATA[Canada Monster Truck #65 T-Shirt | High-Octane POD Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63247457_0/1721558374/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63247457_0/1721558374/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63247457_0/1721558374/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-everyday-shirts-63247438</guid>
-      <title><![CDATA[World Rugby Champions #18 T-Shirt | South Africa Fan Gear]]></title>
-      <link>https://blackpantherstore.co.za/design/world-rugby-champions-18</link>
-      <description><![CDATA[Embrace South African rugby pride with our World Rugby Champions #18 T-Shirt. Durable, comfortable apparel crafted for die-hard fans. Shop now! #teepublic #apparel #merch #sports]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63247438_0/1721558337/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" alt="World Rugby Champions #18 T-Shirt for South Africa rugby fans" /><p>Embrace South African rugby pride with our World Rugby Champions #18 T-Shirt. Durable, comfortable apparel crafted for die-hard fans. Shop now! #teepublic #apparel #merch #sports</p>]]></content:encoded>
-      <pubDate>Mon, 23 Nov 2026 09:43:08 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63247438_0/1721558337/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63247438_0/1721558337/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63247438_0/1721558337/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
