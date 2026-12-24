@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Astronomy Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:40:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:42:25 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/astronomy-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Astronomy Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-astronomy-shirts-61129596</guid>
+      <title><![CDATA[Antarctica Flag Diamond T-Shirt | Travel & Nation Pride]]></title>
+      <link>https://blackpantherstore.co.za/design/country-flag-in-a-diamond-antarctica-2</link>
+      <description><![CDATA[Showcase your love for Antarctica with this elegant diamond flag t-shirt. Sophisticated digital art design perfect for travel lovers and patriots. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61129596_0/1717420617/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Antarctica Country Flag in a Diamond Digital Art T-Shirt Design" /><p>Showcase your love for Antarctica with this elegant diamond flag t-shirt. Sophisticated digital art design perfect for travel lovers and patriots. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 07:42:25 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61129596_0/1717420617/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61129596_0/1717420617/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61129596_0/1717420617/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-astronomy-shirts-61126339</guid>
       <title><![CDATA[Sagittarius Zodiac Sign T-Shirt with Precious Stones]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/61577055_0/1718454127/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61577055_0/1718454127/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/61577055_0/1718454127/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-astronomy-shirts-61577293</guid>
-      <title><![CDATA[Hologram Man & Volcano T-Shirt | Futuristic Sci-Fi Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/hologram-man-and-a-volcano-13</link>
-      <description><![CDATA[Discover the ultimate blend of future tech and primal nature with our Hologram Man and Volcano T-Shirt. Premium AI-generated art for sci-fi fans. #teepublic #apparel #merch #astronomy]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61577293_0/1718454770/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Hologram Man and a Volcano futuristic graphic art t-shirt design" /><p>Discover the ultimate blend of future tech and primal nature with our Hologram Man and Volcano T-Shirt. Premium AI-generated art for sci-fi fans. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
-      <pubDate>Tue, 24 Nov 2026 01:03:07 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/61577293_0/1718454770/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61577293_0/1718454770/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/61577293_0/1718454770/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

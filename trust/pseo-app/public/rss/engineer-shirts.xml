@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:46:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:48:25 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-engineer-shirts-23756751</guid>
+      <title><![CDATA[Black Panther NASA Space Badge T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/black-panther-art-nasa-space-badge-128</link>
+      <description><![CDATA[Discover the Black Panther NASA Space Badge T-Shirt. Inspired by authentic astronaut mission patches, this retro space design is perfect for space fans. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/23756751_0/1629273671/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Black Panther Art NASA Space Badge T-Shirt front view" /><p>Discover the Black Panther NASA Space Badge T-Shirt. Inspired by authentic astronaut mission patches, this retro space design is perfect for space fans. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 07:48:25 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/23756751_0/1629273671/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/23756751_0/1629273671/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/23756751_0/1629273671/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-engineer-shirts-23756761</guid>
       <title><![CDATA[Black Panther NASA Space Badge T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/15433050_0/1603708773/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15433050_0/1603708773/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/15433050_0/1603708773/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-engineer-shirts-15433056</guid>
-      <title><![CDATA[Environmental Engineer T-Shirt | Typography Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/environmental-engineer-in-red-color-text</link>
-      <description><![CDATA[Showcase your profession with this Environmental Engineer Red Text T-Shirt. Perfect gift for environmental engineers. Order yours today! #teepublic #apparel #merch #engineer]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15433056_0/1603708783/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_5_451x,s_630,q_90.jpg" alt="Environmental Engineer in Red Color Text T-Shirt mockup" /><p>Showcase your profession with this Environmental Engineer Red Text T-Shirt. Perfect gift for environmental engineers. Order yours today! #teepublic #apparel #merch #engineer</p>]]></content:encoded>
-      <pubDate>Tue, 24 Nov 2026 01:09:07 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/15433056_0/1603708783/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15433056_0/1603708783/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_5_451x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/15433056_0/1603708783/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_12_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

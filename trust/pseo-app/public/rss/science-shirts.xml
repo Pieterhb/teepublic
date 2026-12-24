@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:49:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:51:25 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-59634236</guid>
+      <title><![CDATA[Thermal Image Sport T-Shirt | Athletic Heat Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/thermal-image-sport-20</link>
+      <description><![CDATA[Capture the intensity of sports with our dynamic thermal image sport t-shirt. Featuring a unique heat signature design for athletes and fans. #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/59634236_1/1713962940/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Thermal Image Sport #20 T-Shirt showing heat signature of an athlete in action" /><p>Capture the intensity of sports with our dynamic thermal image sport t-shirt. Featuring a unique heat signature design for athletes and fans. #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 07:51:25 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/59634236_1/1713962940/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/59634236_1/1713962940/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/59634236_1/1713962940/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-59634384</guid>
       <title><![CDATA[Thermal Image Sport T-Shirt | Athletic Heat Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/60490839_0/1715927492/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/60490839_0/1715927492/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/60490839_0/1715927492/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-60490856</guid>
-      <title><![CDATA[Little Green Men Alien T-Shirt | Cute UFO Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/little-green-men-alien-4</link>
-      <description><![CDATA[Explore the cosmos with our Little Green Men Alien T-Shirt. Featuring cute green aliens, perfect for UFO fans and space enthusiasts. Shop now! #teepublic #apparel #merch #astronomy]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/60490856_0/1715927511/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Little Green Men Alien #4 T-Shirt with cute extraterrestrial design" /><p>Explore the cosmos with our Little Green Men Alien T-Shirt. Featuring cute green aliens, perfect for UFO fans and space enthusiasts. Shop now! #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
-      <pubDate>Tue, 24 Nov 2026 01:12:07 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/60490856_0/1715927511/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/60490856_0/1715927511/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/60490856_0/1715927511/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
