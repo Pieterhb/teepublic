@@ -26,12 +26,11 @@ on:
     # Guaranteed to advance early every day and never cross midnight unexpectedly
     - cron: '43 1,5,9,13,17 * * *'
 
-  # Trigger on pushes to master or main — ensures the workflow catches up
+  # Trigger on pushes to master — ensures the workflow catches up
   # after any manual commit that might have interrupted the cron schedule.
   push:
     branches:
       - master
-      - main
     paths-ignore:
       # Don't trigger on commits that only update pinned_history or RSS XML files
       # (those are written by this workflow itself — avoids infinite push loops)
