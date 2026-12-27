@@ -319,6 +319,10 @@ function calculateBoardPubDate(dayDateStr, boardIndex) {
   return new Date(targetMs).toUTCString();
 }
 
+function hasValidImage(product) {
+  return Boolean(product && typeof product.image_url === 'string' && product.image_url.startsWith('https://'));
+}
+
 function getNextCandidateForBoard(boardDef) {
   const { slug, keywords } = boardDef;
 
@@ -329,8 +333,8 @@ function getNextCandidateForBoard(boardDef) {
       for (const id of cat.productIds) {
         if (!pinnedSet.has(String(id))) {
           const product = products.find(p => String(p.design_id) === String(id));
-          // Also skip if this image URL was already used by another product/board
-          if (product && !pinnedImageUrls.has(product.image_url)) return product;
+          // Also skip if image URL is missing/non-HTTPS or already used by another product/board
+          if (hasValidImage(product) && !pinnedImageUrls.has(product.image_url)) return product;
         }
       }
     }
@@ -340,7 +344,7 @@ function getNextCandidateForBoard(boardDef) {
   if (keywords && keywords.length > 0) {
     for (const p of products) {
       const id = String(p.design_id);
-      if (!pinnedSet.has(id) && !pinnedImageUrls.has(p.image_url)) {
+      if (!pinnedSet.has(id) && hasValidImage(p) && !pinnedImageUrls.has(p.image_url)) {
         const haystack = `${p.title} ${p.niche} ${p.secondary_niche} ${p.theme} ${p.style} ${p.primary_keyword} ${p.tags}`.toLowerCase();
         if (keywords.some(k => haystack.includes(k.toLowerCase()))) {
           return p;
@@ -351,7 +355,7 @@ function getNextCandidateForBoard(boardDef) {
 
   // Tier 3: Global unpinned catalog fallback
   for (const p of products) {
-    if (!pinnedSet.has(String(p.design_id)) && !pinnedImageUrls.has(p.image_url)) {
+    if (!pinnedSet.has(String(p.design_id)) && hasValidImage(p) && !pinnedImageUrls.has(p.image_url)) {
       return p;
     }
   }
