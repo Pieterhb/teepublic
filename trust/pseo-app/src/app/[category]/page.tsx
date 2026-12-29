@@ -19,15 +19,36 @@ export async function generateStaticParams() {
   }));
 }
 
-// Helper: generate a unique editorial description per category
+// Helper: generate a genuinely distinct, collection-accurate editorial description for top categories
 function getCategoryDescription(slug: string, title: string, count: number): string {
   const descriptions: Record<string, string> = {
-    'everyday-shirts': `Browse ${count} everyday shirt designs crafted for comfort and style. From casual tees to relaxed fits, find the perfect shirt for any occasion.`,
-    'minimalist-shirts': `Discover ${count} minimalist shirt designs that speak through simplicity. Clean lines, subtle art, and understated style for those who appreciate less is more.`,
-    'retro-vintage-shirts': `Explore ${count} retro and vintage-inspired shirt designs. Nostalgic artwork and classic aesthetics reimagined for modern wear.`,
-    'boyfriend-gifts': `Find the perfect gift from ${count} unique designs ideal for boyfriends. From funny to heartfelt, there is something for every personality.`,
+    'everyday-shirts': `Browse all ${count.toLocaleString()} shirt designs in the Black Panther Store catalog — spanning minimalist graphics, algorithmic math art, vintage South African pulp covers, astronomy badges, and bold everyday statements made to order via TeePublic.`,
+    'minimalist-shirts': `Explore ${count.toLocaleString()} minimalist shirt designs built around clean line work, balanced negative space, and restrained palettes. Ideal if you prefer subtle artwork that reads sharply on tees, hoodies, and crewnecks without loud clutter.`,
+    'retro-vintage-shirts': `Discover ${count.toLocaleString()} retro and vintage-inspired graphics, including nostalgic typography, distressed emblems, and classic 1980s book-cover artwork like the Afrikaans Die Swart Luiperd series.`,
+    'animals-shirts': `Shop ${count.toLocaleString()} animal-themed apparel designs — from wildcats and big-game silhouettes to glowing-edge wildlife studies and minimalist creature line art.`,
+    'boyfriend-gifts': `Pick from ${count.toLocaleString()} graphic designs suited for boyfriends who love science, space exploration, engineering, wildlife, retro pop culture, or sharp minimalist tees.`,
+    'husband-gifts': `Browse ${count.toLocaleString()} thoughtful apparel ideas for husbands, covering hobbies, classic cars, astronomy, sports, technical humor, and understated everyday graphics.`,
+    'minimalist-animals-shirts': `View ${count.toLocaleString()} minimalist animal designs featuring crisp silhouettes, geometric accents, and simple visual storytelling — understated wildlife wear built for daily rotation.`,
+    'black-panther-t-shirt': `The signature Black Panther Store collection: ${count.toLocaleString()} original panther-themed designs, glowing-edge visual art, and archival Die Swart Luiperd cover illustrations curated in one place.`,
+    'hobbies-shirts': `Find shirts built around real pastimes in this ${count.toLocaleString()}-design collection — from chess, fishing, and cycling to photography, woodworking, and weekend adventures.`,
+    'astronomy-shirts': `Reach for the stars with ${count.toLocaleString()} astronomy and space-themed designs featuring galaxies, planetary art, deep-space motifs, and classic mission-style badges.`,
+    'dad-gifts': `Explore ${count.toLocaleString()} dependable gift designs for dads — practical graphic tees and hoodies spanning outdoor hobbies, engineering, history, sports, and dry humor.`,
+    'art-shirts': `A gallery of ${count.toLocaleString()} expressive graphic pieces, highlighting high-contrast glowing-edge compositions, algorithmic wireframes, and bold digital illustration printed on soft cotton blends.`,
+    'typography-shirts': `Words that carry weight: browse ${count.toLocaleString()} typography-focused designs pairing single-word statements, clean serif/sans layouts, and retro lettering with wearable simplicity.`,
+    'animals-gifts-for-boyfriend': `Combine wildlife style and easy gifting with ${count.toLocaleString()} animal graphics picked for boyfriends — spanning fierce predators, subtle silhouettes, and outdoor-ready prints.`,
+    'everyday-gifts': `Not sure where to start? This ${count.toLocaleString()}-design gift hub pulls together versatile apparel across minimalist art, science, retro covers, and hobby niches for any occasion.`,
+    'minimalist-astronomy-shirts': `Clean cosmic visuals in ${count.toLocaleString()} minimalist astronomy designs — pared-back orbital lines, star maps, and subtle space symbols for understated stargazers.`,
+    'engineer-shirts': `Built for problem-solvers: ${count.toLocaleString()} engineering and technical designs including circuit-inspired art, math wireframes, and understated maker humor.`,
+    'retro-vintage-hobbies-shirts': `Throwback prints for classic pastimes — ${count.toLocaleString()} retro hobby designs blending aged textures, badge layouts, and nostalgic flair with everyday comfort.`,
+    'western-shirts': `Step into frontier style with ${count.toLocaleString()} western-inspired graphic tees featuring desert silhouettes, outlaw typography, and classic Americana visual motifs.`,
+    'girlfriend-gifts': `Browse ${count.toLocaleString()} artistic apparel designs suited for girlfriends — from clean botanical and minimalist animal art to dreamy galaxy prints and retro illustrations.`,
+    'sports-shirts': `Bring game-day energy to casual wear with ${count.toLocaleString()} sports-themed graphics spanning dynamic thermal-style action prints, South African rugby pride, and classic athletic motifs.`,
+    'science-shirts': `Celebrate curiosity across ${count.toLocaleString()} science designs covering physics, chemistry, spaceflight, and real mathematical plots — including custom Fast Fourier Transform (FFT) wireframe art.`,
+    'funny-text-shirts': `Lighten the mood with ${count.toLocaleString()} witty text-based tees — deadpan one-liners, clever observations, and readable punchlines designed to spark a grin.`,
+    'black-panther-shirts': `Show off ${count.toLocaleString()} Black Panther shirts uniting fierce feline artwork, high-contrast edge-lit graphics, and heritage pulp-novel cover designs exclusive to this store.`,
+    'math-shirts': `Explore ${count.toLocaleString()} math-inspired apparel pieces, featuring epicyclic Fourier Transform (FFT) silhouettes, blueprint-style curves, and crisp geometric artwork created with real algorithms.`,
   };
-  return descriptions[slug] ?? `Shop ${count} unique ${title.toLowerCase()} designs from independent artists. Premium quality T-shirts, hoodies, and apparel — made to order and shipped worldwide via TeePublic.`;
+  return descriptions[slug] ?? `Shop ${count.toLocaleString()} curated ${title.toLowerCase()} designs in the Black Panther Store catalog. Each graphic is printed to order on tees, hoodies, and apparel via TeePublic.`;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -39,10 +60,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const categoryProducts = getProductsForCategory(category.slug);
   const featuredImage = categoryProducts[0]?.image_url || 'https://blackpantherstore.co.za/logo.png';
   const isIndexable = categoryProducts.length >= 15;
+  const metaDesc = getCategoryDescription(category.slug, category.title, categoryProducts.length);
 
   return {
     title: `Best ${category.title} — Unique Designs & Apparel`,
-    description: `Shop the best ${category.title.toLowerCase()} created by independent artists. Browse ${categoryProducts.length}+ unique designs — find the perfect gift or addition to your wardrobe today.`,
+    description: metaDesc,
     alternates: {
       canonical: `https://blackpantherstore.co.za/${category.slug}`,
     },
@@ -58,7 +80,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     openGraph: {
       title: `Best ${category.title} | Black Panther Store`,
-      description: `Browse ${category.productIds.length}+ unique ${category.title.toLowerCase()} designs from independent artists.`,
+      description: metaDesc,
       url: `https://blackpantherstore.co.za/${category.slug}`,
       type: 'website',
       images: [
