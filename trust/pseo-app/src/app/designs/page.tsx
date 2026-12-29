@@ -7,7 +7,7 @@ import Pagination from '@/components/Pagination';
 const PAGE_SIZE = 60;
 
 export const metadata: Metadata = {
-  title: 'All Designs — 4,000+ Unique T-Shirts, Hoodies & Apparel',
+  title: 'All Designs - 4,000+ Unique T-Shirts, Hoodies & Apparel',
   description:
     'Explore our complete collection of 4,000+ unique designs on T-shirts, hoodies, and apparel created by independent artists. Shipped worldwide via TeePublic.',
   alternates: {

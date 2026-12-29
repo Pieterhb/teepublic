@@ -14,7 +14,7 @@ export default function Footer() {
               <p className="font-bold text-white text-lg">Black Panther Store</p>
             </div>
             <p className="text-sm leading-relaxed">
-              Unique designs on premium apparel — supporting independent artists worldwide via TeePublic.
+              Unique designs on premium apparel - supporting independent artists worldwide via TeePublic.
             </p>
           </div>
           <div>
@@ -34,7 +34,7 @@ export default function Footer() {
           <div className="md:max-w-xs">
             <p className="font-semibold text-white mb-3">Shop on TeePublic</p>
             <p className="text-sm leading-relaxed mb-3">
-              All designs are sold via TeePublic — secure checkout, worldwide shipping.
+              All designs are sold via TeePublic - secure checkout, worldwide shipping.
             </p>
             <a
               href="https://www.teepublic.com/user/theblackpanther"

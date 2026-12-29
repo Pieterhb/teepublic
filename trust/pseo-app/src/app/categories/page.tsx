@@ -3,9 +3,9 @@ import Link from 'next/link';
 import { categories } from '@/lib/data';
 
 export const metadata: Metadata = {
-  title: 'Browse All 501 Categories — T-Shirts & Apparel by Theme',
+  title: 'Browse All 501 Categories - T-Shirts & Apparel by Theme',
   description:
-    'Browse all 501 categories of unique T-shirt, hoodie, and apparel designs. From funny to professional, animals to holidays — find your perfect niche collection.',
+    'Browse all 501 categories of unique T-shirt, hoodie, and apparel designs. From funny to professional, animals to holidays - find your perfect niche collection.',
   alternates: {
     canonical: 'https://blackpantherstore.co.za/categories',
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Browse All 501 Categories | Black Panther Store',
-    description: 'From funny to professional, animals to holidays — 501 categories to explore.',
+    description: 'From funny to professional, animals to holidays - 501 categories to explore.',
     url: 'https://blackpantherstore.co.za/categories',
     type: 'website',
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Browse All 501 Categories | Black Panther Store',
-    description: 'From funny to professional, animals to holidays — 501 categories to explore.',
+    description: 'From funny to professional, animals to holidays - 501 categories to explore.',
     images: ['https://blackpantherstore.co.za/logo.png'],
   },
 };

@@ -4,9 +4,9 @@ import type { Metadata } from "next";
 import { products, categories } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Black Panther Store — Unique Designs on T-Shirts & Apparel",
+  title: "Black Panther Store - Unique Designs on T-Shirts & Apparel",
   description:
-    "Discover 4,000+ unique designs on T-shirts, hoodies, and more. Shop the Black Panther Store — exclusive apparel by independent artists, shipped worldwide via TeePublic.",
+    "Discover 4,000+ unique designs on T-shirts, hoodies, and more. Shop the Black Panther Store - exclusive apparel by independent artists, shipped worldwide via TeePublic.",
   alternates: {
     canonical: "https://blackpantherstore.co.za/",
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Black Panther Store — Unique T-Shirt & Apparel Designs",
+    title: "Black Panther Store - Unique T-Shirt & Apparel Designs",
     description:
       "4,000+ unique designs from independent artists. Find the perfect tee, hoodie, or gift.",
     url: "https://blackpantherstore.co.za/",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Black Panther Store — Unique T-Shirt & Apparel Designs",
+    title: "Black Panther Store - Unique T-Shirt & Apparel Designs",
     description:
       "4,000+ unique designs from independent artists. Find the perfect tee, hoodie, or gift.",
     images: [products[0]?.image_url || "https://blackpantherstore.co.za/logo.png"],
@@ -79,7 +79,7 @@ export default function HomePage() {
             </span>
           </h1>
           <p className="text-lg text-slate-300 mb-10 leading-relaxed">
-            Unique designs on premium T-shirts, hoodies, and more. Every piece tells a story — find yours.
+            Unique designs on premium T-shirts, hoodies, and more. Every piece tells a story - find yours.
           </p>
 
           {/* CTA Buttons */}
@@ -98,7 +98,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          {/* Search Bar — same width as the two buttons combined */}
+          {/* Search Bar - same width as the two buttons combined */}
           <form
             action="/designs"
             method="GET"

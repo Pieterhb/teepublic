@@ -12,11 +12,11 @@ const geist = Geist({
 
 export const metadata: Metadata = {
   title: {
-    default: "Black Panther Store — Unique Designs on T-Shirts & Apparel",
+    default: "Black Panther Store - Unique Designs on T-Shirts & Apparel",
     template: "%s | Black Panther Store",
   },
   description:
-    "Discover 4,000+ unique designs on T-shirts, hoodies, and more. Shop the Black Panther Store — exclusive apparel by independent artists, shipped worldwide via TeePublic.",
+    "Discover 4,000+ unique designs on T-shirts, hoodies, and more. Shop the Black Panther Store - exclusive apparel by independent artists, shipped worldwide via TeePublic.",
   metadataBase: new URL("https://blackpantherstore.co.za"),
   alternates: {
     canonical: "https://blackpantherstore.co.za/",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Black Panther Store",
-    title: "Black Panther Store — Unique Designs on T-Shirts & Apparel",
+    title: "Black Panther Store - Unique Designs on T-Shirts & Apparel",
     description:
       "Discover 4,000+ unique designs on T-shirts, hoodies, and more. Shop exclusive apparel by independent artists via TeePublic.",
     locale: "en_ZA",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Black Panther Store — Unique Designs on T-Shirts & Apparel",
+    title: "Black Panther Store - Unique Designs on T-Shirts & Apparel",
     description:
       "Discover 4,000+ unique designs on T-shirts, hoodies, and more.",
     site: "@BlackPantherSA",

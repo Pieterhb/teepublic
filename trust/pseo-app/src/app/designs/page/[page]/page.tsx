@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `All Designs — Page ${pageNum} of ${TOTAL_PAGES}`,
+    title: `All Designs - Page ${pageNum} of ${TOTAL_PAGES}`,
     description: `Explore page ${pageNum} of our catalog of 4,000+ unique T-shirt and apparel designs from independent artists. Shipped worldwide via TeePublic.`,
     alternates: {
       canonical: `https://blackpantherstore.co.za/designs/page/${pageNum}`,
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     openGraph: {
-      title: `All Designs — Page ${pageNum} | Black Panther Store`,
+      title: `All Designs - Page ${pageNum} | Black Panther Store`,
       description: `Browse page ${pageNum} of 4,000+ unique T-shirt and apparel designs.`,
       url: `https://blackpantherstore.co.za/designs/page/${pageNum}`,
       type: 'website',
@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card: 'summary_large_image',
-      title: `All Designs — Page ${pageNum} | Black Panther Store`,
+      title: `All Designs - Page ${pageNum} | Black Panther Store`,
       description: `Browse page ${pageNum} of 4,000+ unique designs.`,
       images: ['https://blackpantherstore.co.za/logo.png'],
     },
@@ -103,7 +103,7 @@ export default async function PaginatedDesignsPage({ params }: Props) {
             Full Collection
           </p>
           <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
-            All Designs &mdash; Page {pageNum}
+            All Designs - Page {pageNum}
           </h1>
           <p className="text-slate-300 text-lg max-w-xl mx-auto">
             Browse designs {startIndex + 1} &ndash; {startIndex + displayProducts.length} of <strong className="text-white">{products.length.toLocaleString()}</strong> from independent artists.

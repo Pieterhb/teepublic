@@ -73,7 +73,7 @@ function getUniqueSeoMeta(product: NonNullable<ReturnType<typeof getProductBySlu
 }
 
 export async function generateStaticParams() {
-  // All 3,756 products (~7,991 total files) — well under Cloudflare's 20,000-file limit
+  // All 3,756 products (~7,991 total files) - well under Cloudflare's 20,000-file limit
   return products.map((product) => ({
     slug: product.slug,
   }));

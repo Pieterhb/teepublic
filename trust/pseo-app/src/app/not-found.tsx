@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '404 \u2014 Page Not Found | Black Panther Store',
+  title: '404 - Page Not Found | Black Panther Store',
   description: 'The page you are looking for could not be found.',
   robots: {
     index: false,
