@@ -17,6 +17,15 @@
 /404.html
   X-Robots-Tag: noindex, nofollow
 
+# Apple App Site Association: empty valid JSON so crawlers/iOS probes get 200 instead of 404
+/.well-known/apple-app-site-association
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/apple-app-site-association
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=86400
+
 # All pages
 /*
   X-Content-Type-Options: nosniff
