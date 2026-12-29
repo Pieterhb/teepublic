@@ -56,7 +56,8 @@ export const onRequest = async (context: any) => {
   let targetPath: string | null = null;
 
   // 1. Plural /designs/<slug> redirect to canonical /design/<targetSlug>
-  if (url.pathname.startsWith('/designs/')) {
+  // IMPORTANT: Exempt catalog pagination routes (/designs/page/<n>) so they serve 200 OK instead of 301-looping to /designs
+  if (url.pathname.startsWith('/designs/') && !/^\/designs\/page\/\d+\/?$/.test(url.pathname)) {
     const rawSlug = url.pathname.replace('/designs/', '').replace(/\/+$/, '');
     if (rawSlug) {
       const resolved = resolveProductSlug(rawSlug);

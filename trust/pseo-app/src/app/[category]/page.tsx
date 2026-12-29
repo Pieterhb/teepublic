@@ -38,18 +38,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const categoryProducts = getProductsForCategory(category.slug);
   const featuredImage = categoryProducts[0]?.image_url || 'https://blackpantherstore.co.za/logo.png';
+  const isIndexable = categoryProducts.length >= 15;
 
   return {
     title: `Best ${category.title} — Unique Designs & Apparel`,
-    description: `Shop the best ${category.title.toLowerCase()} created by independent artists. Browse ${category.productIds.length}+ unique designs — find the perfect gift or addition to your wardrobe today.`,
+    description: `Shop the best ${category.title.toLowerCase()} created by independent artists. Browse ${categoryProducts.length}+ unique designs — find the perfect gift or addition to your wardrobe today.`,
     alternates: {
       canonical: `https://blackpantherstore.co.za/${category.slug}`,
     },
     robots: {
-      index: true,
+      index: isIndexable,
       follow: true,
       googleBot: {
-        index: true,
+        index: isIndexable,
         follow: true,
         'max-image-preview': 'large',
         'max-snippet': -1,
@@ -121,7 +122,7 @@ export default async function CategoryPage({ params }: Props) {
     }
   ];
 
-  // Collection, FAQ & Breadcrumb Schema (100% Schema.org valid: ItemList is nested under mainEntity)
+  // Collection & Breadcrumb Schema (removed repetitive boilerplate FAQPage schema across 501 categories)
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -149,17 +150,6 @@ export default async function CategoryPage({ params }: Props) {
             name: p.title,
           })),
         },
-      },
-      {
-        '@type': 'FAQPage',
-        mainEntity: faqs.map(faq => ({
-          '@type': 'Question',
-          name: faq.question,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: faq.answer
-          }
-        }))
       }
     ]
   };

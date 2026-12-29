@@ -32,23 +32,44 @@ const duplicateMetaDescriptions = (() => {
   return new Set(Array.from(counts.entries()).filter(([, c]) => c > 1).map(([k]) => k));
 })();
 
+const duplicateBodyDescriptions = (() => {
+  const counts = new Map<string, number>();
+  for (const p of products) {
+    const d = (p.description || '').trim();
+    if (d) counts.set(d, (counts.get(d) ?? 0) + 1);
+  }
+  return new Set(Array.from(counts.entries()).filter(([, c]) => c > 1).map(([k]) => k));
+})();
+
+function buildUniqueBodyDescription(product: NonNullable<ReturnType<typeof getProductBySlug>>): string {
+  const rawDesc = (product.description || '').trim();
+  if (rawDesc && !duplicateBodyDescriptions.has(rawDesc)) {
+    return rawDesc;
+  }
+
+  const tagList = (product.tags || '')
+    .split(',')
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .slice(0, 5);
+  const topicText = tagList.length > 0 ? ` Tagged under ${tagList.join(', ')}.` : '';
+  const keywordText = product.primary_keyword ? ` part of our ${product.primary_keyword} collection,` : '';
+  return `${product.title} is an original graphic design${keywordText} created for apparel and print-on-demand items via TeePublic.${topicText}`;
+}
+
 function getUniqueSeoMeta(product: NonNullable<ReturnType<typeof getProductBySlug>>) {
   const title =
     product.seo_title && !duplicateSeoTitles.has(product.seo_title)
       ? product.seo_title
       : product.title;
 
+  const uniqueBody = buildUniqueBodyDescription(product);
   const baseDesc =
-    product.meta_description ||
-    product.description ||
-    `Shop ${product.title} design by ${product.artist || 'independent artists'} on TeePublic.`;
+    product.meta_description && !duplicateMetaDescriptions.has(product.meta_description)
+      ? product.meta_description
+      : uniqueBody;
 
-  const description =
-    product.meta_description && duplicateMetaDescriptions.has(product.meta_description)
-      ? `${product.title} — ${baseDesc}`
-      : baseDesc;
-
-  return { title, description };
+  return { title, description: baseDesc, uniqueBody };
 }
 
 export async function generateStaticParams() {
@@ -116,9 +137,10 @@ export default async function ProductPage({ params }: Props) {
   const relatedCategories = getRelatedCategoriesForProduct(product.design_id);
 
   const imageUrl = product.image_url || 'https://blackpantherstore.co.za/logo.png';
-  const description = product.meta_description || product.description || `Shop ${product.title} design by ${product.artist || 'independent artists'} on TeePublic.`;
+  const { description, uniqueBody } = getUniqueSeoMeta(product);
 
-  // JSON-LD: Product + BreadcrumbList (Compliant with Google Product Snippets for affiliate showcase sites)
+  // JSON-LD: BreadcrumbList + VisualArtwork (accurate for an artist design showcase linking to TeePublic,
+  // avoiding hardcoded merchant prices that drift from TeePublic's live pricing/sales).
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -131,27 +153,17 @@ export default async function ProductPage({ params }: Props) {
         ],
       },
       {
-        '@type': 'Product',
+        '@type': 'VisualArtwork',
         name: product.title,
         image: imageUrl,
-        description: description,
-        sku: String(product.design_id),
-        brand: {
-          '@type': 'Brand',
-          name: 'The Black Panther'
+        description,
+        identifier: String(product.design_id),
+        url: `https://blackpantherstore.co.za/design/${product.slug}`,
+        creator: {
+          '@type': 'Organization',
+          name: product.artist || 'The Black Panther',
         },
-        offers: {
-          '@type': 'Offer',
-          url: product.teepublic_url || `https://blackpantherstore.co.za/design/${product.slug}`,
-          price: '22.00',
-          priceCurrency: 'USD',
-          itemCondition: 'https://schema.org/NewCondition',
-          availability: 'https://schema.org/InStock',
-          seller: {
-            '@type': 'Organization',
-            name: 'TeePublic'
-          }
-        }
+        sameAs: product.teepublic_url || undefined,
       }
     ]
   };
@@ -205,8 +217,8 @@ export default async function ProductPage({ params }: Props) {
               </h1>
               
               <div className="text-lg text-slate-600 mb-8 leading-relaxed space-y-4">
-                <p>{product.description}</p>
-                <p>Designed with passion by <span className="font-semibold text-slate-900">{product.artist || 'Independent Artist'}</span>.</p>
+                <p>{uniqueBody}</p>
+                <p>Available on apparel and prints by <span className="font-semibold text-slate-900">{product.artist || 'The Black Panther'}</span> via TeePublic.</p>
               </div>
 
               {/* Tags */}
