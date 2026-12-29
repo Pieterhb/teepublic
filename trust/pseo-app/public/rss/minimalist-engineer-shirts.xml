@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:44:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:35:12 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61284306</guid>
+      <title><![CDATA[Ruby T-Shirt | Precious Jewelry Stones Gemstone Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/precious-jewelry-stones-ruby-5</link>
+      <description><![CDATA[Discover our luxury Ruby T-shirt featuring stunning gemstone art. Perfect for jewelry lovers and gemstone enthusiasts. Shop this elegant design today! #teepublic #apparel #merch #gemstones]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61284306_0/1717765526/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Precious Jewelry Stones Ruby #5 T-Shirt Design" /><p>Discover our luxury Ruby T-shirt featuring stunning gemstone art. Perfect for jewelry lovers and gemstone enthusiasts. Shop this elegant design today! #teepublic #apparel #merch #gemstones</p>]]></content:encoded>
+      <pubDate>Tue, 29 Dec 2026 06:35:12 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61284306_0/1717765526/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61284306_0/1717765526/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61284306_0/1717765526/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61284710</guid>
       <title><![CDATA[Emerald Gemstone T-Shirt | Precious Jewelry Stones]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/11346573_0/1592220049/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_24_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11346573_0/1592220049/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_24_0_x626,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/11346573_0/1592220049/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_24_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-11389164</guid>
-      <title><![CDATA[I Love Ice Hockey Blue T-Shirt | Sport Apparel]]></title>
-      <link>https://blackpantherstore.co.za/design/i-love-ice-hockey-blue</link>
-      <description><![CDATA[Show your passion for the rink with this I Love Ice Hockey blue t-shirt. Comfortable apparel for fast-paced sport fans and players. Order yours today! #teepublic #apparel #merch #hobbies]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/11389164_0/1592326213/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="I Love Ice Hockey Blue T-Shirt front view" /><p>Show your passion for the rink with this I Love Ice Hockey blue t-shirt. Comfortable apparel for fast-paced sport fans and players. Order yours today! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 09:19:58 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/11389164_0/1592326213/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11389164_0/1592326213/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/11389164_0/1592326213/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
