@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Science Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:41:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:38:09 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/science-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Science Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-science-shirts-27411897</guid>
+      <title><![CDATA[Colorful NASA Astronaut T-Shirt | Space Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/nasa-astronaut-in-blue-pink-and-white-colors</link>
+      <description><![CDATA[Shop this unique colorful NASA astronaut t-shirt. Perfect gift for space lovers and astronomy fans. High-quality print-on-demand space apparel. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/27411897_0/1642790092/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Colorful NASA astronaut in space t-shirt in blue, pink and white" /><p>Shop this unique colorful NASA astronaut t-shirt. Perfect gift for space lovers and astronomy fans. High-quality print-on-demand space apparel. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Wed, 30 Dec 2026 08:38:09 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/27411897_0/1642790092/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/27411897_0/1642790092/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/27411897_0/1642790092/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-science-shirts-27411895</guid>
       <title><![CDATA[Colorful NASA Astronaut T-Shirt | Space Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12674549_1/1596201216/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12674549_1/1596201216/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12674549_1/1596201216/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-science-shirts-12673062</guid>
-      <title><![CDATA[Alien Newbies Funny Abduction T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/alien-newbies-orange-and-white</link>
-      <description><![CDATA[Explore the cosmos with our Alien Newbies orange and white t-shirt. Featuring humorous alien abduction art for sci-fi and astronomy fans. #teepublic #apparel #merch #astronomy]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12673062_0/1596194503/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Alien Newbies Orange and White T-Shirt with funny extraterrestrial abduction design" /><p>Explore the cosmos with our Alien Newbies orange and white t-shirt. Featuring humorous alien abduction art for sci-fi and astronomy fans. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
-      <pubDate>Mon, 30 Nov 2026 10:35:07 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12673062_0/1596194503/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12673062_0/1596194503/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12673062_0/1596194503/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

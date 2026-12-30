@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Math Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:37:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:34:09 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/math-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Math Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-math-shirts-13626750</guid>
+      <title><![CDATA[Yin Yang Zodiac Blue T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/yin-yang-design-blue-color</link>
+      <description><![CDATA[Discover our blue Yin Yang T-Shirt featuring a 12-sided dodecagon symbolizing the Chinese zodiac. Embrace balance, harmony, and ancient philosophy. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/13626750_0/1599027939/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Blue T-Shirt featuring Yin Yang symbol with 12 Chinese zodiac signs in a dodecagon" /><p>Discover our blue Yin Yang T-Shirt featuring a 12-sided dodecagon symbolizing the Chinese zodiac. Embrace balance, harmony, and ancient philosophy. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Wed, 30 Dec 2026 08:34:09 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/13626750_0/1599027939/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/13626750_0/1599027939/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/13626750_0/1599027939/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-math-shirts-13626498</guid>
       <title><![CDATA[Pink Yin Yang Ball Effect T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/12817328_0/1596622583/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12817328_0/1596622583/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/12817328_0/1596622583/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-math-shirts-12699190</guid>
-      <title><![CDATA[Chess Piece The King T-Shirt | Strategy Game Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/chess-piece-the-king-3</link>
-      <description><![CDATA[Showcase your love for the ultimate strategy game with this colorful Chess Piece The King T-Shirt. Perfect gift for chess players and strategy lovers. #teepublic #apparel #merch #gaming]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/12699190_0/1596282966/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_97_11_x607,s_630,q_90.jpg" alt="Colorful chess piece king design on a t-shirt" /><p>Showcase your love for the ultimate strategy game with this colorful Chess Piece The King T-Shirt. Perfect gift for chess players and strategy lovers. #teepublic #apparel #merch #gaming</p>]]></content:encoded>
-      <pubDate>Mon, 30 Nov 2026 10:31:07 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/12699190_0/1596282966/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_97_11_x607,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/12699190_0/1596282966/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_97_11_x607,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/12699190_0/1596282966/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_97_11_x607,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

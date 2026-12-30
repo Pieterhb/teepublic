@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Hobbies Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:33:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:30:09 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/hobbies-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Hobbies Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-hobbies-shirts-61631471</guid>
+      <title><![CDATA[Turquoise and Maroon Monster Truck T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/turquoise-and-maroon-monster-truck-43</link>
+      <description><![CDATA[Unleash the beast with our Turquoise and Maroon Monster Truck #43 T-Shirt. High-octane design perfect for monster truck fans. Shop now! #teepublic #apparel #merch #hobbies]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61631471_0/1718617198/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Turquoise and Maroon Monster Truck #43 T-Shirt" /><p>Unleash the beast with our Turquoise and Maroon Monster Truck #43 T-Shirt. High-octane design perfect for monster truck fans. Shop now! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
+      <pubDate>Wed, 30 Dec 2026 08:30:09 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61631471_0/1718617198/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61631471_0/1718617198/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61631471_0/1718617198/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-hobbies-shirts-61631184</guid>
       <title><![CDATA[Silver Monster Truck #35 T-Shirt | Monster Truck Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/61869825_0/1719146072/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61869825_0/1719146072/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/61869825_0/1719146072/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-hobbies-shirts-61869415</guid>
-      <title><![CDATA[South Africa Monster Truck #104 T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/south-africa-monster-truck-104</link>
-      <description><![CDATA[Unleash your inner beast with the South Africa Monster Truck #104 T-Shirt. High-octane digital art design perfect for truck fans and adrenaline junkies. #teepublic #apparel #merch #hobbies]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61869415_0/1719145376/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="South Africa Monster Truck #104 T-Shirt design featuring high-octane truck artwork" /><p>Unleash your inner beast with the South Africa Monster Truck #104 T-Shirt. High-octane digital art design perfect for truck fans and adrenaline junkies. #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
-      <pubDate>Mon, 30 Nov 2026 10:27:07 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/61869415_0/1719145376/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61869415_0/1719145376/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/61869415_0/1719145376/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Professions Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:40:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:37:09 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/professions-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Professions Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-professions-shirts-23735956</guid>
+      <title><![CDATA[NASA Space Badge Black Panther Art T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/black-panther-art-nasa-space-badge-94</link>
+      <description><![CDATA[Discover the NASA Space Badge Black Panther Art T-Shirt. Featuring a unique space mission patch design for astronomy fans and space enthusiasts. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/23735956_0/1629183934/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Black Panther Art NASA Space Badge 94 T-Shirt mockup" /><p>Discover the NASA Space Badge Black Panther Art T-Shirt. Featuring a unique space mission patch design for astronomy fans and space enthusiasts. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Wed, 30 Dec 2026 08:37:09 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/23735956_0/1629183934/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/23735956_0/1629183934/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/23735956_0/1629183934/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-professions-shirts-23735950</guid>
       <title><![CDATA[Black Panther NASA Space Badge T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/15467428_0/1603789428/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15467428_0/1603789428/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/15467428_0/1603789428/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-professions-shirts-15467430</guid>
-      <title><![CDATA[Petroleum Engineer T-Shirt | Orange Text Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/petroleum-engineer-in-orange-color-text</link>
-      <description><![CDATA[Showcase your profession with this Petroleum Engineer T-Shirt featuring bold orange text. Perfect gift for petroleum engineers and oil industry pros. #teepublic #apparel #merch #engineer]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15467430_0/1603789432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" alt="Petroleum Engineer in Orange Color Text T-Shirt displayed on a mockup" /><p>Showcase your profession with this Petroleum Engineer T-Shirt featuring bold orange text. Perfect gift for petroleum engineers and oil industry pros. #teepublic #apparel #merch #engineer</p>]]></content:encoded>
-      <pubDate>Mon, 30 Nov 2026 10:34:07 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/15467430_0/1603789432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15467430_0/1603789432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/15467430_0/1603789432/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_9_5_451x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
