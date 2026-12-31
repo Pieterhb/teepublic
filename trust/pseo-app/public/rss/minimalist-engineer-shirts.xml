@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:32:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:29:46 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61284718</guid>
+      <title><![CDATA[Sapphire #17 T-Shirt | Precious Jewelry Stones]]></title>
+      <link>https://blackpantherstore.co.za/design/precious-jewelry-stones-sapphire-17</link>
+      <description><![CDATA[Discover our exclusive Sapphire #17 T-Shirt featuring stunning gemstone art. Bring elegance and luxury to your wardrobe with this precious jewelry design. #teepublic #apparel #merch #gemstones]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61284718_0/1717766835/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Precious Jewelry Stones Sapphire #17 T-Shirt design graphic" /><p>Discover our exclusive Sapphire #17 T-Shirt featuring stunning gemstone art. Bring elegance and luxury to your wardrobe with this precious jewelry design. #teepublic #apparel #merch #gemstones</p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 08:29:46 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61284718_0/1717766835/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61284718_0/1717766835/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61284718_0/1717766835/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61284703</guid>
       <title><![CDATA[Precious Peridot Jewelry Stone T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/11347852_0/1592220935/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_14_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11347852_0/1592220935/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_14_0_x626,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/11347852_0/1592220935/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_14_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-11348555</guid>
-      <title><![CDATA[Zentangle Art Eight T-Shirt | Relaxing Pattern Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/zentangle-art-eight</link>
-      <description><![CDATA[Discover our Zentangle Art - Eight T-Shirt featuring stunning colored zentangle patterns. Perfect relaxing gift for artists and design lovers. #teepublic #apparel #merch #hobbies]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/11348555_0/1592221801/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_16_0_x626,s_630,q_90.jpg" alt="Zentangle Art Eight T-Shirt with colorful pattern design" /><p>Discover our Zentangle Art - Eight T-Shirt featuring stunning colored zentangle patterns. Perfect relaxing gift for artists and design lovers. #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
-      <pubDate>Tue, 01 Dec 2026 04:07:12 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/11348555_0/1592221801/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_16_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11348555_0/1592221801/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_16_0_x626,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/11348555_0/1592221801/i_m:bi_production_blanks_ypmyd1fntg5klzifbc7n_1462829021,c_16_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
