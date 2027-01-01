@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for All Collections</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:36:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:54:55 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/social.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - All Collections</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-social-11344601</guid>
+      <title><![CDATA[Happy Birthday Pink T-Shirt | Funny Birthday Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/happy-birthday-pink</link>
+      <description><![CDATA[Celebrate in style with this Happy Birthday Pink T-Shirt. A fun and witty gift for women celebrating their special day. Shop the ultimate birthday tee! #teepublic #apparel #merch #everyday]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/11344601_0/1592211830/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Happy Birthday Pink T-Shirt for Women with Funny Text" /><p>Celebrate in style with this Happy Birthday Pink T-Shirt. A fun and witty gift for women celebrating their special day. Shop the ultimate birthday tee! #teepublic #apparel #merch #everyday</p>]]></content:encoded>
+      <pubDate>Fri, 01 Jan 2027 08:54:55 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/11344601_0/1592211830/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11344601_0/1592211830/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/11344601_0/1592211830/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-social-11346134</guid>
       <title><![CDATA[Happy New Year Pink T-Shirt | Celebration Apparel]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/63247757_0/1721558692/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63247757_0/1721558692/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/63247757_0/1721558692/i_m:bi_production_blanks_a59x1cgomgu5lprfjlmi_1462829024,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-social-63313209</guid>
-      <title><![CDATA[Green and Gold South Africa Rugby T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/green-and-gold-rugby-player-5</link>
-      <description><![CDATA[Embrace the spirit of South African rugby with our Green and Gold Rugby Player #5 T-Shirt. Perfect comfort and durability for die-hard fans. #teepublic #apparel #merch #rugby]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/63313209_0/1721657204/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Green and Gold Rugby Player #5 T-Shirt for South Africa fans" /><p>Embrace the spirit of South African rugby with our Green and Gold Rugby Player #5 T-Shirt. Perfect comfort and durability for die-hard fans. #teepublic #apparel #merch #rugby</p>]]></content:encoded>
-      <pubDate>Wed, 02 Dec 2026 00:21:23 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/63313209_0/1721657204/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/63313209_0/1721657204/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/63313209_0/1721657204/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
