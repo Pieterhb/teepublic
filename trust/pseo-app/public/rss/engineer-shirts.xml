@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:50:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:26:21 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-engineer-shirts-23736281</guid>
+      <title><![CDATA[Black Panther NASA Space Badge T-Shirt | Retro Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/black-panther-art-nasa-space-badge-102</link>
+      <description><![CDATA[Discover the Black Panther NASA Space Badge T-Shirt. Inspired by authentic astronaut mission patches, this retro space tee is perfect for astronomy fans. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/23736281_0/1629184874/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" alt="Black Panther Art NASA Space Badge 102 T-Shirt displayed on a hanger" /><p>Discover the Black Panther NASA Space Badge T-Shirt. Inspired by authentic astronaut mission patches, this retro space tee is perfect for astronomy fans. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Sat, 02 Jan 2027 08:26:21 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/23736281_0/1629184874/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/23736281_0/1629184874/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/23736281_0/1629184874/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-engineer-shirts-23735954</guid>
       <title><![CDATA[Black Panther NASA Space Badge T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/23780736_0/1629367994/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/23780736_0/1629367994/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/23780736_0/1629367994/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-engineer-shirts-15881877</guid>
-      <title><![CDATA[Tesla Tower Lightning Arcs Physics T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/small-tesla-tower-with-lightning-arcs-pattern</link>
-      <description><![CDATA[Celebrate invention with this Tesla Tower lightning arcs t-shirt. Featuring a unique electrical pattern inspired by Nikola Tesla. Shop now! #teepublic #apparel #merch #physics]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15881877_0/1604818465/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Small Tesla Tower with Lightning Arcs Pattern T-Shirt Product Image" /><p>Celebrate invention with this Tesla Tower lightning arcs t-shirt. Featuring a unique electrical pattern inspired by Nikola Tesla. Shop now! #teepublic #apparel #merch #physics</p>]]></content:encoded>
-      <pubDate>Thu, 03 Dec 2026 11:56:00 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/15881877_0/1604818465/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15881877_0/1604818465/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/15881877_0/1604818465/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

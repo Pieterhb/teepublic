@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Math Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:49:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:25:21 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/math-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Math Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-math-shirts-15824227</guid>
+      <title><![CDATA[Yin Yang Diamond Orange T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/yin-yang-diamond-design-orange-color-with-a-ball-e</link>
+      <description><![CDATA[Discover the unique Yin Yang Diamond design in orange with a ball effect pattern, featuring 12 Chinese zodiac sides. Shop this cool philosophical t-shirt today! #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/15824227_0/1604665543/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Orange Yin Yang Diamond Design with Ball Effect Pattern T-Shirt" /><p>Discover the unique Yin Yang Diamond design in orange with a ball effect pattern, featuring 12 Chinese zodiac sides. Shop this cool philosophical t-shirt today! #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Sat, 02 Jan 2027 08:25:21 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/15824227_0/1604665543/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/15824227_0/1604665543/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/15824227_0/1604665543/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-math-shirts-15542841</guid>
       <title><![CDATA[Funny Cat Math T-Shirt | Cat Lover Gift]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/13364993_0/1598282856/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/13364993_0/1598282856/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/13364993_0/1598282856/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-math-shirts-13364981</guid>
-      <title><![CDATA[Turquoise USA Twenty Dollars Coin T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/turquoise-usa-twenty-dollars-coin-surrounded-by-ot</link>
-      <description><![CDATA[Shop the Turquoise USA Twenty Dollars Coin T-Shirt featuring a unique coin design. Perfect for coin collectors and history buffs. Order yours today! #teepublic #apparel #merch #math]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/13364981_0/1598283047/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Turquoise USA Twenty Dollars Coin T-Shirt Design" /><p>Shop the Turquoise USA Twenty Dollars Coin T-Shirt featuring a unique coin design. Perfect for coin collectors and history buffs. Order yours today! #teepublic #apparel #merch #math</p>]]></content:encoded>
-      <pubDate>Thu, 03 Dec 2026 11:55:00 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/13364981_0/1598283047/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/13364981_0/1598283047/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/13364981_0/1598283047/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

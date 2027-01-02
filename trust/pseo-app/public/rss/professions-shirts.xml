@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Professions Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:52:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:28:21 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/professions-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Professions Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-professions-shirts-23735298</guid>
+      <title><![CDATA[Black Panther NASA Space Badge T-Shirt]]></title>
+      <link>https://blackpantherstore.co.za/design/black-panther-art-nasa-space-badge-82</link>
+      <description><![CDATA[Shop the Black Panther Art NASA Space Badge T-Shirt. Featuring a unique space mission patch design for astronomy fans and collectors. #teepublic #apparel #merch #astronomy]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/23735298_0/1629182404/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Black Panther Art NASA Space Badge 82 T-Shirt product view" /><p>Shop the Black Panther Art NASA Space Badge T-Shirt. Featuring a unique space mission patch design for astronomy fans and collectors. #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
+      <pubDate>Sat, 02 Jan 2027 08:28:21 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/23735298_0/1629182404/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/23735298_0/1629182404/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/23735298_0/1629182404/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-professions-shirts-23735673</guid>
       <title><![CDATA[Black Panther NASA Space Badge T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/23760090_0/1629284603/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/23760090_0/1629284603/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/23760090_0/1629284603/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-professions-shirts-23759466</guid>
-      <title><![CDATA[Black Panther NASA Space Badge T-Shirt]]></title>
-      <link>https://blackpantherstore.co.za/design/black-panther-art-nasa-space-badge-149</link>
-      <description><![CDATA[Shop the Black Panther NASA Space Badge T-Shirt. Featuring a unique modified space mission patch design inspired by astronaut history. Order yours today! #teepublic #apparel #merch #astronomy]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/23759466_0/1629281968/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Black Panther Art NASA Space Badge T-Shirt flat lay" /><p>Shop the Black Panther NASA Space Badge T-Shirt. Featuring a unique modified space mission patch design inspired by astronaut history. Order yours today! #teepublic #apparel #merch #astronomy</p>]]></content:encoded>
-      <pubDate>Thu, 03 Dec 2026 11:58:00 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/23759466_0/1629281968/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/23759466_0/1629281968/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/23759466_0/1629281968/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

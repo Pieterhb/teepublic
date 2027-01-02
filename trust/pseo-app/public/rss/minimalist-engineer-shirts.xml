@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Minimalist Engineer Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:47:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:23:21 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/minimalist-engineer-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Minimalist Engineer Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-minimalist-engineer-shirts-61131507</guid>
+      <title><![CDATA[Norway Flag in a Diamond T-Shirt | Patriotic Apparel]]></title>
+      <link>https://blackpantherstore.co.za/design/country-flag-in-a-diamond-norway-39</link>
+      <description><![CDATA[Celebrate your heritage with our Norway flag in a diamond t-shirt. A sophisticated and elegant way to show your Norwegian pride every day. #teepublic #apparel #merch #countryflags]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61131507_0/1717425194/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Norway flag inside a diamond graphic printed on a t-shirt" /><p>Celebrate your heritage with our Norway flag in a diamond t-shirt. A sophisticated and elegant way to show your Norwegian pride every day. #teepublic #apparel #merch #countryflags</p>]]></content:encoded>
+      <pubDate>Sat, 02 Jan 2027 08:23:21 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61131507_0/1717425194/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61131507_0/1717425194/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61131507_0/1717425194/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-minimalist-engineer-shirts-61130956</guid>
       <title><![CDATA[Ireland Flag Diamond T-Shirt | Patriotic Irish Tee]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/61577064_0/1718454143/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61577064_0/1718454143/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/61577064_0/1718454143/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-minimalist-engineer-shirts-11347862</guid>
-      <title><![CDATA[Zentangle Art T-Shirt | Relaxing Pattern Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/zentangle-art-five</link>
-      <description><![CDATA[Discover our Zentangle Art T-Shirt featuring relaxing colored patterns and elemental strokes. Perfect for art lovers and creative minds. Shop now! #teepublic #apparel #merch #hobbies]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/11347862_0/1592221085/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_10_0_x626,s_630,q_90.jpg" alt="Zentangle Art - Five T-Shirt featuring colorful structured patterns" /><p>Discover our Zentangle Art T-Shirt featuring relaxing colored patterns and elemental strokes. Perfect for art lovers and creative minds. Shop now! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
-      <pubDate>Thu, 03 Dec 2026 11:53:00 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/11347862_0/1592221085/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_10_0_x626,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11347862_0/1592221085/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_10_0_x626,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/11347862_0/1592221085/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_10_0_x626,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

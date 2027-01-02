@@ -8,13 +8,25 @@
     <link>https://blackpantherstore.co.za/</link>
     <description>TeePublic products for Animals Shirts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:46:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:22:21 GMT</lastBuildDate>
     <atom:link href="https://blackpantherstore.co.za/rss/animals-shirts.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://blackpantherstore.co.za/logo.png</url>
       <title>Black Panther Store - Animals Shirts</title>
       <link>https://blackpantherstore.co.za/</link>
     </image>
+    <item>
+      <guid isPermaLink="false">pin-animals-shirts-61243118</guid>
+      <title><![CDATA[Black Panther Motorcycle T-Shirt | Cool Cat Tee]]></title>
+      <link>https://blackpantherstore.co.za/design/black-panther-riding-a-motorcycle-7</link>
+      <description><![CDATA[Get the coolest cat on the block with our Black Panther riding a motorcycle T-shirt. Perfect for wild adventure lovers. Grab your gear and shop today! #teepublic #apparel #merch #cat]]></description>
+      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/61243118_0/1717672173/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Black Panther riding a motorcycle graphic t-shirt design" /><p>Get the coolest cat on the block with our Black Panther riding a motorcycle T-shirt. Perfect for wild adventure lovers. Grab your gear and shop today! #teepublic #apparel #merch #cat</p>]]></content:encoded>
+      <pubDate>Sat, 02 Jan 2027 08:22:21 GMT</pubDate>
+      <media:content url="https://images.teepublic.com/derived/production/designs/61243118_0/1717672173/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
+      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/61243118_0/1717672173/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
+      <enclosure url="https://images.teepublic.com/derived/production/designs/61243118_0/1717672173/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
+    </item>
+
     <item>
       <guid isPermaLink="false">pin-animals-shirts-61244142</guid>
       <title><![CDATA[Black Panther Motorcycle T-Shirt]]></title>
@@ -361,18 +373,6 @@
       <media:content url="https://images.teepublic.com/derived/production/designs/11564035_0/1592813307/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
       <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11564035_0/1592813307/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
       <enclosure url="https://images.teepublic.com/derived/production/designs/11564035_0/1592813307/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
-    </item>
-
-    <item>
-      <guid isPermaLink="false">pin-animals-shirts-11564059</guid>
-      <title><![CDATA[Western Era Moustache T-Shirt | Old West Tee]]></title>
-      <link>https://blackpantherstore.co.za/design/western-era-moustache</link>
-      <description><![CDATA[Celebrate the Old West with our Western Era Moustache T-Shirt. Featuring a classic cowboy and gunslinger design. Shop retro vintage apparel today! #teepublic #apparel #merch #hobbies]]></description>
-      <content:encoded><![CDATA[<img src="https://images.teepublic.com/derived/production/designs/11564059_0/1592813332/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" alt="Western Era Moustache T-Shirt featuring vintage Old West cowboy design" /><p>Celebrate the Old West with our Western Era Moustache T-Shirt. Featuring a classic cowboy and gunslinger design. Shop retro vintage apparel today! #teepublic #apparel #merch #hobbies</p>]]></content:encoded>
-      <pubDate>Thu, 03 Dec 2026 11:52:00 GMT</pubDate>
-      <media:content url="https://images.teepublic.com/derived/production/designs/11564059_0/1592813332/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" medium="image" type="image/jpeg" width="630" height="630" />
-      <media:thumbnail url="https://images.teepublic.com/derived/production/designs/11564059_0/1592813332/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" />
-      <enclosure url="https://images.teepublic.com/derived/production/designs/11564059_0/1592813332/i_m:bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_0_0_470x,s_630,q_90.jpg" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
